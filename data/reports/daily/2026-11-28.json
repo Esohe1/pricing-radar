@@ -1,62 +1,26 @@
 {
   "id": "2026-11-28",
   "type": "daily",
-  "generated_at": "2026-11-28T10:54:09Z",
+  "generated_at": "2026-11-28T12:13:33Z",
   "run": {
-    "scan_id": "scan_20261128T105335_3333",
+    "scan_id": "scan_20261128T121303_42b7",
     "mode": "live",
-    "started_at": "2026-11-28T10:53:35Z",
+    "started_at": "2026-11-28T12:13:03Z",
     "status": "partial",
     "attempted_sources": 19,
-    "successful_sources": 16,
-    "failed_sources": 3,
-    "observations": 140,
-    "baselines_established": 140,
-    "unchanged": 0,
+    "successful_sources": 18,
+    "failed_sources": 1,
+    "observations": 143,
+    "baselines_established": 3,
+    "unchanged": 140,
     "changed": 0,
     "extraction_gaps": 0,
     "new_events": 0,
-    "finished_at": "2026-11-28T10:54:09Z"
+    "finished_at": "2026-11-28T12:13:33Z"
   },
   "run_error": false,
   "changes": [],
-  "new_discrepancies": [
-    {
-      "id": "disc_e00145e45bf1",
-      "provider": "Interswitch Payment Gateways",
-      "title": "International Visa: approved baseline differs from an official public page"
-    },
-    {
-      "id": "disc_a50577971a49",
-      "provider": "Interswitch Payment Gateways",
-      "title": "International Mastercard: approved baseline differs from an official public page"
-    },
-    {
-      "id": "disc_810d76096269",
-      "provider": "Interswitch Payment Gateways",
-      "title": "International AMEX: approved baseline differs from an official public page"
-    },
-    {
-      "id": "disc_e971423d7b32",
-      "provider": "Interswitch Payment Gateways",
-      "title": "International AMEX: approved baseline differs from an official public page"
-    },
-    {
-      "id": "disc_bd262b361587",
-      "provider": "Bachs",
-      "title": "Mobile money (GHS): official sources disagree"
-    },
-    {
-      "id": "disc_c4c6fa078edb",
-      "provider": "Bachs",
-      "title": "Mobile money (KES): official sources disagree"
-    },
-    {
-      "id": "disc_89c4560291d7",
-      "provider": "Bachs",
-      "title": "Bachs international card pricing differs between pricing page and fee documentation"
-    }
-  ],
+  "new_discrepancies": [],
   "active_discrepancies": 7,
   "failures": [
     {
@@ -64,18 +28,6 @@
       "source_id": "psk-pricing",
       "kind": "blocked_by_bot_protection",
       "url": "https://paystack.com/pricing"
-    },
-    {
-      "provider": "Monnify",
-      "source_id": "mnf-pricing",
-      "kind": "blocked_by_bot_protection",
-      "url": "https://www.monnify.com/pricing"
-    },
-    {
-      "provider": "Monnify",
-      "source_id": "mnf-developers",
-      "kind": "blocked_by_bot_protection",
-      "url": "https://developers.monnify.com/"
     }
   ],
   "snapshot": [
@@ -118,13 +70,13 @@
     {
       "provider_id": "monnify",
       "name": "Monnify",
-      "status": "unverified",
-      "rule": null,
-      "verification_status": "unverified",
+      "status": "public_observation",
+      "rule": "1.5%, capped at NGN 2,000",
+      "verification_status": "automated_extraction",
       "fees": {
-        "5000": null,
-        "50000": null,
-        "500000": null
+        "5000": 75.0,
+        "50000": 750.0,
+        "500000": 2000.0
       }
     },
     {
