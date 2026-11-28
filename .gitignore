@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+_site/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+data/derived/
+.claude/launch.json
