@@ -1,0 +1,220 @@
+[
+  {
+    "id": "disc_e00145e45bf1",
+    "provider_id": "interswitch",
+    "kind": "baseline_vs_public",
+    "metric": "international_fee",
+    "title": "International Visa: approved baseline differs from an official public page",
+    "description": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard)).",
+    "sources": [
+      {
+        "source_id": "isw-approved-baseline",
+        "url": "https://interswitchgroup.com/ipg",
+        "value": "3.8%",
+        "evidence": "Provider-supplied, authorised reference data",
+        "verification_status": "provider_supplied_authorised"
+      },
+      {
+        "source_id": "isw-blog-zero-setup",
+        "url": "https://interswitchgroup.com/blog/interswitch-payment-gateway-zero-setup-fees-one-integration/",
+        "value": "5% (Mastercard and Visa)",
+        "evidence": "al transactions 1.5% , capped at ₦2,000 International transactions 5% (Mastercard and Visa), AMEX 4.5% Built for reliability, engineered for t",
+        "verification_status": "automated_extraction"
+      }
+    ],
+    "preferred_source": "isw-approved-baseline",
+    "resolution_policy": "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced.",
+    "status": "open_review_required",
+    "first_detected": "2026-11-28T10:53:35Z",
+    "last_seen": "2026-11-28T10:54:09Z",
+    "active": true
+  },
+  {
+    "id": "disc_a50577971a49",
+    "provider_id": "interswitch",
+    "kind": "baseline_vs_public",
+    "metric": "international_fee",
+    "title": "International Mastercard: approved baseline differs from an official public page",
+    "description": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard)).",
+    "sources": [
+      {
+        "source_id": "isw-approved-baseline",
+        "url": "https://interswitchgroup.com/ipg",
+        "value": "3.8%",
+        "evidence": "Provider-supplied, authorised reference data",
+        "verification_status": "provider_supplied_authorised"
+      },
+      {
+        "source_id": "isw-blog-zero-setup",
+        "url": "https://interswitchgroup.com/blog/interswitch-payment-gateway-zero-setup-fees-one-integration/",
+        "value": "5% (Mastercard and Visa)",
+        "evidence": "al transactions 1.5% , capped at ₦2,000 International transactions 5% (Mastercard and Visa), AMEX 4.5% Built for reliability, engineered for t",
+        "verification_status": "automated_extraction"
+      }
+    ],
+    "preferred_source": "isw-approved-baseline",
+    "resolution_policy": "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced.",
+    "status": "open_review_required",
+    "first_detected": "2026-11-28T10:53:35Z",
+    "last_seen": "2026-11-28T10:54:09Z",
+    "active": true
+  },
+  {
+    "id": "disc_810d76096269",
+    "provider_id": "interswitch",
+    "kind": "baseline_vs_public",
+    "metric": "international_fee",
+    "title": "International AMEX: approved baseline differs from an official public page",
+    "description": "Approved baseline: 3.5%. Public source (official blog) states 4.5% (AMEX) (International cards (AMEX)).",
+    "sources": [
+      {
+        "source_id": "isw-approved-baseline",
+        "url": "https://interswitchgroup.com/ipg",
+        "value": "3.5%",
+        "evidence": "Provider-supplied, authorised reference data",
+        "verification_status": "provider_supplied_authorised"
+      },
+      {
+        "source_id": "isw-blog-zero-setup",
+        "url": "https://interswitchgroup.com/blog/interswitch-payment-gateway-zero-setup-fees-one-integration/",
+        "value": "4.5% (AMEX)",
+        "evidence": "al transactions 1.5% , capped at ₦2,000 International transactions 5% (Mastercard and Visa), AMEX 4.5% Built for reliability, engineered for t",
+        "verification_status": "automated_extraction"
+      }
+    ],
+    "preferred_source": "isw-approved-baseline",
+    "resolution_policy": "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced.",
+    "status": "open_review_required",
+    "first_detected": "2026-11-28T10:53:35Z",
+    "last_seen": "2026-11-28T10:54:09Z",
+    "active": true
+  },
+  {
+    "id": "disc_e971423d7b32",
+    "provider_id": "interswitch",
+    "kind": "baseline_vs_public",
+    "metric": "international_fee",
+    "title": "International AMEX: approved baseline differs from an official public page",
+    "description": "Approved baseline: 3.5%. Public source (official blog) states 4.5% for AMEX (AMEX).",
+    "sources": [
+      {
+        "source_id": "isw-approved-baseline",
+        "url": "https://interswitchgroup.com/ipg",
+        "value": "3.5%",
+        "evidence": "Provider-supplied, authorised reference data",
+        "verification_status": "provider_supplied_authorised"
+      },
+      {
+        "source_id": "isw-blog-redefining",
+        "url": "https://interswitchgroup.com/blog/how-interswitch-payment-gateway-is-redefining-digital-payments-in-nigeria/",
+        "value": "4.5% for AMEX",
+        "evidence": "0) , 3.8% for international cards , and 4.5% for AMEX (VAT exclusive). Settlement is T+1 , me",
+        "verification_status": "automated_extraction"
+      }
+    ],
+    "preferred_source": "isw-approved-baseline",
+    "resolution_policy": "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced.",
+    "status": "open_review_required",
+    "first_detected": "2026-11-28T10:53:35Z",
+    "last_seen": "2026-11-28T10:54:09Z",
+    "active": true
+  },
+  {
+    "id": "disc_bd262b361587",
+    "provider_id": "bachs",
+    "kind": "cross_source_conflict",
+    "metric": "mobile_money_fee",
+    "title": "Mobile money (GHS): official sources disagree",
+    "description": "bch-docs-fees: 3.5% Ghana (GHS) and Kenya (KES); bch-pricing: Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2%",
+    "sources": [
+      {
+        "source_id": "bch-docs-fees",
+        "url": "https://docs.bachs.io/for-you/fees",
+        "value": "3.5% Ghana (GHS) and Kenya (KES)",
+        "evidence": "esa, MTN MoMo, Airtel Money, and others 3.5% Ghana (GHS) and Kenya (KES) MTN MoMo, Airtel Money, and others 4.5%",
+        "verification_status": "automated_extraction"
+      },
+      {
+        "source_id": "bch-pricing",
+        "url": "https://bachs.io/pricing",
+        "value": "Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2%",
+        "evidence": "across Africa's biggest mobile wallets. Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2% Other African markets XAF, XOF, UGX, ZM",
+        "verification_status": "automated_extraction"
+      }
+    ],
+    "preferred_source": "bch-docs-fees",
+    "country": "GH",
+    "currency": "GHS",
+    "resolution_policy": "Both values preserved. The more specific documentation is preferred where configured; flagged for review.",
+    "status": "open_review_required",
+    "first_detected": "2026-11-28T10:53:35Z",
+    "last_seen": "2026-11-28T10:54:09Z",
+    "active": true
+  },
+  {
+    "id": "disc_c4c6fa078edb",
+    "provider_id": "bachs",
+    "kind": "cross_source_conflict",
+    "metric": "mobile_money_fee",
+    "title": "Mobile money (KES): official sources disagree",
+    "description": "bch-docs-fees: 3.5% Ghana (GHS) and Kenya (KES); bch-pricing: Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2%",
+    "sources": [
+      {
+        "source_id": "bch-docs-fees",
+        "url": "https://docs.bachs.io/for-you/fees",
+        "value": "3.5% Ghana (GHS) and Kenya (KES)",
+        "evidence": "esa, MTN MoMo, Airtel Money, and others 3.5% Ghana (GHS) and Kenya (KES) MTN MoMo, Airtel Money, and others 4.5%",
+        "verification_status": "automated_extraction"
+      },
+      {
+        "source_id": "bch-pricing",
+        "url": "https://bachs.io/pricing",
+        "value": "Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2%",
+        "evidence": "across Africa's biggest mobile wallets. Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2% Other African markets XAF, XOF, UGX, ZM",
+        "verification_status": "automated_extraction"
+      }
+    ],
+    "preferred_source": "bch-docs-fees",
+    "country": "KE",
+    "currency": "KES",
+    "resolution_policy": "Both values preserved. The more specific documentation is preferred where configured; flagged for review.",
+    "status": "open_review_required",
+    "first_detected": "2026-11-28T10:53:35Z",
+    "last_seen": "2026-11-28T10:54:09Z",
+    "active": true
+  },
+  {
+    "id": "disc_89c4560291d7",
+    "provider_id": "bachs",
+    "kind": "cross_source_conflict",
+    "metric": "international_card_fee",
+    "title": "Bachs international card pricing differs between pricing page and fee documentation",
+    "description": "Pricing page shows international cards at 5% + 40¢. Fee documentation shows Cards 5% + $0.40 Visa, Mastercard, and major digital wallets issued in the US for US-issued cards plus 1.5% for cards issued outside the US (effective 6.5% + $0.4 for most Nigerian buyers' foreign cards).",
+    "sources": [
+      {
+        "source_id": "bch-pricing",
+        "url": "https://bachs.io/pricing",
+        "value": "5% + 40¢",
+        "evidence": "payments. 2% Global International cards Visa, Mastercard, and major digital wallets for global customers. No need for ACH withdrawal — withdraw as USDT directly or convert to NGN immediately. 5% + 40¢ + 3¢ when your buye"
+      },
+      {
+        "source_id": "bch-docs-fees",
+        "url": "https://docs.bachs.io/for-you/fees",
+        "value": "Cards 5% + $0.40 Visa, Mastercard, and major digital wallets issued in the US",
+        "evidence": "ercard Global payments Method Fee Notes Cards 5% + $0.40 Visa, Mastercard, and major digital wallets issued in the US International Cards +1.5% on top of the"
+      },
+      {
+        "source_id": "bch-docs-fees",
+        "url": "https://docs.bachs.io/for-you/fees",
+        "value": "International Cards +1.5% on top of the base rate Charged when the card was issued outside the US",
+        "evidence": "major digital wallets issued in the US International Cards +1.5% on top of the base rate Charged when the card was issued outside the US 3D Secure $0.03 per payment Charged whe"
+      }
+    ],
+    "preferred_source": "bch-docs-fees",
+    "resolution_policy": "More specific fee documentation preferred for the provisional benchmark; flagged for review.",
+    "status": "open_review_required",
+    "first_detected": "2026-11-28T10:53:35Z",
+    "last_seen": "2026-11-28T10:54:09Z",
+    "active": true
+  }
+]

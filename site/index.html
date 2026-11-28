@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing Radar — Nigerian payment gateway intelligence</title>
+  <meta name="description" content="Pricing Radar is an automated competitive intelligence and commercial benchmarking platform for Nigerian payment gateways. Evidence-backed pricing, a merchant cost simulator and verified market changes.">
+  <meta name="theme-color" content="#0B1626">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="%%SITE_URL%%">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pricing Radar">
+  <meta property="og:title" content="Pricing Radar — Intelligence behind every transaction.">
+  <meta property="og:description" content="Automated competitive intelligence and commercial benchmarking for Nigerian payment gateways. By Ese HQ — Marketing, Engineered.">
+  <meta property="og:url" content="%%SITE_URL%%">
+  <meta property="og:image" content="%%OG_IMAGE%%">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pricing Radar — Intelligence behind every transaction.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pricing Radar — Intelligence behind every transaction.">
+  <meta name="twitter:description" content="Automated competitive intelligence and commercial benchmarking for Nigerian payment gateways.">
+  <meta name="twitter:image" content="%%OG_IMAGE%%">
+  <meta name="build-time" content="%%BUILD_TIME%%">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="./assets/css/app.css">
+  <script>
+    try { const t = localStorage.getItem('pr-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Primary">
+      <div class="brand">
+        <a href="#/" class="brand-link" aria-label="Pricing Radar home">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".35"/><circle cx="16" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".6"/><path d="M16 16 L27 9" stroke="var(--accent-bright)" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="16" r="2.4" fill="var(--accent-bright)"/></svg>
+          <span><b>Pricing Radar</b><small>Intelligence behind every transaction.</small></span>
+        </a>
+      </div>
+      <nav class="nav" id="nav">
+        <p class="nav-group">Market</p>
+        <a href="#/" data-route="overview">Market Overview</a>
+        <a href="#/profiles" data-route="profiles">Gateway Profiles</a>
+        <a href="#/compare" data-route="compare">Compare Gateways</a>
+        <a href="#/simulator" data-route="simulator">Merchant Cost Simulator</a>
+        <p class="nav-group">Intelligence</p>
+        <a href="#/intelligence" data-route="intelligence">Market Intelligence</a>
+        <a href="#/history" data-route="history">Pricing History</a>
+        <a href="#/alerts" data-route="alerts">Alerts</a>
+        <a href="#/briefs" data-route="briefs">Weekly Briefs</a>
+        <p class="nav-group">System</p>
+        <a href="#/health" data-route="health">System Health</a>
+        <a href="#/methodology" data-route="methodology">Methodology</a>
+        <a href="#/about" data-route="about">About</a>
+      </nav>
+      <div class="sidebar-foot">
+        <label class="bench-picker">
+          <span>Comparison benchmark</span>
+          <select id="benchmark" aria-label="Comparison benchmark"></select>
+        </label>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle colour theme">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3a7 7 0 1 0 7 7 5.5 5.5 0 0 1-7-7z" fill="currentColor"/></svg><span>Theme</span>
+        </button>
+        <p class="publisher">Ese HQ — Marketing, Engineered.</p>
+      </div>
+    </aside>
+    <div class="topbar">
+      <a href="#/" class="brand-link brand-mini"><b>Pricing Radar</b></a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="scrim" id="scrim" hidden></div>
+    <main id="main" class="main" tabindex="-1">
+      <div class="loading" id="loading">Loading market data…</div>
+      <noscript><p class="notice">Pricing Radar needs JavaScript to render its interactive dashboard. The underlying data is published in <a href="./data/">/data</a>.</p></noscript>
+    </main>
+  </div>
+  <footer class="disclosure-bar" id="disclosureBar"></footer>
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>

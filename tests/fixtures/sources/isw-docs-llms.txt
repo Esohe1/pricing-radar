@@ -1,0 +1,9 @@
+# Interswitch Docs
+  - [Split Payments](https://docs.interswitchgroup.com/docs/split-payments.md)
+  - [Payment Links](https://docs.interswitchgroup.com/docs/payment-links.md)
+  - [Recurring Payments](https://docs.interswitchgroup.com/docs/recurring-payments.md)
+    - [Settlement Report Guide](https://docs.interswitchgroup.com/docs/settlement-report-guide.md)
+    - [Split Settlement Report Guide](https://docs.interswitchgroup.com/docs/split-settlement-report-guide.md)
+    - [Bank Deposits](https://docs.interswitchgroup.com/docs/bank-deposits.md): Learn how deposits by Liquidity Providers and Payment Gateways are being handled in PIPE
+    - [Payment Gateways](https://docs.interswitchgroup.com/docs/payment-gateways.md): Learn how to manage Payment Gateways
+- [Get Invoice Details](https://docs.interswitchgroup.com/reference/get-invoice-details.md)

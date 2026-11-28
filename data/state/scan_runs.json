@@ -1,0 +1,19 @@
+[
+  {
+    "scan_id": "scan_20261128T105335_3333",
+    "mode": "live",
+    "started_at": "2026-11-28T10:53:35Z",
+    "status": "partial",
+    "attempted_sources": 19,
+    "successful_sources": 16,
+    "failed_sources": 3,
+    "observations": 140,
+    "error": null,
+    "baselines_established": 140,
+    "unchanged": 0,
+    "changed": 0,
+    "extraction_gaps": 0,
+    "new_events": 0,
+    "finished_at": "2026-11-28T10:54:09Z"
+  }
+]

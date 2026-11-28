@@ -1,0 +1,241 @@
+{
+  "id": "2026-W48",
+  "type": "weekly",
+  "generated_at": "2026-11-28T10:54:09Z",
+  "period_start": "2026-11-21T10:54:09Z",
+  "period_end": "2026-11-28T10:54:09Z",
+  "headline": "No verified pricing changes this week",
+  "scan_health": {
+    "runs": 1,
+    "successful_or_partial": 1,
+    "failed": 0
+  },
+  "changes": [],
+  "discrepancies_new": [
+    {
+      "provider": "Interswitch Payment Gateways",
+      "title": "International Visa: approved baseline differs from an official public page"
+    },
+    {
+      "provider": "Interswitch Payment Gateways",
+      "title": "International Mastercard: approved baseline differs from an official public page"
+    },
+    {
+      "provider": "Interswitch Payment Gateways",
+      "title": "International AMEX: approved baseline differs from an official public page"
+    },
+    {
+      "provider": "Interswitch Payment Gateways",
+      "title": "International AMEX: approved baseline differs from an official public page"
+    },
+    {
+      "provider": "Bachs",
+      "title": "Mobile money (GHS): official sources disagree"
+    },
+    {
+      "provider": "Bachs",
+      "title": "Mobile money (KES): official sources disagree"
+    },
+    {
+      "provider": "Bachs",
+      "title": "Bachs international card pricing differs between pricing page and fee documentation"
+    }
+  ],
+  "discrepancies_active": [
+    {
+      "provider": "Interswitch Payment Gateways",
+      "title": "International Visa: approved baseline differs from an official public page",
+      "description": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard))."
+    },
+    {
+      "provider": "Interswitch Payment Gateways",
+      "title": "International Mastercard: approved baseline differs from an official public page",
+      "description": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard))."
+    },
+    {
+      "provider": "Interswitch Payment Gateways",
+      "title": "International AMEX: approved baseline differs from an official public page",
+      "description": "Approved baseline: 3.5%. Public source (official blog) states 4.5% (AMEX) (International cards (AMEX))."
+    },
+    {
+      "provider": "Interswitch Payment Gateways",
+      "title": "International AMEX: approved baseline differs from an official public page",
+      "description": "Approved baseline: 3.5%. Public source (official blog) states 4.5% for AMEX (AMEX)."
+    },
+    {
+      "provider": "Bachs",
+      "title": "Mobile money (GHS): official sources disagree",
+      "description": "bch-docs-fees: 3.5% Ghana (GHS) and Kenya (KES); bch-pricing: Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2%"
+    },
+    {
+      "provider": "Bachs",
+      "title": "Mobile money (KES): official sources disagree",
+      "description": "bch-docs-fees: 3.5% Ghana (GHS) and Kenya (KES); bch-pricing: Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2%"
+    },
+    {
+      "provider": "Bachs",
+      "title": "Bachs international card pricing differs between pricing page and fee documentation",
+      "description": "Pricing page shows international cards at 5% + 40¢. Fee documentation shows Cards 5% + $0.40 Visa, Mastercard, and major digital wallets issued in the US for US-issued cards plus 1.5% for cards issued outside the US (effective 6.5% + $0.4 for most Nigerian buyers' foreign cards)."
+    }
+  ],
+  "snapshot": [
+    {
+      "provider_id": "interswitch",
+      "name": "Interswitch Payment Gateways",
+      "status": "approved_baseline",
+      "rule": "1.5%, capped at NGN 2,000",
+      "verification_status": "provider_supplied_authorised",
+      "fees": {
+        "5000": 75.0,
+        "50000": 750.0,
+        "500000": 2000.0
+      }
+    },
+    {
+      "provider_id": "paystack",
+      "name": "Paystack",
+      "status": "public_observation",
+      "rule": "1.5% + NGN 100 (fixed fee waived under NGN 2,500), capped at NGN 2,000",
+      "verification_status": "automated_extraction",
+      "fees": {
+        "5000": 175.0,
+        "50000": 850.0,
+        "500000": 2000.0
+      }
+    },
+    {
+      "provider_id": "flutterwave",
+      "name": "Flutterwave",
+      "status": "public_observation",
+      "rule": "2%, cap not disclosed",
+      "verification_status": "automated_extraction",
+      "fees": {
+        "5000": 100.0,
+        "50000": 1000.0,
+        "500000": 10000.0
+      }
+    },
+    {
+      "provider_id": "monnify",
+      "name": "Monnify",
+      "status": "unverified",
+      "rule": null,
+      "verification_status": "unverified",
+      "fees": {
+        "5000": null,
+        "50000": null,
+        "500000": null
+      }
+    },
+    {
+      "provider_id": "seerbit",
+      "name": "SeerBit",
+      "status": "public_observation",
+      "rule": "1.5%, capped at NGN 2,000",
+      "verification_status": "automated_extraction",
+      "fees": {
+        "5000": 75.0,
+        "50000": 750.0,
+        "500000": 2000.0
+      }
+    },
+    {
+      "provider_id": "bachs",
+      "name": "Bachs",
+      "status": "public_observation",
+      "rule": "2%, cap not disclosed",
+      "verification_status": "automated_extraction",
+      "fees": {
+        "5000": 100.0,
+        "50000": 1000.0,
+        "500000": 10000.0
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": "ins_local_card_structure",
+      "title": "Local card pricing: same headline rate, different shapes",
+      "what": "Most monitored gateways publish a 1.5%–2.0% local rate, but fixed fees, waivers and caps make the effective cost diverge sharply by ticket size.",
+      "actions": [
+        "Run the simulator with your own merchant ticket-size distribution.",
+        "Validate estimates against actual invoices before external use."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ins_cap_thresholds",
+      "title": "Where fee caps start to matter",
+      "what": "Caps are applied per transaction. Above the threshold, every additional naira of ticket value is processed at no extra fee.",
+      "actions": [
+        "Confirm undisclosed caps through official terms before using comparisons externally."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ins_fixed_fee_paystack",
+      "title": "Paystack: the fixed fee dominates small tickets",
+      "what": "Paystack adds NGN 100 per local transaction, waived below NGN 2,500.",
+      "actions": [
+        "Model the merchant's real distribution in the simulator's distribution mode."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ins_international_spread",
+      "title": "International card pricing spans a wide range",
+      "what": "Published international card rates range from mid-3% to above 6% once issuer-region surcharges are included.",
+      "actions": [
+        "Model international scenarios with explicit FX assumptions; never compare NGN and USD amounts without one."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "ins_settlement_definitions",
+      "title": "“Instant settlement” and “T+1” are not the same measurement",
+      "what": "Some providers describe availability inside a provider balance; others describe settlement into the merchant's bank account.",
+      "actions": [
+        "See Gateway Profiles → Settlement for each provider's recorded definitions."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ins_vat_transparency",
+      "title": "VAT treatment is disclosed unevenly",
+      "what": "Where a source does not state VAT treatment, Pricing Radar shows conditional estimates instead of definitive rankings.",
+      "actions": [
+        "Use the simulator's VAT modes to see where rankings depend on tax assumptions."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ins_disc_e00145e45bf1",
+      "title": "International Visa: approved baseline differs from an official public page",
+      "what": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard)).",
+      "actions": [
+        "Request review by the provider's pricing or content owner.",
+        "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ins_disc_a50577971a49",
+      "title": "International Mastercard: approved baseline differs from an official public page",
+      "what": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard)).",
+      "actions": [
+        "Request review by the provider's pricing or content owner.",
+        "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced."
+      ],
+      "confidence": "high"
+    }
+  ],
+  "coverage": {
+    "Interswitch Payment Gateways": "approved_baseline",
+    "Paystack": "public_observation",
+    "Flutterwave": "public_observation",
+    "Monnify": "unverified",
+    "SeerBit": "public_observation",
+    "Bachs": "public_observation"
+  },
+  "disclosure": "Pricing Radar is an independent personal research and engineering project. The creator works at Interswitch. This site is not an official Interswitch product or communication, and the analysis represents the creator's independent personal work. Interswitch Payment Gateways figures are provider-supplied reference data authorised by the creator for this project; all other figures are taken from providers' official public sources and labelled with their verification status."
+}

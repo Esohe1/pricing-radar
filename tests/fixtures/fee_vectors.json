@@ -1,0 +1,43 @@
+{
+  "description": "Shared fee-engine test vectors. Expected values were calculated by hand. Both radar/fees.py (pytest) and site/assets/js/fees.js (Playwright) must reproduce them exactly.",
+  "rules": {
+    "paystack_local": {"percent": 1.5, "fixed": 100, "fixed_currency": "NGN", "cap": 2000, "cap_currency": "NGN", "cap_status": "stated", "fixed_waived_below": 2500, "waiver_currency": "NGN", "vat": {"treatment": "not_disclosed", "rate": null}},
+    "paystack_intl_ngn": {"percent": 3.9, "fixed": 100, "fixed_currency": "NGN", "cap_status": "none_stated", "vat": {"treatment": "not_disclosed", "rate": null}},
+    "interswitch_local": {"percent": 1.5, "cap": 2000, "cap_currency": "NGN", "cap_status": "stated", "vat": {"treatment": "exclusive", "rate": null}},
+    "interswitch_amex": {"percent": 3.5, "cap_status": "none_stated", "vat": {"treatment": "exclusive", "rate": null}},
+    "flutterwave_local": {"percent": 2.0, "cap": null, "cap_status": "not_disclosed", "vat": {"treatment": "exclusive", "rate": 7.5}},
+    "bachs_virtual_account": {"percent": 1.0, "cap": 300, "cap_currency": "NGN", "cap_status": "stated", "vat": {"treatment": "not_disclosed", "rate": null}},
+    "bachs_global_card": {"percent": 5.0, "fixed": 0.4, "fixed_currency": "USD", "cap_status": "none_stated",
+      "surcharges": [{"label": "Surcharge: card issued outside the US", "percent": 1.5, "condition": "non_us_issued"},
+                     {"label": "3-D Secure fee (when used)", "fixed": 0.03, "fixed_currency": "USD", "condition": "three_ds"}],
+      "vat": {"treatment": "not_disclosed", "rate": null}},
+    "bachs_usd_withdrawal": {"percent": 1.0, "minimum": 1.0, "min_currency": "USD", "cap": 15, "cap_currency": "USD", "cap_status": "stated"}
+  },
+  "vectors": [
+    {"name": "Paystack: NGN 2,499 is below the waiver threshold — fixed fee waived", "rule": "paystack_local", "amount": 2499, "fee": 37.49, "flags_include": ["fixed_fee_waived"]},
+    {"name": "Paystack: NGN 2,500 is NOT below the threshold — fixed fee applies", "rule": "paystack_local", "amount": 2500, "fee": 137.5, "flags_exclude": ["fixed_fee_waived"]},
+    {"name": "Paystack: NGN 100,000 → 1,500 + 100", "rule": "paystack_local", "amount": 100000, "fee": 1600},
+    {"name": "Paystack: cap binds per transaction at NGN 2,000", "rule": "paystack_local", "amount": 2000000, "fee": 2000, "flags_include": ["cap_applied"]},
+    {"name": "Paystack: just below cap threshold (126,666)", "rule": "paystack_local", "amount": 126666, "fee": 1999.99, "flags_exclude": ["cap_applied"]},
+    {"name": "Paystack international NGN card: 3.9% + NGN 100, uncapped", "rule": "paystack_intl_ngn", "amount": 50000, "fee": 2050},
+    {"name": "Interswitch: NGN 100,000 → 1.5%", "rule": "interswitch_local", "amount": 100000, "fee": 1500},
+    {"name": "Interswitch: cap at NGN 2,000 on NGN 200,000", "rule": "interswitch_local", "amount": 200000, "fee": 2000, "flags_include": ["cap_applied"]},
+    {"name": "Interswitch: VAT added where stated VAT-exclusive (7.5% default)", "rule": "interswitch_local", "amount": 100000, "vat_mode": "add_where_exclusive", "fee": 1612.5, "vat": 112.5},
+    {"name": "Interswitch AMEX 3.5% on USD 200", "rule": "interswitch_amex", "amount": 200, "txn_currency": "USD", "fee": 7.0},
+    {"name": "Flutterwave: cap not disclosed — uncapped estimate, flagged", "rule": "flutterwave_local", "amount": 1000000, "fee": 20000, "flags_include": ["cap_not_disclosed"]},
+    {"name": "Flutterwave: 7.5% VAT where stated exclusive", "rule": "flutterwave_local", "amount": 1000000, "vat_mode": "add_where_exclusive", "fee": 21500, "vat": 1500},
+    {"name": "Paystack: VAT unknown is flagged, not assumed, in 'where exclusive' mode", "rule": "paystack_local", "amount": 100000, "vat_mode": "add_where_exclusive", "fee": 1600, "flags_include": ["vat_status_unknown"]},
+    {"name": "Paystack: VAT assumed only in 'exclusive or unknown' mode", "rule": "paystack_local", "amount": 100000, "vat_mode": "add_where_exclusive_or_unknown", "fee": 1720, "flags_include": ["vat_assumed"]},
+    {"name": "Bachs virtual account: 1% capped at NGN 300", "rule": "bachs_virtual_account", "amount": 50000, "fee": 300, "flags_include": ["cap_applied"]},
+    {"name": "Bachs global card, US-issued, USD 100: 5% + $0.40 (matches pricing page example $5.40)", "rule": "bachs_global_card", "amount": 100, "txn_currency": "USD", "issuer_region": "us", "fee": 5.4},
+    {"name": "Bachs global card, non-US-issued, USD 100: + 1.5% surcharge", "rule": "bachs_global_card", "amount": 100, "txn_currency": "USD", "issuer_region": "non_us", "fee": 6.9, "flags_include": ["surcharge_applied"]},
+    {"name": "Bachs global card, non-US with 3-D Secure: + $0.03", "rule": "bachs_global_card", "amount": 100, "txn_currency": "USD", "issuer_region": "non_us", "include_3ds": true, "fee": 6.93},
+    {"name": "Bachs global card priced in NGN with explicit FX (1,500): USD fixed fee converted", "rule": "bachs_global_card", "amount": 150000, "txn_currency": "NGN", "issuer_region": "non_us", "fx": {"USD/NGN": 1500}, "fee": 10350, "flags_include": ["fx_converted"]},
+    {"name": "Bachs global card priced in NGN WITHOUT FX: refused", "rule": "bachs_global_card", "amount": 150000, "txn_currency": "NGN", "issuer_region": "non_us", "expect_fx_error": true},
+    {"name": "Paystack NGN fixed fee on a USD transaction requires FX", "rule": "paystack_intl_ngn", "amount": 100, "txn_currency": "USD", "expect_fx_error": true},
+    {"name": "Bachs USD withdrawal: minimum $1 applies to $80", "rule": "bachs_usd_withdrawal", "amount": 80, "txn_currency": "USD", "fee": 1.0, "flags_include": ["minimum_applied"]},
+    {"name": "Bachs USD withdrawal: cap $15 applies to $10,000", "rule": "bachs_usd_withdrawal", "amount": 10000, "txn_currency": "USD", "fee": 15.0, "flags_include": ["cap_applied"]},
+    {"name": "Negotiated override: Interswitch 1.2% capped at NGN 1,500 on NGN 100,000", "rule": "interswitch_local", "amount": 100000, "override": {"percent": 1.2, "cap": 1500}, "fee": 1200, "flags_include": ["negotiated_override"]},
+    {"name": "Negotiated override cap binds: NGN 200,000 → 1,500", "rule": "interswitch_local", "amount": 200000, "override": {"percent": 1.2, "cap": 1500}, "fee": 1500}
+  ]
+}

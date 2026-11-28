@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "baselines": [
+    {
+      "provider_id": "interswitch",
+      "product": "Interswitch Payment Gateways",
+      "label": "Provider-supplied, authorised reference data",
+      "authorised_by": "Project creator",
+      "authorised_on": "2026-11-28T00:00:00Z",
+      "statement": "This information was supplied and authorised for use by the project creator. It was not independently measured or extracted from a public website. Automated public observations are stored separately; any difference is raised as a source discrepancy for review and never silently replaces this baseline.",
+      "source": {"id": "isw-approved-baseline", "url": "https://interswitchgroup.com/ipg", "type": "provider_supplied"},
+      "items": [
+        {"category": "collection_fee", "metric": "local_fee", "method": "all_local", "card_region": "domestic", "network": "any", "currency": "NGN",
+         "label": "Local transactions", "value": {"kind": "fee", "status": "published", "percent": 1.5, "fixed": null, "cap": 2000, "cap_currency": "NGN", "cap_status": "stated", "text": "1.5%, capped at NGN 2,000; no additional fixed fee"}},
+        {"category": "collection_fee", "metric": "international_fee", "method": "card", "card_region": "international", "network": "visa", "currency": "any",
+         "label": "International Visa", "value": {"kind": "fee", "status": "published", "percent": 3.8, "fixed": null, "cap": null, "cap_status": "none_stated", "text": "3.8%"}},
+        {"category": "collection_fee", "metric": "international_fee", "method": "card", "card_region": "international", "network": "mastercard", "currency": "any",
+         "label": "International Mastercard", "value": {"kind": "fee", "status": "published", "percent": 3.8, "fixed": null, "cap": null, "cap_status": "none_stated", "text": "3.8%"}},
+        {"category": "collection_fee", "metric": "international_fee", "method": "card", "card_region": "international", "network": "amex", "currency": "any",
+         "label": "International AMEX", "value": {"kind": "fee", "status": "published", "percent": 3.5, "fixed": null, "cap": null, "cap_status": "none_stated", "text": "3.5%"}},
+        {"category": "platform_fee", "metric": "setup_fee", "currency": "any", "label": "Setup fee", "value": {"kind": "status", "status": "stated_none", "text": "None"}},
+        {"category": "platform_fee", "metric": "integration_fee", "currency": "any", "label": "Integration fee", "value": {"kind": "status", "status": "stated_none", "text": "None"}},
+        {"category": "settlement", "metric": "bank_settlement", "method": "local", "currency": "NGN", "label": "Settlement to bank",
+         "value": {"kind": "settlement", "status": "published", "days": 1, "basis": "business_days", "text": "Next business day (T+1)"}},
+        {"category": "feature", "metric": "feature:usd_settlement", "currency": "any", "label": "USD settlement", "value": {"kind": "status", "status": "available", "text": "Available in USD"}},
+        {"category": "feature", "metric": "feature:invoicing", "currency": "any", "label": "Payment invoicing", "value": {"kind": "status", "status": "available", "text": "Available"}},
+        {"category": "feature", "metric": "feature:recurring_billing", "currency": "any", "label": "Recurring billing", "value": {"kind": "status", "status": "available", "text": "Available"}},
+        {"category": "payment_method", "metric": "method:verve", "currency": "any", "label": "Verve", "value": {"kind": "status", "status": "available", "text": "Verve"}},
+        {"category": "payment_method", "metric": "method:visa", "currency": "any", "label": "Visa", "value": {"kind": "status", "status": "available", "text": "Visa"}},
+        {"category": "payment_method", "metric": "method:mastercard", "currency": "any", "label": "Mastercard", "value": {"kind": "status", "status": "available", "text": "Mastercard"}},
+        {"category": "payment_method", "metric": "method:amex", "currency": "any", "label": "American Express", "value": {"kind": "status", "status": "available", "text": "AMEX"}},
+        {"category": "payment_method", "metric": "method:bank_transfer", "currency": "any", "label": "Bank transfer", "value": {"kind": "status", "status": "available", "text": "Bank transfer"}},
+        {"category": "payment_method", "metric": "method:ussd", "currency": "any", "label": "USSD", "value": {"kind": "status", "status": "available", "text": "USSD"}},
+        {"category": "payment_method", "metric": "method:quickteller", "currency": "any", "label": "Quickteller", "value": {"kind": "status", "status": "available", "text": "Quickteller"}},
+        {"category": "payment_method", "metric": "method:google_pay", "currency": "any", "label": "Google Pay", "value": {"kind": "status", "status": "available", "text": "Google Pay"}},
+        {"category": "payment_method", "metric": "method:opay", "currency": "any", "label": "OPay", "value": {"kind": "status", "status": "available", "text": "OPay"}},
+        {"category": "payment_method", "metric": "method:pocket", "currency": "any", "label": "Pocket", "value": {"kind": "status", "status": "available", "text": "Pocket"}},
+        {"category": "payment_method", "metric": "method:palmpay", "currency": "any", "label": "PalmPay", "value": {"kind": "status", "status": "available", "text": "PalmPay"}},
+        {"category": "claim", "metric": "claim:reliability", "currency": "any", "label": "Reported transaction success rate",
+         "value": {"kind": "claim", "status": "published", "text": "99.8% reported transaction success rate (provider-reported; not independently verified)"}},
+        {"category": "claim", "metric": "claim:security", "currency": "any", "label": "Security and compliance",
+         "value": {"kind": "claim", "status": "published", "text": "PCI DSS compliant; real-time fraud monitoring"}},
+        {"category": "claim", "metric": "claim:track_record", "currency": "any", "label": "Track record",
+         "value": {"kind": "claim", "status": "published", "text": "Over 20 years of payment infrastructure"}}
+      ]
+    }
+  ]
+}

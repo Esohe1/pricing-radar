@@ -1,0 +1,33 @@
+name: Test alert (TEST notification)
+
+# Manual only. Runs the real pipeline on isolated fixture data in a temporary directory,
+# simulates a price change and opens a clearly labelled [TEST] issue. Nothing is written
+# to data/ and nothing is committed, so TEST events never enter the live pricing history.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Send TEST alert
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RADAR_WEBHOOK_URL: ${{ secrets.RADAR_WEBHOOK_URL }}
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+        run: python -m radar test-alert
+      - name: Confirm live history untouched
+        run: git diff --exit-code -- data

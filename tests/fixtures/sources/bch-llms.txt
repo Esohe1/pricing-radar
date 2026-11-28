@@ -1,0 +1,41 @@
+# Bachs
+> Payments and billing infrastructure for internet businesses. Accept payments globally through hosted or overlay checkout, run subscriptions and free trials, and settle in your currency. REST API with a full sandbox.
+- Treat webhooks (for example collection.succeeded) as the source of truth for fulfilment, never client-side events or redirects.
+- Subscriptions are created by completing a checkout for a recurring product. There is no direct create-subscription endpoint.
+- [Documentation](https://docs.bachs.io/index): Your customer pays in naira or shillings. You settle in dollars or naira. Guides, references and working code for Bachs payments, billing, payouts and sub accounts.
+- [How Bachs works](https://docs.bachs.io/concepts/overview): The mental model behind every Bachs integration: who is involved, how a payment moves from checkout to payout, which currencies sit where, and how the sandbox relates to live.
+- [Set up your development environment](https://docs.bachs.io/get-started/development-environment): Get a sandbox key, the Bachs CLI and a server SDK ready, and send your first request to the sandbox.
+- [Build with AI using the Bachs skill](https://docs.bachs.io/build/ai/skills): Install the Bachs skill once, and your AI coding assistant follows the Bachs rules on every task: payments, subscriptions, marketplaces and pre-launch reviews.
+- [Connect Bachs to an AI app](https://docs.bachs.io/build/ai/mcp): Connect your Bachs account to Claude, ChatGPT, Cursor or another AI app, and ask about your payments, payouts, disputes, compliance and API calls in plain words. Read-only, and you can disconnect it at any time.
+- [Use tested AI prompts](https://docs.bachs.io/build/ai/prompts): Three tested prompts that get a coding assistant to build Bachs one-time payments or subscriptions in your app, or review your integration before go-live. Nothing to install.
+- [Sell SaaS subscriptions](https://docs.bachs.io/build/use-cases/saas-subscriptions): Sell monthly and yearly plans, give access from webhooks, and let customers manage billing themselves. The full flow, end to end, in the sandbox.
+- [Build a marketplace](https://docs.bachs.io/build/use-cases/marketplace): Run a full marketplace sale in the sandbox, from creating a seller to watching its share land.
+- [Try SnapKit, the live demo](https://docs.bachs.io/demo): A fully working storefront on the Bachs sandbox: one-time payments, subscriptions, free trials, pay-what-you-want, and the overlay checkout, all clickable.
+- [Community projects](https://docs.bachs.io/community/overview): SDKs, plugins, and boilerplates built by the Bachs community.
+- [Project directory](https://docs.bachs.io/community/projects): Community-built SDKs, plugins, and boilerplates for Bachs.
+- [How payments work](https://docs.bachs.io/for-you/payins-payouts): How customers pay you, and how you receive your funds.
+### Checkout
+- [Accept a payment with Checkout](https://docs.bachs.io/guides/checkout/checkout-sessions): Create a hosted checkout, send your customer to it, and confirm the payment with a webhook.
+- [Charge in any currency](https://docs.bachs.io/guides/checkout/any-currency-checkout): Price a product in your customer's currency, collect on a local payment method, and settle to the balance you hold.
+- [Set a one-off price for a checkout](https://docs.bachs.io/guides/checkout/adhoc-pricing): Charge a catalog product at a one-off price for a single checkout, without changing your catalog.
+- [Add an overlay checkout](https://docs.bachs.io/guides/checkout/overlay-checkout): Open the Bachs hosted checkout in a modal on your own site with bachs.js, so customers pay without leaving your page.
+- [Discounts and promo codes](https://docs.bachs.io/guides/payments/discounts): Take a percent or a fixed amount off a checkout, and give buyers codes like LAUNCH20 to type on the checkout page.
+- [Charge a saved card](https://docs.bachs.io/guides/payments/charge-a-saved-card): Save a customer's card at checkout, then charge it off-session later with no customer present.
+- [Ask buyers to confirm card payments with 3D Secure](https://docs.bachs.io/guides/disputes/3d-secure): Ask buyers to confirm international card payments with their bank. Choose how often in All Settings, under Checkouts.
+### Subscriptions
+- [How subscriptions work](https://docs.bachs.io/guides/subscriptions/overview): Recurring billing on top of your products. A subscription is one customer's ongoing relationship with a recurring product.
+- [Subscription lifecycle and events](https://docs.bachs.io/guides/subscriptions/lifecycle): Every stage of a subscription from checkout to cancellation, the status it moves to, and the webhook that tells you.
+- [Offer a free trial](https://docs.bachs.io/guides/subscriptions/trials): Give customers a free period before their first charge. The card is saved at checkout and charged when the trial ends.
+- [Change or cancel a subscription](https://docs.bachs.io/guides/subscriptions/manage): Change the plan or the seat count, move a trial, or cancel, using the API or your dashboard.
+- [How proration works](https://docs.bachs.io/guides/subscriptions/proration): How Bachs settles the price difference when a subscription changes mid-cycle.
+- [Recover failed payments](https://docs.bachs.io/guides/subscriptions/failed-payments): How Bachs retries failed renewal charges, emails the customer a link to update their card, and what happens when retries run out.
+- [Set up the customer portal](https://docs.bachs.io/guides/customer-portal/overview): A hosted page where your customers manage their own subscriptions, invoices, cards, and contact details, without you building any of it.
+## Payouts
+- [Payouts](https://docs.bachs.io/guides/payouts/overview): Move money from your Bachs balance to your own bank account, mobile money wallet or crypto wallet.
+- [How payouts work](https://docs.bachs.io/guides/payouts/how-payouts-work): What a payout needs, how one moves from your balance to your destination, and how to tell when it has arrived.
+- [Understand your balance](https://docs.bachs.io/guides/payouts/balances): What is in your Bachs balance, when collected money becomes available to pay out, and how to read it from the API.
+### Send payouts
+- [Create a payout](https://docs.bachs.io/guides/payouts/payout-using-api): Create and track a payout from the dashboard or through the API.
+- [Set up automatic payouts](https://docs.bachs.io/guides/payouts/payout-schedules): Pay out settled customer collections on a schedule, set from the dashboard or the API.
+- [Save and manage payout destinations](https://docs.bachs.io/guides/payouts/destinations): Save the bank accounts and wallets you pay out to, get them approved, choose a default, and change or remove them safely.
+- [Reconcile payouts](https://docs.bachs.io/guides/payouts/reconcile): Match every payout to your own records, check what left your balance against what arrived, and trace a transfer with the receiving bank.

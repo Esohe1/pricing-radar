@@ -1,0 +1,35 @@
+[
+  {
+    "id": "fail_aefcd6b4a748",
+    "scan_id": "scan_20261128T105335_3333",
+    "provider_id": "paystack",
+    "source_id": "psk-pricing",
+    "url": "https://paystack.com/pricing",
+    "kind": "blocked_by_bot_protection",
+    "status_code": 403,
+    "message": "Source is protected by a bot challenge; not bypassed.",
+    "attempted_at": "2026-11-28T10:53:35Z"
+  },
+  {
+    "id": "fail_da53c1b3f9ca",
+    "scan_id": "scan_20261128T105335_3333",
+    "provider_id": "monnify",
+    "source_id": "mnf-pricing",
+    "url": "https://www.monnify.com/pricing",
+    "kind": "blocked_by_bot_protection",
+    "status_code": 403,
+    "message": "Source is protected by a bot challenge; not bypassed.",
+    "attempted_at": "2026-11-28T10:53:35Z"
+  },
+  {
+    "id": "fail_b0158030fe43",
+    "scan_id": "scan_20261128T105335_3333",
+    "provider_id": "monnify",
+    "source_id": "mnf-developers",
+    "url": "https://developers.monnify.com/",
+    "kind": "blocked_by_bot_protection",
+    "status_code": 403,
+    "message": "Source is protected by a bot challenge; not bypassed.",
+    "attempted_at": "2026-11-28T10:53:35Z"
+  }
+]

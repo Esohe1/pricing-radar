@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Unit, integration, export-boundary and workflow tests
+        run: python -m pytest -q -m "not e2e and not live"
+      - name: Install Playwright Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: Browser tests (dashboard rendering, navigation, filters, simulator, CSV, mobile, JS fee engine)
+        run: python -m pytest -q -m e2e
+      - name: Production build
+        run: python -m radar build-site --site-url "https://example.github.io/pricing-radar/"

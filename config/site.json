@@ -1,0 +1,17 @@
+{
+  "product_name": "Pricing Radar",
+  "tagline": "Intelligence behind every transaction.",
+  "description": "An automated competitive intelligence and commercial benchmarking platform for Nigerian payment gateways.",
+  "publisher": "Ese HQ — Marketing, Engineered.",
+  "creator": {
+    "name": "Ese",
+    "title": "Growth Marketing Executive · Marketing Engineering",
+    "bio": "I design and build commercial growth infrastructure — the data pipelines, intelligence systems and decision tools that let marketing and commercial teams act on evidence instead of anecdotes.",
+    "linkedin": "",
+    "website": "",
+    "email_public": ""
+  },
+  "disclosure": "Pricing Radar is an independent personal research and engineering project. The creator works at Interswitch. This site is not an official Interswitch product or communication, and the analysis represents the creator's independent personal work. Interswitch Payment Gateways figures are provider-supplied reference data authorised by the creator for this project; all other figures are taken from providers' official public sources and labelled with their verification status.",
+  "schedule": {"daily_utc": "07:15", "daily_cron": "15 7 * * *", "weekly_utc": "Mon 07:35", "weekly_cron": "35 7 * * 1", "timezone_label": "WAT (UTC+1)"},
+  "fx_assumption_default": {"pair": "USD/NGN", "rate": 1500, "note": "Illustrative default only. Edit in the simulator; Pricing Radar never converts currencies without an explicit assumption."}
+}
