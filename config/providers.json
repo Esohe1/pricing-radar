@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "default_benchmark": "interswitch",
+  "user_agent": "PricingRadar/1.0 (+independent competitive-intelligence research; respects robots.txt)",
+  "defaults": {
+    "timeout_seconds": 25,
+    "retries": 2,
+    "backoff_seconds": 3,
+    "min_interval_seconds": 4
+  },
+  "providers": [
+    {
+      "id": "interswitch",
+      "name": "Interswitch Payment Gateways",
+      "short_name": "Interswitch",
+      "product": "Interswitch Payment Gateways",
+      "country": "NG",
+      "home_currency": "NGN",
+      "website": "https://interswitchgroup.com/ipg",
+      "collector": "interswitch",
+      "enabled": true,
+      "pricing_basis": "approved_baseline",
+      "sources": [
+        {"id": "isw-ipg", "url": "https://interswitchgroup.com/ipg", "type": "official_product_page", "purpose": "payment methods and capabilities"},
+        {"id": "isw-blog-zero-setup", "url": "https://interswitchgroup.com/blog/interswitch-payment-gateway-zero-setup-fees-one-integration/", "type": "official_blog", "purpose": "public pricing statement"},
+        {"id": "isw-blog-redefining", "url": "https://interswitchgroup.com/blog/how-interswitch-payment-gateway-is-redefining-digital-payments-in-nigeria/", "type": "official_blog", "purpose": "public pricing statement"},
+        {"id": "isw-docs", "url": "https://docs.interswitchgroup.com/", "type": "official_documentation", "purpose": "developer integration availability"},
+        {"id": "isw-docs-llms", "url": "https://docs.interswitchgroup.com/llms.txt", "type": "official_documentation", "purpose": "documentation index (settlement, split settlement)"}
+      ]
+    },
+    {
+      "id": "paystack",
+      "name": "Paystack",
+      "short_name": "Paystack",
+      "product": "Paystack Payments",
+      "country": "NG",
+      "home_currency": "NGN",
+      "website": "https://paystack.com",
+      "collector": "paystack",
+      "enabled": true,
+      "pricing_basis": "public_observation",
+      "sources": [
+        {"id": "psk-pricing", "url": "https://paystack.com/pricing", "type": "official_pricing_page", "purpose": "headline pricing"},
+        {"id": "psk-support-pricing", "url": "https://support.paystack.com/en/articles/2130306", "type": "official_support", "purpose": "country-level transaction pricing table"},
+        {"id": "psk-status", "url": "https://status.paystack.com/", "type": "status_page", "purpose": "public status page availability"}
+      ]
+    },
+    {
+      "id": "flutterwave",
+      "name": "Flutterwave",
+      "short_name": "Flutterwave",
+      "product": "Flutterwave Collections",
+      "country": "NG",
+      "home_currency": "NGN",
+      "website": "https://flutterwave.com/ng",
+      "collector": "flutterwave",
+      "enabled": true,
+      "pricing_basis": "public_observation",
+      "sources": [
+        {"id": "flw-pricing", "url": "https://flutterwave.com/ng/pricing/", "type": "official_pricing_page", "purpose": "Nigeria collections and transfer pricing"},
+        {"id": "flw-dev-docs", "url": "https://developer.flutterwave.com/docs", "type": "official_documentation", "purpose": "developer capabilities"},
+        {"id": "flw-status", "url": "https://status.flutterwave.com/", "type": "status_page", "purpose": "public status page availability"}
+      ]
+    },
+    {
+      "id": "monnify",
+      "name": "Monnify",
+      "short_name": "Monnify",
+      "product": "Monnify Payments",
+      "country": "NG",
+      "home_currency": "NGN",
+      "website": "https://www.monnify.com",
+      "collector": "monnify",
+      "enabled": true,
+      "pricing_basis": "public_observation",
+      "sources": [
+        {"id": "mnf-pricing", "url": "https://www.monnify.com/pricing", "type": "official_pricing_page", "purpose": "headline pricing"},
+        {"id": "mnf-developers", "url": "https://developers.monnify.com/", "type": "official_documentation", "purpose": "developer capabilities"}
+      ]
+    },
+    {
+      "id": "seerbit",
+      "name": "SeerBit",
+      "short_name": "SeerBit",
+      "product": "SeerBit Payments",
+      "country": "NG",
+      "home_currency": "NGN",
+      "website": "https://www.seerbit.com",
+      "collector": "seerbit",
+      "enabled": true,
+      "pricing_basis": "public_observation",
+      "sources": [
+        {"id": "sbt-pricing", "url": "https://www.seerbit.com/pricing", "type": "official_pricing_page", "purpose": "multi-country pricing (Nigeria section isolated)"},
+        {"id": "sbt-docs", "url": "https://doc.seerbit.com/", "type": "official_documentation", "purpose": "developer capabilities"}
+      ]
+    },
+    {
+      "id": "bachs",
+      "name": "Bachs",
+      "short_name": "Bachs",
+      "product": "Bachs Payments",
+      "country": "NG",
+      "home_currency": "NGN",
+      "website": "https://bachs.io",
+      "collector": "bachs",
+      "enabled": true,
+      "pricing_basis": "public_observation",
+      "preferred_source": "bch-docs-fees",
+      "sources": [
+        {"id": "bch-docs-fees", "url": "https://docs.bachs.io/for-you/fees", "type": "official_documentation", "purpose": "detailed fee schedule (preferred for benchmark)"},
+        {"id": "bch-pricing", "url": "https://bachs.io/pricing", "type": "official_pricing_page", "purpose": "headline pricing"},
+        {"id": "bch-balances", "url": "https://docs.bachs.io/guides/payouts/balances.md", "type": "official_documentation", "purpose": "balance availability timetable"},
+        {"id": "bch-llms", "url": "https://docs.bachs.io/llms.txt", "type": "official_documentation", "purpose": "documentation index (subscriptions, payouts, sub accounts)"}
+      ]
+    }
+  ]
+}

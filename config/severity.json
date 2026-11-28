@@ -1,0 +1,22 @@
+{
+  "description": "Transparent, editable severity rules. Severity is the highest level triggered by any rule. Reference merchant profiles are illustrative scenarios, not market data.",
+  "reference_scenarios": [
+    {"id": "sme", "label": "SME checkout", "amount": 15000, "monthly_count": 400, "currency": "NGN"},
+    {"id": "ecommerce", "label": "E-commerce", "amount": 45000, "monthly_count": 3000, "currency": "NGN"},
+    {"id": "enterprise", "label": "Large enterprise", "amount": 250000, "monthly_count": 20000, "currency": "NGN"}
+  ],
+  "thresholds": {
+    "rate_change_pp": {"low": 0.05, "medium": 0.2, "high": 0.5},
+    "relative_change_pct": {"low": 2, "medium": 10, "high": 25},
+    "monthly_cost_impact_ngn": {"low": 5000, "medium": 100000, "high": 1000000}
+  },
+  "feature_change_severity": {
+    "available->unavailable": "high",
+    "unavailable->available": "medium",
+    "coming_soon->available": "medium",
+    "default": "low"
+  },
+  "settlement_change_severity": "medium",
+  "material_min_severity": "medium",
+  "stale_after_hours": 72
+}

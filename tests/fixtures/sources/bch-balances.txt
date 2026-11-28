@@ -1,0 +1,8 @@
+Every payment you collect lands in your Bachs balance, in one of the currencies you hold. It arrives as pending, settles, and then becomes available: that is the money you can pay out.
+* **Available** is settled money you can pay out now, or use for a payout fee.
+Your account always holds **USD**, and can also hold **NGN** once it is enabled in **Settings → Payout Destinations and Currencies**. A payment in any other currency is converted into one you hold as it settles, at the rate quoted on the charge.
+| NGN | Immediately |
+| USD, including card payments and crypto | 2 days after the payment |
+| GHS, KES, ZAR, UGX, TZS, ZMW, XAF, XOF, RWF | 1 day after the payment |
+| Any other currency | 1 day after the payment |
+> A card payment that would become available on a Saturday or Sunday moves to the following Monday, because banks do not settle at weekends. Other payment methods keep their date.

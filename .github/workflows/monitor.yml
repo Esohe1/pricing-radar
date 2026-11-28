@@ -1,0 +1,100 @@
+name: Daily pricing monitor
+
+# 08:15 West Africa Time (WAT, UTC+1) = 07:15 UTC.
+on:
+  schedule:
+    - cron: "15 7 * * *"
+  workflow_dispatch:
+    inputs:
+      send_alerts:
+        description: "Create GitHub Issues / webhook alerts for material changes and discrepancies"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+# One data-writing run at a time; queued runs wait instead of being cancelled.
+concurrency:
+  group: pricing-radar-data
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: "1"
+  SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write   # commit updated JSON history
+      issues: write     # change, discrepancy and failure alerts
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: 1 · Install dependencies
+        run: pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: 2 · Run automated tests
+        run: python -m pytest -q -m "not e2e and not live"
+
+      - name: 3–8 · Retrieve sources, validate, compare, detect changes, generate intelligence, update history
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RADAR_WEBHOOK_URL: ${{ secrets.RADAR_WEBHOOK_URL }}
+          SEND_ALERTS: ${{ github.event_name != 'workflow_dispatch' || inputs.send_alerts }}
+        run: |
+          if [ "$SEND_ALERTS" = "true" ]; then python -m radar daily; else python -m radar daily --no-alerts; fi
+
+      - name: Persist historical records
+        run: |
+          git config user.name "pricing-radar[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "No data changes"; exit 0; fi
+          git commit -m "data: daily scan $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep $((i*5)); done
+          echo "::error::Could not push data after 3 attempts"; exit 1
+
+      - name: 9 · Generate public dashboard data and build site
+        run: python -m radar build-site --site-url "$SITE_URL"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Report workflow failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create system-failure --color b60205 --description "Pricing Radar: monitoring failure" --force >/dev/null 2>&1 || true
+          title="[Pricing Radar] Daily workflow failed — $(date -u +%F)"
+          open=$(gh issue list --label system-failure --state open --search "\"$title\" in:title" --json number --jq length)
+          if [ "$open" = "0" ]; then
+            gh issue create --title "$title" --label system-failure --body "The daily monitoring workflow failed. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Previous observations were preserved; no pricing change was inferred."
+          fi
+
+  deploy:
+    needs: monitor
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 10 · Deploy the updated website
+        id: deployment
+        uses: actions/deploy-pages@v4
