@@ -85,7 +85,7 @@ export function md(src) {
     if (/^\s*$/.test(l)) { i++; continue; }
     if (/^<!--/.test(l)) { i++; continue; }
     let m;
-    if ((m = l.match(/^(#{1,4})\s+(.*)/))) { html += `<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`; i++; continue; }
+    if ((m = l.match(/^(#{1,4})\s+(.*)/))) { const h = m[1].length + 1; html += `<h${h}>${inline(m[2])}</h${h}>`; i++; continue; }
     if (/^\|/.test(l)) {
       const rows = [];
       while (i < lines.length && /^\|/.test(lines[i])) { rows.push(lines[i]); i++; }

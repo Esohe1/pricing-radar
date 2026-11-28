@@ -233,7 +233,7 @@ details.more summary { cursor: pointer; font-weight: 600; font-size: 13.5px; col
 .timeline time { font: 12px var(--mono); color: var(--muted); }
 
 /* Markdown */
-.md h1 { font-size: 28px; margin: 0 0 12px; } .md h2 { font-size: 21px; margin: 24px 0 10px; } .md h3 { font-size: 17px; margin: 18px 0 8px; }
+.md h2 { font-size: 28px; margin: 0 0 12px; } .md h3 { font-size: 21px; margin: 24px 0 10px; } .md h4 { font-family: var(--serif); font-weight: 500; font-size: 17px; margin: 18px 0 8px; }
 .md table { margin: 12px 0; border: 1px solid var(--line); }
 .md blockquote { border-left: 3px solid var(--line-2); margin: 10px 0; padding: 2px 14px; color: var(--ink-2); }
 .md code { font-family: var(--mono); font-size: .9em; background: var(--sunken); padding: 1px 5px; border-radius: 4px; }

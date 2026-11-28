@@ -131,6 +131,7 @@ export function renderSimulator(root, ctx) {
   </section>`;
 
   const form = root.querySelector('#simForm');
+  let lastKey = JSON.stringify(sim) + ctx.benchmark;
   const readForm = () => {
     const f = new FormData(form);
     sim.amount = Number(f.get('amount') ?? sim.amount) || sim.amount;
@@ -158,6 +159,9 @@ export function renderSimulator(root, ctx) {
     sim.distMode = dm;
     if (b && b !== ctx.benchmark) { setBenchmark(b); return; }
     if (structural) { renderSimulator(root, ctx); return; }
+    const key = JSON.stringify(sim) + ctx.benchmark;
+    if (key === lastKey) return; // nothing changed (e.g. a blur 'change' event) — keep buttons stable
+    lastKey = key;
     form.querySelector('[name=amount]').previousElementSibling.textContent = `Transaction amount (${sim.txnCcy})`;
     drawResults(root.querySelector('#simOut'), ctx);
   };

@@ -76,7 +76,7 @@ def test_navigation_and_benchmark(page, base_url):
     assert page.locator("nav a[aria-current=page]").inner_text() == "Compare Gateways"
     page.select_option("#benchmark", "paystack")
     page.click("nav >> text=Market Intelligence")
-    assert "Benchmark position: Paystack" in page.inner_text("main")
+    page.wait_for_selector("text=Benchmark position: Paystack")
 
 
 def test_compare_filters_and_csv(page, base_url):
@@ -170,7 +170,8 @@ def test_mobile_layout_and_navigation(browser, base_url):
 
 def test_theme_toggle_and_keyboard(page, base_url):
     page.goto(base_url)
-    page.click("#themeToggle")
-    assert page.evaluate("document.documentElement.getAttribute('data-theme')") in ("dark", "light")
+    page.wait_for_selector("main h1")
     page.keyboard.press("Tab")
     assert page.evaluate("document.activeElement.className") == "skip"
+    page.click("#themeToggle")
+    assert page.evaluate("document.documentElement.getAttribute('data-theme')") in ("dark", "light")
