@@ -160,6 +160,16 @@ def test_alerts_separate_types_and_deduplicate(data_dir, fixtures_dir):
     assert len(gh.issues) == n
 
 
+def test_preexisting_discrepancies_alert_once_when_alerting_enabled(data_dir, fixtures_dir):
+    run(data_dir, fixtures_dir, T[0])  # alerts disabled: discrepancies recorded, nothing sent
+    gh = FakeGH()
+    run_daily(data_dir=data_dir, fetcher=fixture_fetcher(fixtures_dir), mode="fixture", send_alerts=True, now=T[1], gh=gh)
+    disc = [i for i in gh.issues if "source-discrepancy" in i["labels"]]
+    assert len(disc) == len([d for d in State(data_dir).discrepancies if d["active"]]) > 0
+    run_daily(data_dir=data_dir, fetcher=fixture_fetcher(fixtures_dir), mode="fixture", send_alerts=True, now=T[2], gh=gh)
+    assert len([i for i in gh.issues if "source-discrepancy" in i["labels"]]) == len(disc)
+
+
 def test_system_failure_alert_only_for_unexpected_failures(data_dir, fixtures_dir):
     gh = FakeGH()
     run_daily(data_dir=data_dir, fetcher=fixture_fetcher(fixtures_dir), mode="fixture", send_alerts=True, now=T[0], gh=gh)

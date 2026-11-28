@@ -170,7 +170,9 @@ def send_run_alerts(state, run, summary, derived, failures, gh, site_url="") -> 
         ins = change_insight(ev, names.get(ev["provider_id"], ev["provider_id"]))
         title, body, hook = alerting.event_issue(ev, ins, names.get(ev["provider_id"], ev["provider_id"]), site_url)
         out.append(alerting.dispatch(ev["id"], title, body, ["pricing-change", "severity:" + ev["severity"]], state.alerts, gh, hook))
-    for d in derived.get("new_discrepancies", []):
+    # Every active discrepancy that has never been alerted (ledger + issue-marker dedup), not
+    # only those first seen in this run — so data seeded before alerting was enabled still alerts.
+    for d in [x for x in state.discrepancies if x.get("active") and x["id"] not in state.alerts]:
         title, body, hook = alerting.discrepancy_issue(d, names.get(d["provider_id"], d["provider_id"]))
         out.append(alerting.dispatch(d["id"], title, body, ["source-discrepancy"], state.alerts, gh, hook))
     unexpected = [f for f in failures if f["kind"] not in EXPECTED_BLOCK_KINDS]
