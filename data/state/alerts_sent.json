@@ -1,1 +1,37 @@
-{}
+{
+  "disc_e00145e45bf1": {
+    "issue": 4,
+    "recorded_at": "2026-11-28T12:17:34Z",
+    "title": "[Pricing Radar] Source discrepancy — Interswitch Payment Gateways: International Visa: approved baseline differs from an official public page"
+  },
+  "disc_a50577971a49": {
+    "issue": 5,
+    "recorded_at": "2026-11-28T12:17:36Z",
+    "title": "[Pricing Radar] Source discrepancy — Interswitch Payment Gateways: International Mastercard: approved baseline differs from an official public page"
+  },
+  "disc_810d76096269": {
+    "issue": 6,
+    "recorded_at": "2026-11-28T12:17:36Z",
+    "title": "[Pricing Radar] Source discrepancy — Interswitch Payment Gateways: International AMEX: approved baseline differs from an official public page"
+  },
+  "disc_e971423d7b32": {
+    "issue": 7,
+    "recorded_at": "2026-11-28T12:17:38Z",
+    "title": "[Pricing Radar] Source discrepancy — Interswitch Payment Gateways: International AMEX: approved baseline differs from an official public page"
+  },
+  "disc_bd262b361587": {
+    "issue": 8,
+    "recorded_at": "2026-11-28T12:17:39Z",
+    "title": "[Pricing Radar] Source discrepancy — Bachs: Mobile money (GHS): official sources disagree"
+  },
+  "disc_c4c6fa078edb": {
+    "issue": 9,
+    "recorded_at": "2026-11-28T12:17:40Z",
+    "title": "[Pricing Radar] Source discrepancy — Bachs: Mobile money (KES): official sources disagree"
+  },
+  "disc_89c4560291d7": {
+    "issue": 10,
+    "recorded_at": "2026-11-28T12:17:41Z",
+    "title": "[Pricing Radar] Source discrepancy — Bachs: Bachs international card pricing differs between pricing page and fee documentation"
+  }
+}
