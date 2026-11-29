@@ -1,22 +1,22 @@
 {
   "id": "2026-11-29",
   "type": "daily",
-  "generated_at": "2026-11-29T16:16:14Z",
+  "generated_at": "2026-11-29T21:34:38Z",
   "run": {
-    "scan_id": "scan_20261129T161546_a254",
+    "scan_id": "scan_20261129T213409_c804",
     "mode": "live",
-    "started_at": "2026-11-29T16:15:46Z",
+    "started_at": "2026-11-29T21:34:09Z",
     "status": "partial",
     "attempted_sources": 19,
     "successful_sources": 18,
     "failed_sources": 1,
-    "observations": 143,
-    "baselines_established": 0,
+    "observations": 155,
+    "baselines_established": 12,
     "unchanged": 143,
     "changed": 0,
     "extraction_gaps": 0,
     "new_events": 0,
-    "finished_at": "2026-11-29T16:16:14Z"
+    "finished_at": "2026-11-29T21:34:38Z"
   },
   "run_error": false,
   "changes": [],

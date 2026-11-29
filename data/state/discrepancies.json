@@ -1,125 +1,5 @@
 [
   {
-    "id": "disc_e00145e45bf1",
-    "provider_id": "interswitch",
-    "kind": "baseline_vs_public",
-    "metric": "international_fee",
-    "title": "International Visa: approved baseline differs from an official public page",
-    "description": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard)).",
-    "sources": [
-      {
-        "source_id": "isw-approved-baseline",
-        "url": "https://interswitchgroup.com/ipg",
-        "value": "3.8%",
-        "evidence": "Provider-supplied, authorised reference data",
-        "verification_status": "provider_supplied_authorised"
-      },
-      {
-        "source_id": "isw-blog-zero-setup",
-        "url": "https://interswitchgroup.com/blog/interswitch-payment-gateway-zero-setup-fees-one-integration/",
-        "value": "5% (Mastercard and Visa)",
-        "evidence": "al transactions 1.5% , capped at ₦2,000 International transactions 5% (Mastercard and Visa), AMEX 4.5% Built for reliability, engineered for t",
-        "verification_status": "automated_extraction"
-      }
-    ],
-    "preferred_source": "isw-approved-baseline",
-    "resolution_policy": "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced.",
-    "status": "open_review_required",
-    "first_detected": "2026-11-28T10:53:35Z",
-    "last_seen": "2026-11-29T16:15:46Z",
-    "active": true
-  },
-  {
-    "id": "disc_a50577971a49",
-    "provider_id": "interswitch",
-    "kind": "baseline_vs_public",
-    "metric": "international_fee",
-    "title": "International Mastercard: approved baseline differs from an official public page",
-    "description": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard)).",
-    "sources": [
-      {
-        "source_id": "isw-approved-baseline",
-        "url": "https://interswitchgroup.com/ipg",
-        "value": "3.8%",
-        "evidence": "Provider-supplied, authorised reference data",
-        "verification_status": "provider_supplied_authorised"
-      },
-      {
-        "source_id": "isw-blog-zero-setup",
-        "url": "https://interswitchgroup.com/blog/interswitch-payment-gateway-zero-setup-fees-one-integration/",
-        "value": "5% (Mastercard and Visa)",
-        "evidence": "al transactions 1.5% , capped at ₦2,000 International transactions 5% (Mastercard and Visa), AMEX 4.5% Built for reliability, engineered for t",
-        "verification_status": "automated_extraction"
-      }
-    ],
-    "preferred_source": "isw-approved-baseline",
-    "resolution_policy": "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced.",
-    "status": "open_review_required",
-    "first_detected": "2026-11-28T10:53:35Z",
-    "last_seen": "2026-11-29T16:15:46Z",
-    "active": true
-  },
-  {
-    "id": "disc_810d76096269",
-    "provider_id": "interswitch",
-    "kind": "baseline_vs_public",
-    "metric": "international_fee",
-    "title": "International AMEX: approved baseline differs from an official public page",
-    "description": "Approved baseline: 3.5%. Public source (official blog) states 4.5% (AMEX) (International cards (AMEX)).",
-    "sources": [
-      {
-        "source_id": "isw-approved-baseline",
-        "url": "https://interswitchgroup.com/ipg",
-        "value": "3.5%",
-        "evidence": "Provider-supplied, authorised reference data",
-        "verification_status": "provider_supplied_authorised"
-      },
-      {
-        "source_id": "isw-blog-zero-setup",
-        "url": "https://interswitchgroup.com/blog/interswitch-payment-gateway-zero-setup-fees-one-integration/",
-        "value": "4.5% (AMEX)",
-        "evidence": "al transactions 1.5% , capped at ₦2,000 International transactions 5% (Mastercard and Visa), AMEX 4.5% Built for reliability, engineered for t",
-        "verification_status": "automated_extraction"
-      }
-    ],
-    "preferred_source": "isw-approved-baseline",
-    "resolution_policy": "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced.",
-    "status": "open_review_required",
-    "first_detected": "2026-11-28T10:53:35Z",
-    "last_seen": "2026-11-29T16:15:46Z",
-    "active": true
-  },
-  {
-    "id": "disc_e971423d7b32",
-    "provider_id": "interswitch",
-    "kind": "baseline_vs_public",
-    "metric": "international_fee",
-    "title": "International AMEX: approved baseline differs from an official public page",
-    "description": "Approved baseline: 3.5%. Public source (official blog) states 4.5% for AMEX (AMEX).",
-    "sources": [
-      {
-        "source_id": "isw-approved-baseline",
-        "url": "https://interswitchgroup.com/ipg",
-        "value": "3.5%",
-        "evidence": "Provider-supplied, authorised reference data",
-        "verification_status": "provider_supplied_authorised"
-      },
-      {
-        "source_id": "isw-blog-redefining",
-        "url": "https://interswitchgroup.com/blog/how-interswitch-payment-gateway-is-redefining-digital-payments-in-nigeria/",
-        "value": "4.5% for AMEX",
-        "evidence": "0) , 3.8% for international cards , and 4.5% for AMEX (VAT exclusive). Settlement is T+1 , me",
-        "verification_status": "automated_extraction"
-      }
-    ],
-    "preferred_source": "isw-approved-baseline",
-    "resolution_policy": "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced.",
-    "status": "open_review_required",
-    "first_detected": "2026-11-28T10:53:35Z",
-    "last_seen": "2026-11-29T16:15:46Z",
-    "active": true
-  },
-  {
     "id": "disc_bd262b361587",
     "provider_id": "bachs",
     "kind": "cross_source_conflict",
@@ -148,7 +28,7 @@
     "resolution_policy": "Both values preserved. The more specific documentation is preferred where configured; flagged for review.",
     "status": "open_review_required",
     "first_detected": "2026-11-28T10:53:35Z",
-    "last_seen": "2026-11-29T16:15:46Z",
+    "last_seen": "2026-11-29T21:34:09Z",
     "active": true
   },
   {
@@ -180,7 +60,7 @@
     "resolution_policy": "Both values preserved. The more specific documentation is preferred where configured; flagged for review.",
     "status": "open_review_required",
     "first_detected": "2026-11-28T10:53:35Z",
-    "last_seen": "2026-11-29T16:15:46Z",
+    "last_seen": "2026-11-29T21:34:09Z",
     "active": true
   },
   {
@@ -214,7 +94,7 @@
     "resolution_policy": "More specific fee documentation preferred for the provisional benchmark; flagged for review.",
     "status": "open_review_required",
     "first_detected": "2026-11-28T10:53:35Z",
-    "last_seen": "2026-11-29T16:15:46Z",
+    "last_seen": "2026-11-29T21:34:09Z",
     "active": true
   }
 ]
