@@ -195,7 +195,7 @@ function drawResults(out, ctx) {
     const diff = bench ? r.rep.monthly - bench.rep.monthly : null;
     return `<tr class="${r.provider_id === benchmark ? 'is-bench' : ''}">
       <td class="num">${i + 1}${conditional ? '<sup>*</sup>' : ''}</td>
-      <td><b>${esc(r.name)}</b>${r.provider_id === benchmark ? ' <span class="badge b-ok">Benchmark</span>' : ''}<span class="cell-sub">${esc(r.rule.text || '')}</span></td>
+      <td><b>${esc(r.name)}</b>${r.provider_id === benchmark ? ' <span class="badge b-ok">Benchmark</span>' : ''}<span class="cell-sub">${esc(r.rule.text || '')}</span>${r.rule.notes && r.rule.verification_status !== 'provider_supplied_authorised' ? `<span class="cell-sub">${esc(r.rule.notes)}</span>` : ''}</td>
       <td class="num">${money(r.rep.feePerTxn, ccy, 2)}</td>
       <td class="num">${pct(r.effective, 3)}</td>
       <td class="num">${money(r.rep.monthly, ccy)}</td>

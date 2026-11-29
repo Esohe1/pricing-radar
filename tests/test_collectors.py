@@ -90,10 +90,35 @@ def test_interswitch_public_observations_are_not_baseline():
     assert find(r["observations"], metric="claim:reliability")[0]["notes"].startswith("Provider-published claim")
 
 
-def test_blocked_source_is_recorded_not_bypassed():
-    r = collect("monnify")
+def test_blocked_source_is_recorded_not_bypassed(tmp_path):
+    wall = (FIX / "blocked-cloudflare.html").read_text()
+    for name in ("mnf-pricing.html", "mnf-developers.html"):
+        (tmp_path / name).write_text(wall)
+    r = collect("monnify", fixture_fetcher(tmp_path))
     assert r["observations"] == []
     assert {f["kind"] for f in r["failures"]} == {"blocked_by_bot_protection"}
+
+
+def test_monnify_pricing_table():
+    r = collect("monnify")
+    assert r["failures"] == []
+    obs = r["observations"]
+    for meth in ("local_card", "ussd", "bank_transfer"):
+        v = find(obs, metric="local_fee", method=meth)[0]["value"]
+        assert (v["percent"], v["cap"], v["cap_currency"]) == (1.5, 2000, "NGN")
+    bt = find(obs, metric="local_fee", method="bank_transfer")[0]
+    assert "500 FLAT" in bt["notes"] and "does not publish which merchants" in bt["notes"]
+    flat = find(obs, metric="flat_fee_option", method="bank_transfer")[0]["value"]
+    assert (flat["fixed"], flat["fixed_currency"], flat["percent"]) == (500, "NGN", None)
+    intl = find(obs, metric="international_fee")[0]
+    assert intl["value"]["percent"] == 4 and intl["value"]["cap"] is None and intl["value"]["cap_status"] == "none_stated"
+    assert intl["network"] == "cards_generic" and "AMEX not listed" in intl["notes"]
+    assert find(obs, metric="local_fee", method="cash_deposit")[0]["value"]["percent"] == 4
+    tiers = find(obs, metric="transfer_fee")[0]["value"]["tiers"]
+    assert [(t["min"], t["max"], t["fee"]) for t in tiers] == [(0, 9999, 10), (10000, 49999, 20), (50000, None, 40)]
+    assert find(obs, metric="vat")[0]["value"]["treatment"] == "exclusive"
+    assert find(obs, metric="bank_settlement")[0]["value"]["days"] == 0
+    assert find(obs, metric="method:direct_debit")
 
 
 def test_missing_source_is_a_failure_not_zero():

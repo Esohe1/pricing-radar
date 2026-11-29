@@ -16,8 +16,8 @@ Headline percentages hide the real economics of payment processing. Fixed fees, 
 - Blocked sources are recorded as blocked. Bot protection is never bypassed.
 
 ## Status at publication
-- Live retrieval works for 16 of 19 sources; 3 are protected by bot challenges.
-- The first live baseline has 140 observations.
+- On GitHub's runners, live retrieval works for 18 of 19 sources; only Paystack's headline pricing page is protected by a bot challenge, which is never bypassed.
+- All six providers are priced from official sources.
 - The first live scan surfaced 7 source discrepancies across 2 providers.
 - No historical price changes have been observed yet. Monitoring started 28 November 2026, and the first observation of each value is recorded as a baseline, not a change.
 

@@ -1,56 +1,56 @@
 {
   "schema_version": 1,
-  "instructions": "Use this file when automated extraction is unavailable (for example a source protected by a bot challenge). Open the official page in a normal browser, then fill in 'value', set verification_status to 'manually_verified', and record verified_by, verified_on and a short evidence quote. Records left as 'manual_verification_required' are shown on the site as unverified and are excluded from cost estimates.",
+  "instructions": "Use this file when automated extraction is unavailable (for example a source protected by a bot challenge, such as Paystack's headline pricing page). Open the official page in a normal browser, then fill in 'value', set verification_status to 'manually_verified', and record verified_by, verified_on and a short evidence quote. Records left as 'manual_verification_required' are shown on the site as unverified and are excluded from cost estimates.",
   "records": [
     {
-      "provider_id": "monnify", "product": "Monnify Payments",
-      "source": {"id": "mnf-pricing-manual", "url": "https://www.monnify.com/pricing", "type": "manual"},
-      "category": "collection_fee", "metric": "local_fee", "method": "local_card", "card_region": "domestic", "network": "any", "currency": "NGN",
-      "label": "Local cards",
-      "verification_status": "manual_verification_required",
-      "value": {"kind": "status", "status": "unverified", "text": "Monnify's pricing page blocks automated clients with a bot challenge. Awaiting manual verification from the official page."},
-      "evidence": "Automated request returned a bot-protection page (HTTP 403). Not bypassed.",
-      "verified_by": null, "verified_on": null
-    },
-    {
-      "provider_id": "monnify", "product": "Monnify Payments",
-      "source": {"id": "mnf-pricing-manual", "url": "https://www.monnify.com/pricing", "type": "manual"},
-      "category": "collection_fee", "metric": "local_fee", "method": "bank_transfer", "card_region": "domestic", "network": "any", "currency": "NGN",
-      "label": "Bank transfers",
-      "verification_status": "manual_verification_required",
-      "value": {"kind": "status", "status": "unverified", "text": "Awaiting manual verification from the official pricing page."},
-      "evidence": "Automated request returned a bot-protection page (HTTP 403). Not bypassed.",
-      "verified_by": null, "verified_on": null
-    },
-    {
-      "provider_id": "monnify", "product": "Monnify Payments",
-      "source": {"id": "mnf-pricing-manual", "url": "https://www.monnify.com/pricing", "type": "manual"},
-      "category": "settlement", "metric": "bank_settlement", "method": "local", "card_region": "na", "network": "any", "currency": "NGN",
-      "label": "Settlement to bank",
-      "verification_status": "manual_verification_required",
-      "value": {"kind": "status", "status": "not_disclosed", "text": "Not retrievable automatically; awaiting manual verification."},
-      "evidence": "Automated request returned a bot-protection page (HTTP 403). Not bypassed.",
-      "verified_by": null, "verified_on": null
-    },
-    {
-      "provider_id": "paystack", "product": "Paystack Payments",
-      "source": {"id": "psk-pricing-manual", "url": "https://paystack.com/pricing", "type": "manual"},
-      "category": "payout_fee", "metric": "transfer_fee", "method": "bank_transfer_out", "card_region": "na", "network": "any", "currency": "NGN",
+      "provider_id": "paystack",
+      "product": "Paystack Payments",
+      "source": {
+        "id": "psk-pricing-manual",
+        "url": "https://paystack.com/pricing",
+        "type": "manual"
+      },
+      "category": "payout_fee",
+      "metric": "transfer_fee",
+      "method": "bank_transfer_out",
+      "card_region": "na",
+      "network": "any",
+      "currency": "NGN",
       "label": "Transfers to bank",
       "verification_status": "manual_verification_required",
-      "value": {"kind": "status", "status": "unverified", "text": "Paystack's headline pricing page blocks automated clients. Transfer fees are not in the accessible support article."},
+      "value": {
+        "kind": "status",
+        "status": "unverified",
+        "text": "Paystack's headline pricing page blocks automated clients. Transfer fees are not in the accessible support article."
+      },
       "evidence": "Automated request returned a bot-protection page (HTTP 403). Not bypassed.",
-      "verified_by": null, "verified_on": null
+      "verified_by": null,
+      "verified_on": null
     },
     {
-      "provider_id": "paystack", "product": "Paystack Payments",
-      "source": {"id": "psk-pricing-manual", "url": "https://paystack.com/pricing", "type": "manual"},
-      "category": "settlement", "metric": "bank_settlement", "method": "local", "card_region": "na", "network": "any", "currency": "NGN",
+      "provider_id": "paystack",
+      "product": "Paystack Payments",
+      "source": {
+        "id": "psk-pricing-manual",
+        "url": "https://paystack.com/pricing",
+        "type": "manual"
+      },
+      "category": "settlement",
+      "metric": "bank_settlement",
+      "method": "local",
+      "card_region": "na",
+      "network": "any",
+      "currency": "NGN",
       "label": "Settlement to bank",
       "verification_status": "manual_verification_required",
-      "value": {"kind": "status", "status": "not_disclosed", "text": "Settlement timeline not stated in the accessible support article; awaiting manual verification."},
+      "value": {
+        "kind": "status",
+        "status": "not_disclosed",
+        "text": "Settlement timeline not stated in the accessible support article; awaiting manual verification."
+      },
       "evidence": "Support article states charges are deducted and 'we settle the difference via your payouts' without a timeline.",
-      "verified_by": null, "verified_on": null
+      "verified_by": null,
+      "verified_on": null
     }
   ]
 }

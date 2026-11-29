@@ -27,7 +27,7 @@ EVENT_FIELDS = ("id", "provider_id", "product", "country", "currency", "category
                 "previous_value", "new_value", "changes", "previous_observed_at", "observed_at", "source_id", "source_url",
                 "source_type", "evidence", "verification_status", "severity", "material", "impact_estimate", "test")
 DISC_FIELDS = ("id", "provider_id", "kind", "metric", "title", "description", "sources", "preferred_source", "resolution_policy",
-               "status", "first_detected", "last_seen", "active", "country", "currency")
+               "status", "first_detected", "last_seen", "active", "country", "currency", "superseded_by")
 FAIL_FIELDS = ("provider_id", "source_id", "url", "kind", "status_code", "message", "attempted_at", "scan_id")
 RUN_FIELDS = ("scan_id", "mode", "started_at", "finished_at", "status", "attempted_sources", "successful_sources", "failed_sources",
               "observations", "baselines_established", "unchanged", "changed", "extraction_gaps", "new_events")

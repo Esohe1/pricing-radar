@@ -70,6 +70,14 @@ class GitHub:
         r.raise_for_status()
         return r.json()["number"]
 
+    def update_issue(self, number: int, **fields) -> None:
+        r = self.s.patch(f"{self.api}/repos/{self.repo}/issues/{number}", json=fields, timeout=30)
+        r.raise_for_status()
+
+    def comment(self, number: int, body: str) -> None:
+        r = self.s.post(f"{self.api}/repos/{self.repo}/issues/{number}/comments", json={"body": body}, timeout=30)
+        r.raise_for_status()
+
 
 def send_webhook(text: str, test: bool = False) -> Optional[int]:
     url = os.environ.get("RADAR_WEBHOOK_URL")

@@ -97,7 +97,7 @@ Open `config/site.json` on github.com, click the pencil icon, edit `creator` (na
 
 ## 10. Fill the manual verification queue (optional, recommended)
 
-Monnify's pricing page, and Paystack's headline pricing page, block automated clients. To add verified figures:
+Paystack's headline pricing page blocks automated clients, so Paystack's payout fees and settlement timeline are queued for manual verification. Monnify is now read automatically from its official pricing table. To add verified figures:
 
 1. Open the official page in your own browser.
 2. Edit `data/manual/manual_records.json` on github.com:
@@ -121,12 +121,10 @@ GitHub may start scheduled runs a few minutes late. GitHub also pauses scheduled
 
 ## Verified features
 
-These were verified in the build session. See `launch-assets/07-implementation-and-test-results.md` for details.
+See `launch-assets/07-implementation-and-test-results.md` for details and dates.
 
-- Live retrieval from 16 of 19 official sources. The other 3 are bot-protected and were logged, not bypassed.
-- The first-run baseline from live data contains 140 observations.
-- 79 automated unit, integration, export-boundary and workflow tests pass.
-- 6 live-retrieval tests pass.
+- On GitHub's runners, live retrieval succeeds for 18 of 19 official sources. Only paystack.com/pricing is bot-protected; it is logged, never bypassed. All six providers are priced from official sources.
+- Every automated test passes in CI on GitHub: unit, integration, export-boundary and workflow tests, plus the 9 Playwright browser tests and a production build.
 - The JavaScript fee engine matches all 25 shared test vectors in a real browser.
 - All 16 dashboard routes render with no console errors under a `/pricing-radar/` sub-path.
 - No horizontal scrolling at 375 px phone width.
@@ -135,8 +133,9 @@ These were verified in the build session. See `launch-assets/07-implementation-a
 
 ## Known limitations
 
-- **Playwright browser tests were not run on the build machine** because it had too little free disk space to install Chromium. The same checks were done by hand in a real browser during the build, and the full Playwright suite runs in the **CI** workflow on GitHub. Confirm it passes on your first pull request.
-- **Monnify pricing is unverified** until you add a manual record (step 10). Paystack's transfer fees and settlement timeline are not in its accessible support article, so they show as unverified or not disclosed.
+- Playwright browser tests run in the **CI** workflow on GitHub rather than on the build machine, which has too little free disk space for Chromium.
+- **Monnify's "₦500 FLAT" option** is shown beside its 1.5% capped bank-transfer and direct-debit rate. Monnify doesn't publish who qualifies, so estimates use 1.5% capped at NGN 2,000. Confirm with Monnify before quoting the flat option.
+- Paystack's transfer fees and settlement timeline are not in its accessible support article, so they show as unverified or not disclosed (step 10).
 - Only published standard pricing is covered; negotiated rates are not visible.
 - Feature availability reflects what providers publish. "Not verified" means no monitored source confirms it either way.
 - Extraction depends on page structure. If a provider redesigns a page, the run reports an extraction failure (a `system-failure` issue) rather than a price change, and the matching parser in `radar/collectors/` needs updating.

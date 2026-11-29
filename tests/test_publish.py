@@ -59,7 +59,7 @@ def test_subpath_meta_and_placeholders(built):
 def test_meta_reflects_fixture_mode(built):
     meta = json.loads((built / "data" / "meta.json").read_text())
     assert meta["data_mode"] == "fixture" and meta["provider_count"] == 6
-    assert "interswitch" in meta["providers_priced"] and "monnify" not in meta["providers_priced"]
+    assert set(meta["providers_priced"]) == {"interswitch", "paystack", "flutterwave", "monnify", "seerbit", "bachs"}
 
 
 def test_secret_scanner_blocks_leaks():

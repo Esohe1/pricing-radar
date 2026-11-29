@@ -81,7 +81,9 @@ All providers go through the same fee engine, the same comparison rules and the 
 
 - **Interswitch Payment Gateways** uses the approved baseline in `data/baselines/approved_baselines.json`. Its public pages are still scanned. Any difference is raised as a discrepancy and **never** silently replaces the baseline.
 - **Bachs** publishes conflicting information on its pricing page and in its fee documentation. Both are kept, and the more specific documentation is preferred (`preferred_source`). The conflict is flagged.
-- **Monnify** and Paystack's headline pricing page block automated clients. The block is recorded, and manual verification records explain the gap. Pricing stays *unverified* and out of cost estimates until someone verifies it manually.
+- **Monnify** is read from its official pricing table: 1.5% capped at NGN 2,000 for bank transfer, direct debit, local cards and USSD; 4% for international cards (no cap stated); 4% cash collection; payouts NGN 10 / 20 / 40; VAT exclusive; same-day settlement. The table also shows "/ ₦500 FLAT" beside bank transfer and direct debit. Monnify doesn't publish which merchants or transactions that option applies to, so it is recorded and displayed but **not** used in cost estimates.
+- Paystack's headline pricing page blocks automated clients. The block is recorded, never bypassed. Paystack is priced from its official support article; its payout fees and settlement timeline stay *unverified* until someone verifies them manually.
+- When several official public pages state the same value that differs from a baseline, they are **consolidated into one discrepancy** (and one alert) carrying evidence from every source.
 - Missing data is never treated as a zero fee or an unsupported feature.
 - NGN and USD amounts are never compared without an explicit exchange-rate assumption.
 

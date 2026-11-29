@@ -175,11 +175,18 @@ def _fee_fields(v: dict) -> tuple:
 
 
 def baseline_discrepancies(baselines: List[dict], public: List[dict]) -> List[dict]:
-    """Approved baseline vs automated public observation for the same provider."""
+    """Approved baseline vs automated public observations for the same provider.
+
+    Public sources that state the *same* differing value for one baseline rule are consolidated
+    into a single discrepancy that carries evidence from every source. Its ID is the one the
+    first source (by source ID) would have had alone, so an existing alert is kept; the IDs of
+    the other per-source records are listed in ``merged_ids`` so they can be marked superseded.
+    """
     out = []
     for b in baselines:
         if b["category"] != "collection_fee":
             continue
+        groups: Dict[tuple, List[dict]] = {}
         for p in public:
             if p["provider_id"] != b["provider_id"] or p["metric"] != b["metric"] or p["card_region"] != b["card_region"]:
                 continue
@@ -189,18 +196,22 @@ def baseline_discrepancies(baselines: List[dict], public: List[dict]) -> List[di
                 continue
             if _fee_fields(b["value"]) == _fee_fields(p["value"]):
                 continue
+            groups.setdefault(_fee_fields(p["value"]), []).append(p)
+        for _, ps in sorted(groups.items(), key=lambda kv: str(kv[0])):
+            ps = sorted(ps, key=lambda o: (o["source_id"], o["key"]))
+            ids = ["disc_" + sha("baseline", b["key"], p["key"], b["fingerprint"], p["fingerprint"]) for p in ps]
+            stated = "; ".join(f"{p['source_type'].replace('_', ' ')} `{p['source_id']}` states {p['value'].get('text')} ({p['label']})" for p in ps)
+            n = f"{len(ps)} official public sources" if len(ps) > 1 else "Public source"
             out.append({
-                "id": "disc_" + sha("baseline", b["key"], p["key"], b["fingerprint"], p["fingerprint"]),
+                "id": ids[0], "merged_ids": ids,
                 "provider_id": b["provider_id"], "kind": "baseline_vs_public", "metric": b["metric"],
-                "title": f"{b['label']}: approved baseline differs from an official public page",
-                "description": (f"Approved baseline: {b['value'].get('text')}. Public source ({p['source_type'].replace('_', ' ')}) states "
-                                f"{p['value'].get('text')} ({p['label']})."),
+                "title": f"{b['label']}: approved baseline differs from " + ("official public pages" if len(ps) > 1 else "an official public page"),
+                "description": f"Approved baseline: {b['value'].get('text')}. {n}: {stated}.",
                 "sources": [
                     {"source_id": b["source_id"], "url": b["source_url"], "value": b["value"].get("text"),
                      "evidence": "Provider-supplied, authorised reference data", "verification_status": b["verification_status"]},
-                    {"source_id": p["source_id"], "url": p["source_url"], "value": p["value"].get("text"), "evidence": p["evidence"],
-                     "verification_status": p["verification_status"]},
-                ],
+                ] + [{"source_id": p["source_id"], "url": p["source_url"], "value": p["value"].get("text"), "evidence": p["evidence"],
+                      "verification_status": p["verification_status"]} for p in ps],
                 "preferred_source": b["source_id"],
                 "resolution_policy": "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced.",
                 "status": "open_review_required",
@@ -243,15 +254,24 @@ def merge_discrepancies(state, found: List[dict], now: str, provider_pref: Dict[
         if d.get("preferred_source") is None and provider_pref.get(d["provider_id"]):
             d["preferred_source"] = provider_pref[d["provider_id"]]
         if d["id"] in by_id:
-            by_id[d["id"]]["last_seen"] = now
-            by_id[d["id"]]["active"] = True
+            cur = by_id[d["id"]]
+            cur["last_seen"] = now
+            cur["active"] = True
+            cur.pop("superseded_by", None)
+            # Keep the stored record in step with the current evidence (e.g. a source consolidated in).
+            for k in ("title", "description", "sources", "merged_ids"):
+                if k in d:
+                    cur[k] = d[k]
         else:
             d = dict(d, first_detected=now, last_seen=now, active=True)
             state.discrepancies.append(d)
             by_id[d["id"]] = d
             new.append(d)
     seen = {d["id"] for d in found}
+    merged_into = {m: d["id"] for d in found for m in d.get("merged_ids", []) if m != d["id"]}
     for d in state.discrepancies:
         if d["id"] not in seen:
             d["active"] = False
+            if d["id"] in merged_into:
+                d["superseded_by"] = merged_into[d["id"]]
     return new

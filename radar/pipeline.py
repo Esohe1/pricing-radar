@@ -175,11 +175,53 @@ def send_run_alerts(state, run, summary, derived, failures, gh, site_url="") -> 
     for d in [x for x in state.discrepancies if x.get("active") and x["id"] not in state.alerts]:
         title, body, hook = alerting.discrepancy_issue(d, names.get(d["provider_id"], d["provider_id"]))
         out.append(alerting.dispatch(d["id"], title, body, ["source-discrepancy"], state.alerts, gh, hook))
+    out += reconcile_discrepancy_issues(state, gh, names)
     unexpected = [f for f in failures if f["kind"] not in EXPECTED_BLOCK_KINDS]
     if run["status"] in ("error", "failed") or unexpected:
         sig = "sysfail_" + sha(run["status"], sorted((f["source_id"], f["kind"]) for f in unexpected))
         title, body, hook = alerting.failure_issue(run, unexpected or failures)
         out.append(alerting.dispatch(sig, title, body, ["system-failure"], state.alerts, gh, hook))
+    return out
+
+
+def _sources_sig(d: dict) -> str:
+    return sha(sorted((s["source_id"], s.get("value")) for s in d["sources"]))
+
+
+def reconcile_discrepancy_issues(state, gh, names: dict) -> List[dict]:
+    """Keep already-open discrepancy issues in step with consolidation.
+
+    * An alerted discrepancy whose evidence gained sources has its issue body rewritten, so one
+      issue carries the evidence from every source (dedup marker preserved).
+    * An alerted discrepancy now superseded by a consolidated one has its issue closed with a
+      pointer to the surviving issue.
+    """
+    out = []
+    if gh is None or not hasattr(gh, "update_issue"):
+        return out
+    by_id = {d["id"]: d for d in state.discrepancies}
+    for d in state.discrepancies:
+        led = state.alerts.get(d["id"])
+        if not led or not led.get("issue"):
+            continue
+        if d.get("active"):
+            sig = _sources_sig(d)
+            if "sources_sig" not in led and len(d.get("merged_ids", [])) <= 1:
+                led["sources_sig"] = sig  # legacy entry, evidence unchanged
+            if led.get("sources_sig") != sig:
+                title, body, _ = alerting.discrepancy_issue(d, names.get(d["provider_id"], d["provider_id"]))
+                gh.update_issue(led["issue"], title=title, body=body + f"\n\n<!-- pricing-radar:{d['id']} -->\n")
+                led.update(sources_sig=sig, title=title, updated_at=utcnow())
+                out.append({"id": d["id"], "status": "updated", "issue": led["issue"]})
+        elif d.get("superseded_by") and not led.get("closed"):
+            target = state.alerts.get(d["superseded_by"], {}).get("issue")
+            if not target or not by_id.get(d["superseded_by"], {}).get("active"):
+                continue
+            gh.comment(led["issue"], f"Consolidated into #{target}, which now lists the evidence from every official source that states "
+                                     f"this value. Closing this duplicate. (Discrepancy `{d['id']}` superseded by `{d['superseded_by']}`.)")
+            gh.update_issue(led["issue"], state="closed", state_reason="not_planned")
+            led.update(closed=True, superseded_by=d["superseded_by"], closed_at=utcnow())
+            out.append({"id": d["id"], "status": "closed_superseded", "issue": led["issue"], "into": target})
     return out
 
 
