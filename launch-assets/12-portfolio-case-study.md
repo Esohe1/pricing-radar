@@ -23,7 +23,7 @@ Build commercial growth infrastructure: a system that continuously answers "what
 ## What it does today (verified)
 - Monitors 19 official sources across six gateways. On GitHub's runners 18 are retrieved automatically; 1 (Paystack's headline page) is bot-protected and logged, never bypassed.
 - All six providers are priced from official sources; the first live baseline (28 Nov 2026) had 140 observations and grows with every scan.
-- The first scan found seven conflicts between official sources across two providers.
+- The first scan found three conflicts between a provider's own official pages (Bachs).
 - The full automated suite passes in CI on GitHub, including 9 Playwright browser tests.
 
 ## What I'd highlight to a commercial leader

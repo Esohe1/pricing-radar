@@ -78,16 +78,21 @@ def derive(state: State, now: str) -> dict:
     base = config.baseline_observations(state.dir)
     manual = config.manual_observations(state.dir)
     pub = public_latest(state)
-    found = baseline_discrepancies(base, pub) + cross_source_discrepancies(pub)
+    quiet = config.baseline_only_providers()
+    withdraw_discrepancies(state, quiet)
+    found = ([d for d in baseline_discrepancies(base, pub) if d["provider_id"] not in quiet]
+             + [d for d in cross_source_discrepancies(pub) if d["provider_id"] not in quiet])
     for p in provs:  # provider-specific conflict rules on the latest preserved observations
-        found += get_collector(p).cross_source_checks([o for o in pub if o["provider_id"] == p["id"]])
+        found += [d for d in get_collector(p).cross_source_checks([o for o in pub if o["provider_id"] == p["id"]])
+                  if d["provider_id"] not in quiet]
     uniq = {d["id"]: d for d in found}
     new_disc = merge_discrepancies(state, list(uniq.values()), now, {p["id"]: p.get("preferred_source") for p in provs})
     schedules = build_schedules(provs, pub, base, manual)
     fx = {config.site_config()["fx_assumption_default"]["pair"]: config.site_config()["fx_assumption_default"]["rate"]}
     recent_fail = [f for f in state.failures if f["attempted_at"] >= (state.runs[-1]["started_at"] if state.runs else "")]
     names = {p["id"]: p["name"] for p in provs}
-    insights = [change_insight(e, names.get(e["provider_id"], e["provider_id"])) for e in reversed(state.events) if not e.get("test")][:30]
+    insights = [change_insight(e, names.get(e["provider_id"], e["provider_id"])) for e in reversed(state.events)
+                if not e.get("test") and e["provider_id"] not in quiet][:30]
     insights += baseline_insights(schedules, [d for d in state.discrepancies if d.get("active")], recent_fail, fx)
     state.write("derived/schedules.json", schedules)
     state.write("derived/insights.json", insights)
@@ -165,7 +170,7 @@ def send_run_alerts(state, run, summary, derived, failures, gh, site_url="") -> 
     sev_min = config.severity_config().get("material_min_severity", "medium")
     out = []
     for ev in summary.get("new_events", []):
-        if ev.get("test") or SEV_ORDER[ev["severity"]] < SEV_ORDER[sev_min]:
+        if ev.get("test") or SEV_ORDER[ev["severity"]] < SEV_ORDER[sev_min] or ev["provider_id"] in config.baseline_only_providers():
             continue
         ins = change_insight(ev, names.get(ev["provider_id"], ev["provider_id"]))
         title, body, hook = alerting.event_issue(ev, ins, names.get(ev["provider_id"], ev["provider_id"]), site_url)
@@ -184,6 +189,22 @@ def send_run_alerts(state, run, summary, derived, failures, gh, site_url="") -> 
     return out
 
 
+def withdraw_discrepancies(state, providers: set) -> None:
+    """Remove stored discrepancies for providers that are not compared publicly; mark any issue
+    already opened for them so it is closed on the next alerting run."""
+    if not providers:
+        return
+    keep = []
+    for d in state.discrepancies:
+        if d["provider_id"] in providers:
+            led = state.alerts.get(d["id"])
+            if led:
+                led.update(withdrawn=True, title="(withdrawn)")
+        else:
+            keep.append(d)
+    state.discrepancies[:] = keep
+
+
 def _sources_sig(d: dict) -> str:
     return sha(sorted((s["source_id"], s.get("value")) for s in d["sources"]))
 
@@ -199,6 +220,12 @@ def reconcile_discrepancy_issues(state, gh, names: dict) -> List[dict]:
     out = []
     if gh is None or not hasattr(gh, "update_issue"):
         return out
+    for did, led in state.alerts.items():
+        if led.get("withdrawn") and led.get("issue") and not led.get("closed"):
+            gh.comment(led["issue"], "Closed. Pricing Radar no longer publishes this comparison.")
+            gh.update_issue(led["issue"], state="closed", state_reason="not_planned")
+            led.update(closed=True, closed_at=utcnow())
+            out.append({"id": did, "status": "closed_withdrawn", "issue": led["issue"]})
     by_id = {d["id"]: d for d in state.discrepancies}
     for d in state.discrepancies:
         led = state.alerts.get(d["id"])

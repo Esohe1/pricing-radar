@@ -14,7 +14,7 @@ Every morning it:
 → turns that into commercial intelligence that keeps verified facts, estimates and hypotheses separate
 → publishes a dashboard with a merchant cost simulator, and alerts through GitHub Issues
 
-Its first live scan already found seven places where providers' official sources disagree with each other.
+Its first live scan already found three places where a provider's own official pages disagree with each other.
 
 It runs entirely on free infrastructure, with no paid APIs and no AI subscription, and it's built so anyone can choose their own benchmark and the same rules apply to every provider.
 

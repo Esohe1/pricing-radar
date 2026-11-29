@@ -62,6 +62,16 @@ def test_meta_reflects_fixture_mode(built):
     assert set(meta["providers_priced"]) == {"interswitch", "paystack", "flutterwave", "monnify", "seerbit", "bachs"}
 
 
+def test_interswitch_public_fees_not_published(built):
+    raw = json.loads((built / "data" / "providers.json").read_text())
+    provs = {p["id"]: p for p in (raw["providers"] if isinstance(raw, dict) else raw)}
+    isw = provs["interswitch"]
+    assert isw["baseline"] and not [o for o in isw["observations"] if o["category"] in ("collection_fee", "collection_surcharge", "payout_fee", "tax", "settlement")]
+    assert not [d for d in json.loads((built / "data" / "discrepancies.json").read_text()) if d["provider_id"] == "interswitch"]
+    hist = json.loads((built / "data" / "history.json").read_text())
+    assert not [h for h in (hist.get("series", hist) if isinstance(hist, dict) else hist) if isinstance(h, dict) and h.get("provider_id") == "interswitch"]
+
+
 def test_secret_scanner_blocks_leaks():
     samples = ["ghp_" + "a" * 36, "https://hooks.slack" + ".com/services/T000/B000/XXX", "-----BEGIN RSA " + "PRIVATE KEY-----", "sk_" + "live_abcdefghijkl"]
     for s in samples:

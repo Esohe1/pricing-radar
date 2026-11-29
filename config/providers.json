@@ -20,6 +20,7 @@
       "collector": "interswitch",
       "enabled": true,
       "pricing_basis": "approved_baseline",
+      "compare_public_to_baseline": false,
       "sources": [
         {"id": "isw-ipg", "url": "https://interswitchgroup.com/ipg", "type": "official_product_page", "purpose": "payment methods and capabilities"},
         {"id": "isw-blog-zero-setup", "url": "https://interswitchgroup.com/blog/interswitch-payment-gateway-zero-setup-fees-one-integration/", "type": "official_blog", "purpose": "public pricing statement"},

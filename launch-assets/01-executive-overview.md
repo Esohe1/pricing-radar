@@ -18,7 +18,7 @@ Headline percentages hide the real economics of payment processing. Fixed fees, 
 ## Status at publication
 - On GitHub's runners, live retrieval works for 18 of 19 sources; only Paystack's headline pricing page is protected by a bot challenge, which is never bypassed.
 - All six providers are priced from official sources.
-- The first live scan surfaced 7 source discrepancies across 2 providers.
+- The first live scan found three places where Bachs's own official pages disagree with each other.
 - No historical price changes have been observed yet. Monitoring started 28 November 2026, and the first observation of each value is recorded as a baseline, not a change.
 
 _Disclosure: independent personal project. The creator works at Interswitch; this is not an official Interswitch product or communication._

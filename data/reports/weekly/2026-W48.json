@@ -13,22 +13,6 @@
   "changes": [],
   "discrepancies_new": [
     {
-      "provider": "Interswitch Payment Gateways",
-      "title": "International Visa: approved baseline differs from an official public page"
-    },
-    {
-      "provider": "Interswitch Payment Gateways",
-      "title": "International Mastercard: approved baseline differs from an official public page"
-    },
-    {
-      "provider": "Interswitch Payment Gateways",
-      "title": "International AMEX: approved baseline differs from an official public page"
-    },
-    {
-      "provider": "Interswitch Payment Gateways",
-      "title": "International AMEX: approved baseline differs from an official public page"
-    },
-    {
       "provider": "Bachs",
       "title": "Mobile money (GHS): official sources disagree"
     },
@@ -42,26 +26,6 @@
     }
   ],
   "discrepancies_active": [
-    {
-      "provider": "Interswitch Payment Gateways",
-      "title": "International Visa: approved baseline differs from an official public page",
-      "description": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard))."
-    },
-    {
-      "provider": "Interswitch Payment Gateways",
-      "title": "International Mastercard: approved baseline differs from an official public page",
-      "description": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard))."
-    },
-    {
-      "provider": "Interswitch Payment Gateways",
-      "title": "International AMEX: approved baseline differs from an official public page",
-      "description": "Approved baseline: 3.5%. Public source (official blog) states 4.5% (AMEX) (International cards (AMEX))."
-    },
-    {
-      "provider": "Interswitch Payment Gateways",
-      "title": "International AMEX: approved baseline differs from an official public page",
-      "description": "Approved baseline: 3.5%. Public source (official blog) states 4.5% for AMEX (AMEX)."
-    },
     {
       "provider": "Bachs",
       "title": "Mobile money (GHS): official sources disagree",
@@ -205,26 +169,6 @@
       "what": "Where a source does not state VAT treatment, Pricing Radar shows conditional estimates instead of definitive rankings.",
       "actions": [
         "Use the simulator's VAT modes to see where rankings depend on tax assumptions."
-      ],
-      "confidence": "high"
-    },
-    {
-      "id": "ins_disc_e00145e45bf1",
-      "title": "International Visa: approved baseline differs from an official public page",
-      "what": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard)).",
-      "actions": [
-        "Request review by the provider's pricing or content owner.",
-        "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced."
-      ],
-      "confidence": "high"
-    },
-    {
-      "id": "ins_disc_a50577971a49",
-      "title": "International Mastercard: approved baseline differs from an official public page",
-      "what": "Approved baseline: 3.8%. Public source (official blog) states 5% (Mastercard and Visa) (International cards (Visa, Mastercard)).",
-      "actions": [
-        "Request review by the provider's pricing or content owner.",
-        "Approved baseline retained for benchmarking. Public page flagged for review; never silently replaced."
       ],
       "confidence": "high"
     }

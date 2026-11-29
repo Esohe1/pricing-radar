@@ -101,8 +101,11 @@ def build_schedules(providers: List[dict], public_obs: List[dict], baselines: Li
                "note": "VAT treatment not stated in accessible official sources; estimates are conditional."}
         if vat_obs:
             v = vat_obs[0]
+            note = v["evidence"] + (" (public source; baseline silent on VAT)" if use_baseline else "")
+            if use_baseline and p.get("compare_public_to_baseline") is False:
+                note = f"VAT {v['value'].get('treatment') or 'treatment'} as stated on the provider's official public page; the baseline is silent on VAT."
             vat = {"treatment": v["value"].get("treatment"), "rate": v["value"].get("rate"), "source_url": v["source_url"],
-                   "source_type": v["source_type"], "note": v["evidence"] + (" (public source; baseline silent on VAT)" if use_baseline else "")}
+                   "source_type": v["source_type"], "note": note}
         rules = []
         for (meth, nets, ccy), lst in sorted(cands.items(), key=lambda kv: (SIM_METHODS.index(kv[0][0]), kv[0][1], kv[0][2])):
             lst.sort(key=lambda t: (t[0], t[1], t[2]))

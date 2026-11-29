@@ -49,7 +49,6 @@ Time needed: about 20 minutes.
 2. Choose **Daily pricing monitor → Run workflow → Run workflow**.
 3. The run installs dependencies, runs the tests, reads all 19 official sources, detects changes, updates the history, commits the data and deploys the site. It takes about 2–4 minutes.
 4. The first run opens one **source discrepancy** issue for each conflict between official sources. These are real findings:
-   - Interswitch's public blog posts list different international/AMEX rates from the approved baseline.
    - Bachs's pricing page and fee documentation disagree.
 
 ## 5. Get your public website URL
