@@ -53,5 +53,16 @@
     "status_code": 403,
     "message": "Source is protected by a bot challenge; not bypassed.",
     "attempted_at": "2026-11-28T12:17:04Z"
+  },
+  {
+    "id": "fail_e24bef63a0b4",
+    "scan_id": "scan_20261129T161546_a254",
+    "provider_id": "paystack",
+    "source_id": "psk-pricing",
+    "url": "https://paystack.com/pricing",
+    "kind": "blocked_by_bot_protection",
+    "status_code": 403,
+    "message": "Source is protected by a bot challenge; not bypassed.",
+    "attempted_at": "2026-11-29T16:15:46Z"
   }
 ]
