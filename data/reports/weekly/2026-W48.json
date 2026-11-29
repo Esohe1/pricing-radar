@@ -1,13 +1,13 @@
 {
   "id": "2026-W48",
   "type": "weekly",
-  "generated_at": "2026-11-28T10:54:09Z",
-  "period_start": "2026-11-21T10:54:09Z",
-  "period_end": "2026-11-28T10:54:09Z",
+  "generated_at": "2026-11-29T21:43:20Z",
+  "period_start": "2026-11-22T21:43:20Z",
+  "period_end": "2026-11-29T21:43:20Z",
   "headline": "No verified pricing changes this week",
   "scan_health": {
-    "runs": 1,
-    "successful_or_partial": 1,
+    "runs": 6,
+    "successful_or_partial": 6,
     "failed": 0
   },
   "changes": [],
@@ -82,13 +82,13 @@
     {
       "provider_id": "monnify",
       "name": "Monnify",
-      "status": "unverified",
-      "rule": null,
-      "verification_status": "unverified",
+      "status": "public_observation",
+      "rule": "1.5%, capped at NGN 2,000",
+      "verification_status": "automated_extraction",
       "fees": {
-        "5000": null,
-        "50000": null,
-        "500000": null
+        "5000": 75.0,
+        "50000": 750.0,
+        "500000": 2000.0
       }
     },
     {
@@ -171,13 +171,33 @@
         "Use the simulator's VAT modes to see where rankings depend on tax assumptions."
       ],
       "confidence": "high"
+    },
+    {
+      "id": "ins_disc_bd262b361587",
+      "title": "Mobile money (GHS): official sources disagree",
+      "what": "bch-docs-fees: 3.5% Ghana (GHS) and Kenya (KES); bch-pricing: Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2%",
+      "actions": [
+        "Request review by the provider's pricing or content owner.",
+        "Both values preserved. The more specific documentation is preferred where configured; flagged for review."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ins_disc_c4c6fa078edb",
+      "title": "Mobile money (KES): official sources disagree",
+      "what": "bch-docs-fees: 3.5% Ghana (GHS) and Kenya (KES); bch-pricing: Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2%",
+      "actions": [
+        "Request review by the provider's pricing or content owner.",
+        "Both values preserved. The more specific documentation is preferred where configured; flagged for review."
+      ],
+      "confidence": "high"
     }
   ],
   "coverage": {
     "Interswitch Payment Gateway": "approved_baseline",
     "Paystack": "public_observation",
     "Flutterwave": "public_observation",
-    "Monnify": "unverified",
+    "Monnify": "public_observation",
     "SeerBit": "public_observation",
     "Bachs": "public_observation"
   },
