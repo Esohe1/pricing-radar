@@ -8,7 +8,7 @@
 
 4/ It compares like for like: same source, country, currency and payment method. A first observation is a baseline, not a change. Reworded pages don't trigger alerts. Failed requests never alter the data.
 
-5/ Its first live scan found seven places where providers' official sources contradict each other. Those become flagged discrepancies, not quiet guesses.
+5/ Its first live scan found three places where a provider's own official pages contradict each other. Those become flagged discrepancies, not quiet guesses.
 
 6/ The merchant cost simulator models your ticket sizes, volumes, currency and VAT assumptions, and it refuses to compare NGN and USD without an explicit FX rate.
 

@@ -24,6 +24,14 @@ def providers() -> List[dict]:
     return [p for p in providers_config()["providers"] if p.get("enabled", True)]
 
 
+def baseline_only_providers() -> set:
+    """Approved-baseline providers whose public fee pages are not compared with, or shown
+    beside, the baseline (``compare_public_to_baseline: false``). Their public pages are still
+    read for monitoring health and non-fee facts; the baseline is never replaced either way."""
+    return {p["id"] for p in providers() if p.get("pricing_basis") == "approved_baseline"
+            and p.get("compare_public_to_baseline") is False}
+
+
 def provider_map() -> dict:
     return {p["id"]: p for p in providers()}
 

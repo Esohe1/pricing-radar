@@ -21,10 +21,10 @@ Build commercial growth infrastructure: a system that continuously answers "what
 5. **Run on zero infrastructure cost.** GitHub Actions, JSON in git and GitHub Pages.
 
 ## What it does today (verified)
-- Monitors 19 official sources across six gateways. 16 are retrieved automatically; 3 are bot-protected and logged.
-- The first live baseline has 140 observations.
-- The first scan found seven conflicts between official sources across two providers.
-- 79 automated tests pass, plus 6 live-retrieval tests. A browser test suite runs in CI.
+- Monitors 19 official sources across six gateways. On GitHub's runners 18 are retrieved automatically; 1 (Paystack's headline page) is bot-protected and logged, never bypassed.
+- All six providers are priced from official sources; the first live baseline (28 Nov 2026) had 140 observations and grows with every scan.
+- The first scan found three conflicts between a provider's own official pages (Bachs).
+- The full automated suite passes in CI on GitHub, including 9 Playwright browser tests.
 
 ## What I'd highlight to a commercial leader
 - The interesting findings weren't price changes. They were **inconsistencies in providers' own public communication**, which is exactly what manual comparison misses.

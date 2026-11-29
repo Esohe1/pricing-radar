@@ -1,7 +1,9 @@
 """Change detection, false-positive prevention, persistence, discrepancies and alerts."""
 import json
 
-from radar import paths
+import pytest
+
+from radar import config, paths
 from radar.pipeline import fixture_fetcher, run_daily, run_weekly
 from radar.simulate import simulated_change
 from radar.store import State
@@ -99,7 +101,7 @@ def test_event_ids_are_stable_and_deduplicated(data_dir, fixtures_dir):
     assert [e["id"] for e in sim1] == [e["id"] for e in sim2]
 
 
-def test_discrepancies_baseline_and_cross_source(data_dir, fixtures_dir):
+def test_discrepancies_baseline_and_cross_source(data_dir, fixtures_dir, compare_isw):
     run(data_dir, fixtures_dir, T[0])
     d = State(data_dir).discrepancies
     isw = [x for x in d if x["provider_id"] == "interswitch"]
@@ -119,11 +121,79 @@ def test_discrepancies_baseline_and_cross_source(data_dir, fixtures_dir):
 
 
 def test_unverified_provider_excluded_from_pricing(data_dir, fixtures_dir):
+    wall = (fixtures_dir / "blocked-cloudflare.html").read_text()
+    for name in ("mnf-pricing.html", "mnf-developers.html"):
+        (fixtures_dir / name).write_text(wall)
     run(data_dir, fixtures_dir, T[0])
     sched = json.loads((data_dir / "derived" / "schedules.json").read_text())
     assert sched["monnify"]["status"] == "unverified" and sched["monnify"]["rules"] == []
+
+
+def test_monnify_schedule_and_simulated_fees(data_dir, fixtures_dir):
+    from radar.fees import compute_fee
+    run(data_dir, fixtures_dir, T[0])
+    m = json.loads((data_dir / "derived" / "schedules.json").read_text())["monnify"]
+    assert m["status"] == "public_observation"
+    rules = {r["method"]: r for r in m["rules"]}
+    assert set(rules) == {"local_card", "bank_transfer", "ussd", "intl_card"}
+    assert rules["intl_card"]["percent"] == 4 and set(rules["intl_card"]["networks"]) == {"visa", "mastercard"}
+    assert "500 FLAT" in rules["bank_transfer"]["notes"]
+    assert m["vat"]["treatment"] == "exclusive"
+    assert compute_fee(rules["local_card"], 50000)["fee"] == 750
+    assert compute_fee(rules["bank_transfer"], 500000)["fee"] == 2000  # cap, not the unpublished-condition flat option
+
+
+def test_amex_baseline_discrepancy_consolidated(data_dir, fixtures_dir, compare_isw):
+    run(data_dir, fixtures_dir, T[0])
+    amex = [d for d in State(data_dir).discrepancies if d["provider_id"] == "interswitch" and "AMEX" in d["title"] and d["active"]]
+    assert len(amex) == 1
+    d = amex[0]
+    assert {s["source_id"] for s in d["sources"]} == {"isw-approved-baseline", "isw-blog-redefining", "isw-blog-zero-setup"}
+    assert len(d["merged_ids"]) == 2 and d["id"] == d["merged_ids"][0]
+    assert "3.5%" in d["description"] and "2 official public sources" in d["description"]
+    sched = json.loads((data_dir / "derived" / "schedules.json").read_text())
     bachs_intl = [r for r in sched["bachs"]["rules"] if r["method"] == "intl_card"][0]
     assert bachs_intl["source_id"] == "bch-docs-fees" and {s["condition"] for s in bachs_intl["surcharges"]} == {"non_us_issued", "three_ds"}
+
+
+@pytest.fixture
+def compare_isw(monkeypatch):
+    """Turn baseline-vs-public comparison back on for Interswitch to exercise the generic logic."""
+    real = config.providers
+
+    def provs():
+        return [dict(p, compare_public_to_baseline=True) if p["id"] == "interswitch" else p for p in real()]
+    monkeypatch.setattr(config, "providers", provs)
+
+
+def test_interswitch_not_compared_or_alerted_by_default(data_dir, fixtures_dir):
+    gh = FakeGH()
+    run_daily(data_dir=data_dir, fetcher=fixture_fetcher(fixtures_dir), mode="fixture", send_alerts=True, now=T[0], gh=gh)
+    st = State(data_dir)
+    assert not [d for d in st.discrepancies if d["provider_id"] == "interswitch"]
+    assert [d for d in st.discrepancies if d["provider_id"] == "bachs"]
+    assert not [i for i in gh.issues if "Interswitch" in i["title"]]
+    # baseline still the only Interswitch pricing
+    sched = json.loads((data_dir / "derived" / "schedules.json").read_text())["interswitch"]
+    intl = {tuple(r["networks"]): r["percent"] for r in sched["rules"] if r["method"] == "intl_card"}
+    assert intl == {("amex",): 3.5, ("mastercard",): 3.8, ("visa",): 3.8}
+
+
+def test_previously_opened_interswitch_issues_are_closed(data_dir, fixtures_dir, monkeypatch):
+    gh = FakeGH()
+    real = config.providers
+    monkeypatch.setattr(config, "providers", lambda: [dict(p, compare_public_to_baseline=True) if p["id"] == "interswitch" else p for p in real()])
+    run_daily(data_dir=data_dir, fetcher=fixture_fetcher(fixtures_dir), mode="fixture", send_alerts=True, now=T[0], gh=gh)
+    isw = [i for i in gh.issues if "Interswitch" in i["title"]]
+    assert isw
+    monkeypatch.setattr(config, "providers", real)
+    run_daily(data_dir=data_dir, fetcher=fixture_fetcher(fixtures_dir), mode="fixture", send_alerts=True, now=T[1], gh=gh)
+    assert all(i["state"] == "closed" and i["comments"] for i in isw)
+    assert not [d for d in State(data_dir).discrepancies if d["provider_id"] == "interswitch"]
+    assert all(v.get("title") == "(withdrawn)" for k, v in State(data_dir).alerts.items() if v.get("issue") in {i["n"] for i in isw})
+    n = len(gh.issues)
+    run_daily(data_dir=data_dir, fetcher=fixture_fetcher(fixtures_dir), mode="fixture", send_alerts=True, now=T[2], gh=gh)
+    assert len(gh.issues) == n and all(len(i["comments"]) == 1 for i in isw)
 
 
 class FakeGH:
@@ -134,8 +204,39 @@ class FakeGH:
         return next((i["n"] for i in self.issues if marker in i["body"]), None)
 
     def create_issue(self, title, body, labels):
-        self.issues.append({"n": len(self.issues) + 1, "title": title, "body": body, "labels": labels})
+        self.issues.append({"n": len(self.issues) + 1, "title": title, "body": body, "labels": labels, "state": "open", "comments": []})
         return len(self.issues)
+
+    def update_issue(self, number, **fields):
+        self.issues[number - 1].update(fields)
+
+    def comment(self, number, body):
+        self.issues[number - 1]["comments"].append(body)
+
+
+def test_existing_duplicate_amex_issues_are_reconciled(data_dir, fixtures_dir, compare_isw):
+    """Issues opened per source before consolidation: the survivor is rewritten, the duplicate closed."""
+    gh = FakeGH()
+    run_daily(data_dir=data_dir, fetcher=fixture_fetcher(fixtures_dir), mode="fixture", send_alerts=True, now=T[0], gh=gh)
+    st = State(data_dir)
+    amex = next(d for d in st.discrepancies if "AMEX" in d["title"] and d["active"])
+    keep, dup = amex["merged_ids"]
+    # Simulate the pre-consolidation world: a second per-source discrepancy with its own issue.
+    st.discrepancies.append(dict(amex, id=dup, merged_ids=[dup], sources=amex["sources"][:1] + amex["sources"][2:], active=True))
+    st.alerts[keep].pop("sources_sig", None)
+    n = gh.create_issue("dup", f"old <!-- pricing-radar:{dup} -->", ["source-discrepancy"])
+    st.alerts[dup] = {"issue": n, "recorded_at": T[0], "title": "dup"}
+    gh.issues[st.alerts[keep]["issue"] - 1]["body"] = "old single-source body"
+    st.save()
+    run_daily(data_dir=data_dir, fetcher=fixture_fetcher(fixtures_dir), mode="fixture", send_alerts=True, now=T[1], gh=gh)
+    st = State(data_dir)
+    survivor = gh.issues[st.alerts[keep]["issue"] - 1]
+    assert "isw-blog-redefining" in survivor["body"] and "isw-blog-zero-setup" in survivor["body"] and f"pricing-radar:{keep}" in survivor["body"]
+    assert gh.issues[n - 1]["state"] == "closed" and f"#{st.alerts[keep]['issue']}" in gh.issues[n - 1]["comments"][0]
+    assert next(d for d in st.discrepancies if d["id"] == dup)["superseded_by"] == keep
+    count = len(gh.issues)
+    run_daily(data_dir=data_dir, fetcher=fixture_fetcher(fixtures_dir), mode="fixture", send_alerts=True, now=T[2], gh=gh)
+    assert len(gh.issues) == count and len(gh.issues[n - 1]["comments"]) == 1
 
 
 def test_alerts_separate_types_and_deduplicate(data_dir, fixtures_dir):

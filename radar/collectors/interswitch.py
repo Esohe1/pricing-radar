@@ -75,7 +75,8 @@ class InterswitchCollector(Collector):
         out += self.features(src, t, METHODS, category="payment_method")
         for name, pat, label in [("reliability", r"99\.8% transaction success rate", "Published transaction success rate"),
                                  ("security", r"PCI DSS compliant[^.]*", "PCI DSS compliance and fraud monitoring")]:
-            ev = contains(t, pat)
+            mm = search(pat, t)
+            ev = mm.group(0) if mm else None  # the claim itself, without neighbouring rate text
             if ev:
                 out.append(self.obs(src, category="claim", metric="claim:" + name, value={"kind": "claim", "status": "published", "text": label},
                                     evidence=ev, label=label, currency="any",

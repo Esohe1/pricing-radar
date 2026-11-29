@@ -78,16 +78,21 @@ def derive(state: State, now: str) -> dict:
     base = config.baseline_observations(state.dir)
     manual = config.manual_observations(state.dir)
     pub = public_latest(state)
-    found = baseline_discrepancies(base, pub) + cross_source_discrepancies(pub)
+    quiet = config.baseline_only_providers()
+    withdraw_discrepancies(state, quiet)
+    found = ([d for d in baseline_discrepancies(base, pub) if d["provider_id"] not in quiet]
+             + [d for d in cross_source_discrepancies(pub) if d["provider_id"] not in quiet])
     for p in provs:  # provider-specific conflict rules on the latest preserved observations
-        found += get_collector(p).cross_source_checks([o for o in pub if o["provider_id"] == p["id"]])
+        found += [d for d in get_collector(p).cross_source_checks([o for o in pub if o["provider_id"] == p["id"]])
+                  if d["provider_id"] not in quiet]
     uniq = {d["id"]: d for d in found}
     new_disc = merge_discrepancies(state, list(uniq.values()), now, {p["id"]: p.get("preferred_source") for p in provs})
     schedules = build_schedules(provs, pub, base, manual)
     fx = {config.site_config()["fx_assumption_default"]["pair"]: config.site_config()["fx_assumption_default"]["rate"]}
     recent_fail = [f for f in state.failures if f["attempted_at"] >= (state.runs[-1]["started_at"] if state.runs else "")]
     names = {p["id"]: p["name"] for p in provs}
-    insights = [change_insight(e, names.get(e["provider_id"], e["provider_id"])) for e in reversed(state.events) if not e.get("test")][:30]
+    insights = [change_insight(e, names.get(e["provider_id"], e["provider_id"])) for e in reversed(state.events)
+                if not e.get("test") and e["provider_id"] not in quiet][:30]
     insights += baseline_insights(schedules, [d for d in state.discrepancies if d.get("active")], recent_fail, fx)
     state.write("derived/schedules.json", schedules)
     state.write("derived/insights.json", insights)
@@ -165,7 +170,7 @@ def send_run_alerts(state, run, summary, derived, failures, gh, site_url="") -> 
     sev_min = config.severity_config().get("material_min_severity", "medium")
     out = []
     for ev in summary.get("new_events", []):
-        if ev.get("test") or SEV_ORDER[ev["severity"]] < SEV_ORDER[sev_min]:
+        if ev.get("test") or SEV_ORDER[ev["severity"]] < SEV_ORDER[sev_min] or ev["provider_id"] in config.baseline_only_providers():
             continue
         ins = change_insight(ev, names.get(ev["provider_id"], ev["provider_id"]))
         title, body, hook = alerting.event_issue(ev, ins, names.get(ev["provider_id"], ev["provider_id"]), site_url)
@@ -175,11 +180,75 @@ def send_run_alerts(state, run, summary, derived, failures, gh, site_url="") -> 
     for d in [x for x in state.discrepancies if x.get("active") and x["id"] not in state.alerts]:
         title, body, hook = alerting.discrepancy_issue(d, names.get(d["provider_id"], d["provider_id"]))
         out.append(alerting.dispatch(d["id"], title, body, ["source-discrepancy"], state.alerts, gh, hook))
+    out += reconcile_discrepancy_issues(state, gh, names)
     unexpected = [f for f in failures if f["kind"] not in EXPECTED_BLOCK_KINDS]
     if run["status"] in ("error", "failed") or unexpected:
         sig = "sysfail_" + sha(run["status"], sorted((f["source_id"], f["kind"]) for f in unexpected))
         title, body, hook = alerting.failure_issue(run, unexpected or failures)
         out.append(alerting.dispatch(sig, title, body, ["system-failure"], state.alerts, gh, hook))
+    return out
+
+
+def withdraw_discrepancies(state, providers: set) -> None:
+    """Remove stored discrepancies for providers that are not compared publicly; mark any issue
+    already opened for them so it is closed on the next alerting run."""
+    if not providers:
+        return
+    keep = []
+    for d in state.discrepancies:
+        if d["provider_id"] in providers:
+            led = state.alerts.get(d["id"])
+            if led:
+                led.update(withdrawn=True, title="(withdrawn)")
+        else:
+            keep.append(d)
+    state.discrepancies[:] = keep
+
+
+def _sources_sig(d: dict) -> str:
+    return sha(sorted((s["source_id"], s.get("value")) for s in d["sources"]))
+
+
+def reconcile_discrepancy_issues(state, gh, names: dict) -> List[dict]:
+    """Keep already-open discrepancy issues in step with consolidation.
+
+    * An alerted discrepancy whose evidence gained sources has its issue body rewritten, so one
+      issue carries the evidence from every source (dedup marker preserved).
+    * An alerted discrepancy now superseded by a consolidated one has its issue closed with a
+      pointer to the surviving issue.
+    """
+    out = []
+    if gh is None or not hasattr(gh, "update_issue"):
+        return out
+    for did, led in state.alerts.items():
+        if led.get("withdrawn") and led.get("issue") and not led.get("closed"):
+            gh.comment(led["issue"], "Closed. Pricing Radar no longer publishes this comparison.")
+            gh.update_issue(led["issue"], state="closed", state_reason="not_planned")
+            led.update(closed=True, closed_at=utcnow())
+            out.append({"id": did, "status": "closed_withdrawn", "issue": led["issue"]})
+    by_id = {d["id"]: d for d in state.discrepancies}
+    for d in state.discrepancies:
+        led = state.alerts.get(d["id"])
+        if not led or not led.get("issue"):
+            continue
+        if d.get("active"):
+            sig = _sources_sig(d)
+            if "sources_sig" not in led and len(d.get("merged_ids", [])) <= 1:
+                led["sources_sig"] = sig  # legacy entry, evidence unchanged
+            if led.get("sources_sig") != sig:
+                title, body, _ = alerting.discrepancy_issue(d, names.get(d["provider_id"], d["provider_id"]))
+                gh.update_issue(led["issue"], title=title, body=body + f"\n\n<!-- pricing-radar:{d['id']} -->\n")
+                led.update(sources_sig=sig, title=title, updated_at=utcnow())
+                out.append({"id": d["id"], "status": "updated", "issue": led["issue"]})
+        elif d.get("superseded_by") and not led.get("closed"):
+            target = state.alerts.get(d["superseded_by"], {}).get("issue")
+            if not target or not by_id.get(d["superseded_by"], {}).get("active"):
+                continue
+            gh.comment(led["issue"], f"Consolidated into #{target}, which now lists the evidence from every official source that states "
+                                     f"this value. Closing this duplicate. (Discrepancy `{d['id']}` superseded by `{d['superseded_by']}`.)")
+            gh.update_issue(led["issue"], state="closed", state_reason="not_planned")
+            led.update(closed=True, superseded_by=d["superseded_by"], closed_at=utcnow())
+            out.append({"id": d["id"], "status": "closed_superseded", "issue": led["issue"], "into": target})
     return out
 
 

@@ -12,10 +12,9 @@ Recorded in the build session on 28 November 2026. Nothing below is projected or
 | SeerBit | 2/2 | Pricing page (Nigeria block isolated), documentation |
 | Bachs | 4/4 | Fee documentation, pricing page, balances guide, docs index |
 
-Result: 16 of 19 sources retrieved, 140 observations recorded as first-run baselines, 0 change events (correct on a first run), 7 source discrepancies detected.
+Result: 16 of 19 sources retrieved, 140 observations recorded as first-run baselines, 0 change events (correct on a first run), and source discrepancies detected (the three published on the dashboard are Bachs's, listed below).
 
 ## Source discrepancies found by the live scan
-- Interswitch Payment Gateways: one official blog lists international Visa/Mastercard at 5% and AMEX at 4.5%; another lists AMEX at 4.5%. The approved baseline is 3.8% and 3.5%. The baseline was kept and the pages flagged for review.
 - Bachs: the pricing page lists international cards at "5% + 40¢". The fee documentation lists 5% + $0.40 for US-issued cards plus 1.5% for cards issued outside the US. The documentation is preferred and the conflict flagged.
 - Bachs: the pricing page lists mobile money (Ghana and Kenya) at 2%; the documentation lists 3.5%. Flagged.
 

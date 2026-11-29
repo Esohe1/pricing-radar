@@ -27,7 +27,7 @@ EVENT_FIELDS = ("id", "provider_id", "product", "country", "currency", "category
                 "previous_value", "new_value", "changes", "previous_observed_at", "observed_at", "source_id", "source_url",
                 "source_type", "evidence", "verification_status", "severity", "material", "impact_estimate", "test")
 DISC_FIELDS = ("id", "provider_id", "kind", "metric", "title", "description", "sources", "preferred_source", "resolution_policy",
-               "status", "first_detected", "last_seen", "active", "country", "currency")
+               "status", "first_detected", "last_seen", "active", "country", "currency", "superseded_by")
 FAIL_FIELDS = ("provider_id", "source_id", "url", "kind", "status_code", "message", "attempted_at", "scan_id")
 RUN_FIELDS = ("scan_id", "mode", "started_at", "finished_at", "status", "attempted_sources", "successful_sources", "failed_sources",
               "observations", "baselines_established", "unchanged", "changed", "extraction_gaps", "new_events")
@@ -69,7 +69,10 @@ def build_public_data(data_dir=None, now: str = None, include_test_example: bool
     last_attempt = runs[-1] if runs else None
     last_success = next((r for r in reversed(runs) if r["status"] in ("success", "partial")), None)
 
-    latest = [pick(o, OBS_FIELDS) for o in state.latest.values()]
+    quiet = config.baseline_only_providers()
+    fee_cats = ("collection_fee", "collection_surcharge", "payout_fee", "tax", "settlement")
+    hidden = lambda o: o.get("provider_id") in quiet and o.get("category") in fee_cats  # noqa: E731
+    latest = [pick(o, OBS_FIELDS) for o in state.latest.values() if not hidden(o)]
     for o in latest:
         o["age_hours"] = hours_since(o["last_confirmed_at"], now) if o.get("last_confirmed_at") else None
         o["stale"] = o["age_hours"] is not None and o["age_hours"] > stale_h
@@ -97,10 +100,10 @@ def build_public_data(data_dir=None, now: str = None, include_test_example: bool
                          "manual": [o for o in manual if o["provider_id"] == p["id"]],
                          "sources": [s for s in sources if s["provider_id"] == p["id"]]})
 
-    events = [pick(e, EVENT_FIELDS) for e in state.events if not e.get("test")]
+    events = [pick(e, EVENT_FIELDS) for e in state.events if not e.get("test") and not hidden(e)]
     hist: Dict[str, dict] = {}
     for h in state.history:
-        if h["category"] not in ("collection_fee", "collection_surcharge", "payout_fee", "settlement"):
+        if hidden(h) or h["category"] not in ("collection_fee", "collection_surcharge", "payout_fee", "settlement"):
             continue
         s = hist.setdefault(h["key"], {"key": h["key"], "provider_id": h["provider_id"], "label": h["label"], "metric": h["metric"],
                                        "method": h["method"], "currency": h["currency"], "country": h["country"], "network": h["network"],

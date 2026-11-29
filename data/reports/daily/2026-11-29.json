@@ -21,7 +21,7 @@
   "run_error": false,
   "changes": [],
   "new_discrepancies": [],
-  "active_discrepancies": 7,
+  "active_discrepancies": 3,
   "failures": [
     {
       "provider": "Paystack",
