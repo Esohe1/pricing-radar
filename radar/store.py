@@ -1,7 +1,7 @@
 """JSON-file persistence for the historical database.
 
 Layout (under data/):
-  baselines/approved_baselines.json   approved provider-supplied baselines (hand-maintained)
+  baselines/approved_baselines.json   approved baselines (hand-maintained)
   manual/manual_records.json          manual verification records (hand-maintained)
   state/latest.json                   latest successful observation per comparison key + source
   state/history.json                  chronological distinct observations (deduplicated)

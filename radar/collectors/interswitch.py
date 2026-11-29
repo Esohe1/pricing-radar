@@ -1,6 +1,6 @@
-"""Interswitch Payment Gateways — public-source collector.
+"""Interswitch Payment Gateway — public-source collector.
 
-Public observations are stored separately from the approved provider-supplied baseline
+Public observations are stored separately from the approved baseline
 (data/baselines/approved_baselines.json). Differences raise source discrepancies; they
 never replace the baseline.
 """

@@ -50,7 +50,7 @@ def daily_markdown(r: dict) -> str:
     for s in r["snapshot"]:
         L.append(f"| {s['name']} | {s['rule'] or 'Not verified'} | " + " | ".join(ngn(s['fees'][str(a)]) if s['fees'][str(a)] is not None else "—" for a in SNAPSHOT_AMOUNTS) + " |")
     L += ["", "## Key insights"] + [f"- **{i['title']}** — {i['what']}" for i in r["top_insights"]]
-    L += ["", "_Independent research project. Interswitch Payment Gateways figures are provider-supplied, authorised reference data; other figures come from official public sources._"]
+    L += ["", "_Independent research project. Interswitch Payment Gateway figures are its approved baseline; other figures come from official public sources._"]
     return "\n".join(L) + "\n"
 
 

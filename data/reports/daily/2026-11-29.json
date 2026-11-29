@@ -33,10 +33,10 @@
   "snapshot": [
     {
       "provider_id": "interswitch",
-      "name": "Interswitch Payment Gateways",
+      "name": "Interswitch Payment Gateway",
       "status": "approved_baseline",
       "rule": "1.5%, capped at NGN 2,000",
-      "verification_status": "provider_supplied_authorised",
+      "verification_status": "approved_baseline",
       "fees": {
         "5000": 75.0,
         "50000": 750.0,

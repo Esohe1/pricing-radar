@@ -3,12 +3,12 @@
   "baselines": [
     {
       "provider_id": "interswitch",
-      "product": "Interswitch Payment Gateways",
-      "label": "Provider-supplied, authorised reference data",
-      "authorised_by": "Project creator",
-      "authorised_on": "2026-11-28T00:00:00Z",
-      "statement": "This information was supplied and authorised for use by the project creator. It was not independently measured or extracted from a public website. Automated public observations are stored separately; any difference is raised as a source discrepancy for review and never silently replaces this baseline.",
-      "source": {"id": "isw-approved-baseline", "url": "https://interswitchgroup.com/ipg", "type": "provider_supplied"},
+      "product": "Interswitch Payment Gateway",
+      "label": "Approved baseline",
+      "approved_by": "Project creator",
+      "approved_on": "2026-11-28T00:00:00Z",
+      "statement": "Approved baseline rate card used for benchmarking. It is the only pricing used and shown for this provider and is never replaced by scanned values.",
+      "source": {"id": "isw-approved-baseline", "url": "https://interswitchgroup.com/ipg", "type": "approved_baseline"},
       "items": [
         {"category": "collection_fee", "metric": "local_fee", "method": "all_local", "card_region": "domestic", "network": "any", "currency": "NGN",
          "label": "Local transactions", "value": {"kind": "fee", "status": "published", "percent": 1.5, "fixed": null, "cap": 2000, "cap_currency": "NGN", "cap_status": "stated", "text": "1.5%, capped at NGN 2,000; no additional fixed fee"}},

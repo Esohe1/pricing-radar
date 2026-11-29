@@ -1,10 +1,10 @@
 {
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:split_payments|all|na|any|isw-ipg": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_payments|all|na|any|isw-ipg": {
     "id": "obs_5e4b510dd8b1",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:split_payments|all|na|any|isw-ipg",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:split_payments|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_payments|all|na|any|isw-ipg",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_payments|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -31,12 +31,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:hosted_fields|all|na|any|isw-ipg": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:hosted_fields|all|na|any|isw-ipg": {
     "id": "obs_afd559e98836",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:hosted_fields|all|na|any|isw-ipg",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:hosted_fields|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:hosted_fields|all|na|any|isw-ipg",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:hosted_fields|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -63,12 +63,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:refund_api|all|na|any|isw-ipg": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:refund_api|all|na|any|isw-ipg": {
     "id": "obs_8186d2e0e109",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:refund_api|all|na|any|isw-ipg",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:refund_api|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:refund_api|all|na|any|isw-ipg",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:refund_api|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -95,12 +95,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:two_factor_auth|all|na|any|isw-ipg": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:two_factor_auth|all|na|any|isw-ipg": {
     "id": "obs_49b377a40d45",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:two_factor_auth|all|na|any|isw-ipg",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:two_factor_auth|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:two_factor_auth|all|na|any|isw-ipg",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:two_factor_auth|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -127,12 +127,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:verve|all|na|any|isw-ipg": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:verve|all|na|any|isw-ipg": {
     "id": "obs_ae25bccd5a3c",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:verve|all|na|any|isw-ipg",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:verve|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:verve|all|na|any|isw-ipg",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:verve|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -159,12 +159,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:visa|all|na|any|isw-ipg": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:visa|all|na|any|isw-ipg": {
     "id": "obs_551f7537e25a",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:visa|all|na|any|isw-ipg",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:visa|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:visa|all|na|any|isw-ipg",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:visa|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -191,12 +191,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:mastercard|all|na|any|isw-ipg": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:mastercard|all|na|any|isw-ipg": {
     "id": "obs_a603e8543bc7",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:mastercard|all|na|any|isw-ipg",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:mastercard|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:mastercard|all|na|any|isw-ipg",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:mastercard|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -223,12 +223,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:bank_transfer|all|na|any|isw-ipg": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:bank_transfer|all|na|any|isw-ipg": {
     "id": "obs_857a4897bcda",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:bank_transfer|all|na|any|isw-ipg",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:bank_transfer|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:bank_transfer|all|na|any|isw-ipg",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:bank_transfer|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -255,12 +255,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:ussd|all|na|any|isw-ipg": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:ussd|all|na|any|isw-ipg": {
     "id": "obs_c4b33b02afca",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:ussd|all|na|any|isw-ipg",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:ussd|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:ussd|all|na|any|isw-ipg",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:ussd|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -287,12 +287,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:qr|all|na|any|isw-ipg": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:qr|all|na|any|isw-ipg": {
     "id": "obs_29850a489f32",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:qr|all|na|any|isw-ipg",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:qr|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:qr|all|na|any|isw-ipg",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:qr|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -319,12 +319,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|NGN|collection_fee|local_fee|all_local|domestic|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|NGN|collection_fee|local_fee|all_local|domestic|any|isw-blog-zero-setup": {
     "id": "obs_348c3858330e",
-    "key": "interswitch|Interswitch Payment Gateways|NG|NGN|collection_fee|local_fee|all_local|domestic|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|NGN|collection_fee|local_fee|all_local|domestic|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|NGN|collection_fee|local_fee|all_local|domestic|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|NGN|collection_fee|local_fee|all_local|domestic|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "NGN",
     "category": "collection_fee",
@@ -361,12 +361,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|visa_mastercard|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|visa_mastercard|isw-blog-zero-setup": {
     "id": "obs_64fc8e7f863a",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|visa_mastercard|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|visa_mastercard",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|visa_mastercard|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|visa_mastercard",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "collection_fee",
@@ -403,12 +403,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|amex|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|amex|isw-blog-zero-setup": {
     "id": "obs_1ca84cb082c5",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|amex|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|amex",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|amex|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|amex",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "collection_fee",
@@ -445,12 +445,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|platform_fee|setup_fee|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|setup_fee|all|na|any|isw-blog-zero-setup": {
     "id": "obs_4065f987544c",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|platform_fee|setup_fee|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|platform_fee|setup_fee|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|setup_fee|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|setup_fee|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "platform_fee",
@@ -477,12 +477,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|platform_fee|integration_fee|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|integration_fee|all|na|any|isw-blog-zero-setup": {
     "id": "obs_67e4d8c5f4a3",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|platform_fee|integration_fee|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|platform_fee|integration_fee|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|integration_fee|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|integration_fee|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "platform_fee",
@@ -509,12 +509,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|platform_fee|onboarding_fee|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|onboarding_fee|all|na|any|isw-blog-zero-setup": {
     "id": "obs_a0051c0d20a7",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|platform_fee|onboarding_fee|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|platform_fee|onboarding_fee|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|onboarding_fee|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|onboarding_fee|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "platform_fee",
@@ -541,12 +541,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|NGN|settlement|bank_settlement|local|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|NGN|settlement|bank_settlement|local|na|any|isw-blog-zero-setup": {
     "id": "obs_b8326dc2c884",
-    "key": "interswitch|Interswitch Payment Gateways|NG|NGN|settlement|bank_settlement|local|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|NGN|settlement|bank_settlement|local|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|NGN|settlement|bank_settlement|local|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|NGN|settlement|bank_settlement|local|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "NGN",
     "category": "settlement",
@@ -575,12 +575,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:payment_links|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:payment_links|all|na|any|isw-blog-zero-setup": {
     "id": "obs_e45a565b5053",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:payment_links|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:payment_links|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:payment_links|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:payment_links|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -607,12 +607,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:recurring_billing|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:recurring_billing|all|na|any|isw-blog-zero-setup": {
     "id": "obs_4574d059d860",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:recurring_billing|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:recurring_billing|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:recurring_billing|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:recurring_billing|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -639,12 +639,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:usd_settlement|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:usd_settlement|all|na|any|isw-blog-zero-setup": {
     "id": "obs_c794d6ac1cb3",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:usd_settlement|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:usd_settlement|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:usd_settlement|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:usd_settlement|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -671,12 +671,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:multi_currency|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:multi_currency|all|na|any|isw-blog-zero-setup": {
     "id": "obs_d74e5ddb19bb",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:multi_currency|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:multi_currency|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:multi_currency|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:multi_currency|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -703,12 +703,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:developer_apis|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:developer_apis|all|na|any|isw-blog-zero-setup": {
     "id": "obs_821cb04e82fd",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:developer_apis|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:developer_apis|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:developer_apis|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:developer_apis|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -735,12 +735,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:verve|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:verve|all|na|any|isw-blog-zero-setup": {
     "id": "obs_6b93b846946a",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:verve|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:verve|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:verve|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:verve|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -767,12 +767,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:visa|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:visa|all|na|any|isw-blog-zero-setup": {
     "id": "obs_e6d33b1963b3",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:visa|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:visa|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:visa|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:visa|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -799,12 +799,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:mastercard|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:mastercard|all|na|any|isw-blog-zero-setup": {
     "id": "obs_97445a2a3a7c",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:mastercard|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:mastercard|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:mastercard|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:mastercard|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -831,12 +831,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:amex|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:amex|all|na|any|isw-blog-zero-setup": {
     "id": "obs_e309efd4d9f9",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:amex|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:amex|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:amex|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:amex|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -863,12 +863,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:bank_transfer|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:bank_transfer|all|na|any|isw-blog-zero-setup": {
     "id": "obs_1be41be17073",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:bank_transfer|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:bank_transfer|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:bank_transfer|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:bank_transfer|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -895,12 +895,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:ussd|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:ussd|all|na|any|isw-blog-zero-setup": {
     "id": "obs_064b65e6c47e",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:ussd|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:ussd|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:ussd|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:ussd|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -927,12 +927,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:qr|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:qr|all|na|any|isw-blog-zero-setup": {
     "id": "obs_155588f8870d",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:qr|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:qr|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:qr|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:qr|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -959,12 +959,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:quickteller|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:quickteller|all|na|any|isw-blog-zero-setup": {
     "id": "obs_2c2c0ddfd20c",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:quickteller|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:quickteller|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:quickteller|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:quickteller|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -991,12 +991,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:google_pay|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:google_pay|all|na|any|isw-blog-zero-setup": {
     "id": "obs_d0e2afaaebe0",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:google_pay|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:google_pay|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:google_pay|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:google_pay|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -1023,12 +1023,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:opay|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:opay|all|na|any|isw-blog-zero-setup": {
     "id": "obs_337ae127fee7",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:opay|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:opay|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:opay|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:opay|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -1055,12 +1055,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:palmpay|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:palmpay|all|na|any|isw-blog-zero-setup": {
     "id": "obs_a5ef9168354c",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:palmpay|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:palmpay|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:palmpay|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:palmpay|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -1087,12 +1087,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:pocket|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:pocket|all|na|any|isw-blog-zero-setup": {
     "id": "obs_bd71f7a8844a",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:pocket|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|payment_method|method:pocket|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:pocket|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:pocket|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "payment_method",
@@ -1119,12 +1119,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|claim|claim:reliability|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|claim|claim:reliability|all|na|any|isw-blog-zero-setup": {
     "id": "obs_09df911a7d36",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|claim|claim:reliability|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|claim|claim:reliability|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|claim|claim:reliability|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|claim|claim:reliability|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "claim",
@@ -1151,12 +1151,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|claim|claim:security|all|na|any|isw-blog-zero-setup": {
+  "interswitch|Interswitch Payment Gateway|NG|any|claim|claim:security|all|na|any|isw-blog-zero-setup": {
     "id": "obs_838c87d65aae",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|claim|claim:security|all|na|any|isw-blog-zero-setup",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|claim|claim:security|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|claim|claim:security|all|na|any|isw-blog-zero-setup",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|claim|claim:security|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "claim",
@@ -1183,12 +1183,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|NGN|collection_fee|local_fee|local_card|domestic|any|isw-blog-redefining": {
+  "interswitch|Interswitch Payment Gateway|NG|NGN|collection_fee|local_fee|local_card|domestic|any|isw-blog-redefining": {
     "id": "obs_ed85caabb9cc",
-    "key": "interswitch|Interswitch Payment Gateways|NG|NGN|collection_fee|local_fee|local_card|domestic|any|isw-blog-redefining",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|NGN|collection_fee|local_fee|local_card|domestic|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|NGN|collection_fee|local_fee|local_card|domestic|any|isw-blog-redefining",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|NGN|collection_fee|local_fee|local_card|domestic|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "NGN",
     "category": "collection_fee",
@@ -1225,12 +1225,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|cards_generic|isw-blog-redefining": {
+  "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|cards_generic|isw-blog-redefining": {
     "id": "obs_b382f4ede614",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|cards_generic|isw-blog-redefining",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|cards_generic",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|cards_generic|isw-blog-redefining",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|cards_generic",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "collection_fee",
@@ -1267,12 +1267,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|amex|isw-blog-redefining": {
+  "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|amex|isw-blog-redefining": {
     "id": "obs_8b6929799d1f",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|amex|isw-blog-redefining",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|collection_fee|international_fee|card|international|amex",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|amex|isw-blog-redefining",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|amex",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "collection_fee",
@@ -1309,12 +1309,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|NGN|tax|vat|all|na|any|isw-blog-redefining": {
+  "interswitch|Interswitch Payment Gateway|NG|NGN|tax|vat|all|na|any|isw-blog-redefining": {
     "id": "obs_a9563a51fbb4",
-    "key": "interswitch|Interswitch Payment Gateways|NG|NGN|tax|vat|all|na|any|isw-blog-redefining",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|NGN|tax|vat|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|NGN|tax|vat|all|na|any|isw-blog-redefining",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|NGN|tax|vat|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "NGN",
     "category": "tax",
@@ -1343,12 +1343,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|NGN|settlement|bank_settlement|local|na|any|isw-blog-redefining": {
+  "interswitch|Interswitch Payment Gateway|NG|NGN|settlement|bank_settlement|local|na|any|isw-blog-redefining": {
     "id": "obs_a6ef2bd3d670",
-    "key": "interswitch|Interswitch Payment Gateways|NG|NGN|settlement|bank_settlement|local|na|any|isw-blog-redefining",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|NGN|settlement|bank_settlement|local|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|NGN|settlement|bank_settlement|local|na|any|isw-blog-redefining",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|NGN|settlement|bank_settlement|local|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "NGN",
     "category": "settlement",
@@ -1377,12 +1377,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:usd_settlement|all|na|any|isw-blog-redefining": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:usd_settlement|all|na|any|isw-blog-redefining": {
     "id": "obs_c58c2c377c28",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:usd_settlement|all|na|any|isw-blog-redefining",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:usd_settlement|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:usd_settlement|all|na|any|isw-blog-redefining",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:usd_settlement|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -1409,12 +1409,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:tokenization|all|na|any|isw-blog-redefining": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:tokenization|all|na|any|isw-blog-redefining": {
     "id": "obs_994d451ceb59",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:tokenization|all|na|any|isw-blog-redefining",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:tokenization|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:tokenization|all|na|any|isw-blog-redefining",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:tokenization|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -1441,12 +1441,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:sdks_plugins|all|na|any|isw-blog-redefining": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:sdks_plugins|all|na|any|isw-blog-redefining": {
     "id": "obs_016ba1e1252d",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:sdks_plugins|all|na|any|isw-blog-redefining",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:sdks_plugins|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:sdks_plugins|all|na|any|isw-blog-redefining",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:sdks_plugins|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -1473,12 +1473,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:developer_docs|all|na|any|isw-docs": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:developer_docs|all|na|any|isw-docs": {
     "id": "obs_52c41db19595",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:developer_docs|all|na|any|isw-docs",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:developer_docs|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:developer_docs|all|na|any|isw-docs",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:developer_docs|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -1505,12 +1505,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:split_payments|all|na|any|isw-docs-llms": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_payments|all|na|any|isw-docs-llms": {
     "id": "obs_e6b2313164af",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:split_payments|all|na|any|isw-docs-llms",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:split_payments|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_payments|all|na|any|isw-docs-llms",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_payments|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -1537,12 +1537,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:payment_links|all|na|any|isw-docs-llms": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:payment_links|all|na|any|isw-docs-llms": {
     "id": "obs_4074182189cb",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:payment_links|all|na|any|isw-docs-llms",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:payment_links|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:payment_links|all|na|any|isw-docs-llms",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:payment_links|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -1569,12 +1569,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:recurring_billing|all|na|any|isw-docs-llms": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:recurring_billing|all|na|any|isw-docs-llms": {
     "id": "obs_f44b40a67362",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:recurring_billing|all|na|any|isw-docs-llms",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:recurring_billing|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:recurring_billing|all|na|any|isw-docs-llms",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:recurring_billing|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -1601,12 +1601,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:split_settlement_reports|all|na|any|isw-docs-llms": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_settlement_reports|all|na|any|isw-docs-llms": {
     "id": "obs_099af73d13a4",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:split_settlement_reports|all|na|any|isw-docs-llms",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:split_settlement_reports|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_settlement_reports|all|na|any|isw-docs-llms",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_settlement_reports|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",
@@ -1633,12 +1633,12 @@
     "last_confirmed_at": "2026-11-29T21:34:09Z",
     "confirmations": 5
   },
-  "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:invoicing|all|na|any|isw-docs-llms": {
+  "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:invoicing|all|na|any|isw-docs-llms": {
     "id": "obs_72989183c90e",
-    "key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:invoicing|all|na|any|isw-docs-llms",
-    "comparison_key": "interswitch|Interswitch Payment Gateways|NG|any|feature|feature:invoicing|all|na|any",
+    "key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:invoicing|all|na|any|isw-docs-llms",
+    "comparison_key": "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:invoicing|all|na|any",
     "provider_id": "interswitch",
-    "product": "Interswitch Payment Gateways",
+    "product": "Interswitch Payment Gateway",
     "country": "NG",
     "currency": "any",
     "category": "feature",

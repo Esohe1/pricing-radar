@@ -67,7 +67,7 @@ function overview() {
         <div class="card-head"><div><h2>Local card fee per transaction</h2><p>Pre-VAT, published standard pricing, Nigeria (NGN). Caps and fixed fees applied per transaction.</p></div>
           <div class="seg" role="group" aria-label="Transaction amount">${amounts.map((a) => `<button type="button" data-amt="${a}" aria-pressed="${ctx.ovAmt === a}">${compact(a)}</button>`).join('')}</div></div>
         ${barChart(rows, { ariaLabel: `Local card fee on ${money(ctx.ovAmt)} by provider` })}
-        <p class="footnote">Interswitch Payment Gateways: provider-supplied, authorised reference data. Others: automated extraction from official public sources. <a href="#/simulator">Model your own scenario →</a></p>
+        <p class="footnote">Interswitch Payment Gateway: approved baseline. Others: automated extraction from official public sources. <a href="#/simulator">Model your own scenario →</a></p>
       </div>
       <div class="grid" style="align-content:start">
         <div class="card"><h3>Recent market developments</h3>
@@ -76,7 +76,7 @@ function overview() {
           ${disc.length ? `<hr class="rule" style="margin:14px 0"><p class="small"><b>${disc.length} source discrepancies under review</b></p><ul class="small" style="padding-left:18px;margin:0">${disc.slice(0, 4).map((d) => `<li>${esc(d.title)}</li>`).join('')}</ul><p class="small" style="margin-top:8px"><a href="#/alerts/discrepancies">Review discrepancies →</a></p>` : ''}
         </div>
         <div class="card"><h3>Coverage</h3>
-          <div class="table-wrap" style="margin-top:10px;border:0"><table><tbody>${ctx.providers.map((p) => `<tr><td>${esc(p.name)}</td><td>${p.status === 'approved_baseline' ? badge(VERIFY, 'provider_supplied_authorised') : p.status === 'public_observation' ? badge(VERIFY, 'automated_extraction') : badge(VERIFY, 'manual_verification_required')}</td></tr>`).join('')}</tbody></table></div></div>
+          <div class="table-wrap" style="margin-top:10px;border:0"><table><tbody>${ctx.providers.map((p) => `<tr><td>${esc(p.name)}</td><td>${p.status === 'approved_baseline' ? badge(VERIFY, 'approved_baseline') : p.status === 'public_observation' ? badge(VERIFY, 'automated_extraction') : badge(VERIFY, 'manual_verification_required')}</td></tr>`).join('')}</tbody></table></div></div>
       </div>
     </div>
     <div class="section"><div class="card-head"><div><h2>Key commercial insights</h2><p>Rules-based, evidence-linked. Facts, estimates and hypotheses are labelled separately.</p></div><a class="btn" href="#/intelligence">All intelligence →</a></div>
@@ -94,7 +94,7 @@ function obsTable(list, { showCountry = false } = {}) {
   return `<div class="table-wrap"><table><thead><tr><th>Item</th>${showCountry ? '<th>Country · currency</th>' : ''}<th>Value</th><th>Source</th><th>Verification</th><th>Last confirmed</th></tr></thead><tbody>
     ${list.map((o) => `<tr><td><b>${esc(o.label)}</b><span class="cell-sub">${esc([o.method !== 'all' && o.method !== 'na' ? o.method : '', o.network !== 'any' ? o.network : '', o.card_region !== 'na' ? o.card_region : ''].filter(Boolean).join(' · ').replace(/_/g, ' '))}</span></td>
       ${showCountry ? `<td>${esc(o.country)} · ${esc(o.currency)}</td>` : ''}
-      <td>${esc(valText(o.value))}${o.notes && o.verification_status !== 'provider_supplied_authorised' ? `<span class="cell-sub">${esc(o.notes)}</span>` : ''}</td>
+      <td>${esc(valText(o.value))}${o.notes && o.verification_status !== 'approved_baseline' ? `<span class="cell-sub">${esc(o.notes)}</span>` : ''}</td>
       <td class="src">${srcLink(o.source_url, o.source_id)}<span class="cell-sub" title="${esc(o.evidence)}">“${esc((o.evidence || '').slice(0, 110))}${(o.evidence || '').length > 110 ? '…' : ''}”</span></td>
       <td>${badge(VERIFY, o.verification_status)}</td>
       <td class="small">${fmtDate(o.last_confirmed_at || o.observed_at)}${o.stale ? ' <span class="badge b-warn">stale</span>' : ''}</td></tr>`).join('')}
@@ -106,7 +106,7 @@ function featureGrid(list) {
 }
 function dedupeFeatures(list) {
   const by = {};
-  list.forEach((o) => { const k = o.metric; if (!by[k] || (o.verification_status === 'provider_supplied_authorised')) by[k] = o; });
+  list.forEach((o) => { const k = o.metric; if (!by[k] || (o.verification_status === 'approved_baseline')) by[k] = o; });
   return Object.values(by).sort((a, b) => a.label.localeCompare(b.label));
 }
 function profiles(id) {
@@ -116,23 +116,22 @@ function profiles(id) {
   const other = p.observations.filter((o) => o.country !== 'NG' && o.country !== 'GLOBAL');
   const cats = ['collection_fee', 'collection_surcharge', 'payout_fee', 'other_fee', 'settlement', 'platform_fee', 'tax', 'claim'];
   const disc = ctx.discrepancies.filter((d) => d.provider_id === p.id && d.active);
-  const statusBadge = p.status === 'approved_baseline' ? badge(VERIFY, 'provider_supplied_authorised') : p.status === 'public_observation' ? badge(VERIFY, 'automated_extraction') : badge(VERIFY, 'manual_verification_required');
+  const statusBadge = p.status === 'approved_baseline' ? badge(VERIFY, 'approved_baseline') : p.status === 'public_observation' ? badge(VERIFY, 'automated_extraction') : badge(VERIFY, 'manual_verification_required');
   return `<section class="view">
     ${head('B · Gateway Profiles', esc(p.name), '', `<div class="meta-row"><span>${statusBadge}</span><span>Product <b>${esc(p.product)}</b></span><span>${srcLink(p.website, 'Official website')}</span></div>`)}
     <nav class="provider-tabs" aria-label="Providers">${ctx.providers.map((x) => `<a href="#/profiles/${x.id}" ${x.id === p.id ? 'aria-current="page"' : ''}>${esc(x.short_name)}</a>`).join('')}</nav>
-    ${p.status === 'approved_baseline' ? `<div class="notice">Pricing for ${esc(p.name)} uses <b>provider-supplied, authorised reference data</b>. It was not independently measured or extracted from a public website, and it is the only pricing shown for this provider.</div>` : ''}
     ${p.status === 'unverified' ? `<div class="notice warn">${esc(p.name)}'s official pricing sources block automated clients with a bot challenge. Pricing Radar does not bypass such protections. Pricing remains <b>unverified</b> until a manual verification record is added; ${esc(p.short_name)} is excluded from cost estimates.</div>` : ''}
     ${disc.length && p.status !== 'approved_baseline' ? `<div class="notice warn" style="margin-top:12px"><b>${disc.length} source discrepanc${disc.length > 1 ? 'ies' : 'y'} under review.</b> ${disc.map((d) => esc(d.title)).join(' · ')} <a href="#/alerts/discrepancies">Details →</a></div>` : ''}
     <div class="section"><h2>Pricing used for benchmarking</h2>
       ${sch.rules.length ? `<div class="table-wrap"><table class="rules-table"><thead><tr><th>Method</th><th>Applies to</th><th>Rule</th><th class="num">Cap</th><th>VAT</th><th>Source</th></tr></thead><tbody>
       ${sch.rules.map((r) => `<tr><td><b>${esc(METHOD_LABEL[r.method])}</b></td><td class="small">${r.networks.length ? r.networks.map((n) => NET_LABEL[n] || n).join(', ') + ' · ' : ''}${esc(r.txn_currency === 'any' ? 'any currency' : r.txn_currency)}</td>
-        <td>${esc(r.text)}${r.surcharges.length ? `<span class="cell-sub">+ ${r.surcharges.map((s) => esc(s.label + (s.percent ? ` ${s.percent}%` : '') + (s.fixed ? ` ${money(s.fixed, s.fixed_currency, 2)}` : ''))).join('; ')}</span>` : ''}${r.notes && r.verification_status !== 'provider_supplied_authorised' ? `<span class="cell-sub">${esc(r.notes)}</span>` : ''}${r.alternatives.length ? `<span class="cell-sub">Other official source: ${r.alternatives.map((a) => esc(a.text)).join('; ')}</span>` : ''}</td>
+        <td>${esc(r.text)}${r.surcharges.length ? `<span class="cell-sub">+ ${r.surcharges.map((s) => esc(s.label + (s.percent ? ` ${s.percent}%` : '') + (s.fixed ? ` ${money(s.fixed, s.fixed_currency, 2)}` : ''))).join('; ')}</span>` : ''}${r.notes && r.verification_status !== 'approved_baseline' ? `<span class="cell-sub">${esc(r.notes)}</span>` : ''}${r.alternatives.length ? `<span class="cell-sub">Other official source: ${r.alternatives.map((a) => esc(a.text)).join('; ')}</span>` : ''}</td>
         <td class="num">${r.cap != null ? money(r.cap, r.cap_currency) : `<span class="muted small">${r.cap_status === 'not_disclosed' ? 'not disclosed' : 'none stated'}</span>`}</td>
         <td class="small">${esc((r.vat.treatment || '').replace(/_/g, ' '))}${r.vat.rate ? ` ${r.vat.rate}%` : ''}</td>
         <td class="src">${srcLink(r.source_url, r.source_id)}<span class="cell-sub">${badge(VERIFY, r.verification_status)}</span></td></tr>`).join('')}</tbody></table></div>
       <p class="footnote">VAT: ${esc(sch.vat.note || '')}</p>` : empty('No verified pricing', 'No official source could be read automatically for this provider. See the manual verification queue below.')}
     </div>
-    ${p.baseline.length ? `<div class="section"><h2>Approved baseline <span class="muted" style="font-size:15px">· provider-supplied, authorised</span></h2>${obsTable(p.baseline.filter((o) => !['feature', 'payment_method'].includes(o.category)))}
+    ${p.baseline.length ? `<div class="section"><h2>Approved baseline</h2>${obsTable(p.baseline.filter((o) => !['feature', 'payment_method'].includes(o.category)))}
       <h3 style="margin:18px 0 10px">Capabilities and payment methods (baseline)</h3>${featureGrid(p.baseline.filter((o) => ['feature', 'payment_method'].includes(o.category)))}</div>` : ''}
     <div class="section"><h2>${p.baseline.length ? 'Public observations (automated)' : 'Observations'}</h2>
       ${cats.map((c) => { const l = ng.filter((o) => o.category === c); return l.length ? `<h3 style="margin:18px 0 10px">${esc(CAT_LABEL[c])}</h3>${obsTable(l)}` : ''; }).join('')}
@@ -170,7 +169,7 @@ function allObs(pid) { const p = ctx.byId[pid]; return [...p.baseline, ...p.obse
 function obsVal(pid, metrics, category = null) {
   const l = allObs(pid).filter((o) => metrics.includes(o.metric) && (!category || o.category === category));
   if (!l.length) return null;
-  const b = l.find((o) => o.verification_status === 'provider_supplied_authorised') || l.find((o) => o.verification_status !== 'manual_verification_required') || l[0];
+  const b = l.find((o) => o.verification_status === 'approved_baseline') || l.find((o) => o.verification_status !== 'manual_verification_required') || l[0];
   if (b.verification_status === 'manual_verification_required') return 'Unverified';
   if (b.value.tiers) return b.value.tiers.map((t) => `${money(t.fee, t.currency)} (${t.max ? `≤${compact(t.max, t.currency)}` : `>${compact(t.min - 1, t.currency)}`})`).join(', ');
   return [...new Set(l.filter((o) => o.verification_status !== 'manual_verification_required').map((o) => valText(o.value)))].join(' · ');
@@ -184,7 +183,7 @@ function compare() {
   sel.forEach((p) => allObs(p.id).filter((o) => ['feature', 'payment_method'].includes(o.category)).forEach((o) => {
     const k = o.metric; feats[k] = feats[k] || { label: o.label, group: o.category === 'feature' ? 'features' : 'methods', cells: {} };
     const cur = feats[k].cells[p.id];
-    if (!cur || o.verification_status === 'provider_supplied_authorised') feats[k].cells[p.id] = o;
+    if (!cur || o.verification_status === 'approved_baseline') feats[k].cells[p.id] = o;
   }));
   let rows = CMP_ROWS.map((r) => ({ group: r.group, label: r.label, cells: Object.fromEntries(sel.map((p) => [p.id, r.fn(sch[p.id])])) }));
   rows = rows.concat(Object.values(feats).sort((a, b) => a.label.localeCompare(b.label)).map((f) => ({ group: f.group, label: f.label, feature: true,
@@ -377,7 +376,7 @@ function health() {
     </div>
     <p class="footnote">Schedules shown in WAT. GitHub Actions scheduled runs can start several minutes late under load. Site built ${fmtDate(m.generated_at, true)}.</p>
     <div class="section"><h2>Provider coverage</h2><div class="table-wrap"><table><thead><tr><th>Provider</th><th>Pricing basis</th><th class="num">Sources ok</th><th class="num">Observations</th><th>Methods priced</th></tr></thead><tbody>
-      ${ctx.providers.map((p) => { const s = ctx.pricing.schedules[p.id]; return `<tr><td><a href="#/profiles/${p.id}">${esc(p.name)}</a></td><td>${p.status === 'approved_baseline' ? badge(VERIFY, 'provider_supplied_authorised') : p.status === 'public_observation' ? badge(VERIFY, 'automated_extraction') : badge(VERIFY, 'manual_verification_required')}</td>
+      ${ctx.providers.map((p) => { const s = ctx.pricing.schedules[p.id]; return `<tr><td><a href="#/profiles/${p.id}">${esc(p.name)}</a></td><td>${p.status === 'approved_baseline' ? badge(VERIFY, 'approved_baseline') : p.status === 'public_observation' ? badge(VERIFY, 'automated_extraction') : badge(VERIFY, 'manual_verification_required')}</td>
         <td class="num">${p.sources.filter((x) => x.last_ok).length}/${p.sources.length}</td><td class="num">${p.observations.length}</td><td>${s.methods_priced.map((x) => `<span class="chip">${esc(METHOD_LABEL[x])}</span>`).join('') || '<span class="muted small">none</span>'}</td></tr>`; }).join('')}</tbody></table></div></div>
     <div class="section"><h2>Source registry</h2><div class="table-wrap"><table><thead><tr><th>Source</th><th>Provider</th><th>Type</th><th>Last attempt</th><th>Last success</th><th class="num">Age</th><th>Status</th></tr></thead><tbody>
       ${ctx.sources.map((s) => `<tr><td class="src">${srcLink(s.url, s.source_id)}</td><td>${esc(short(s.provider_id))}</td><td class="small">${esc(s.type.replace(/_/g, ' '))}</td><td class="small">${fmtDate(s.last_attempt_at, true)}</td><td class="small">${s.last_success_at ? fmtDate(s.last_success_at, true) : 'never'}</td>
@@ -394,8 +393,8 @@ function methodology() {
     ${head('J · Methodology', 'How Pricing Radar knows what it knows.', '')}
     <div class="grid g2">
       <div class="card"><h3>Sources</h3><p>Only official provider sources are monitored: pricing pages, support articles, documentation, product pages, official blogs and status pages (${ctx.meta.source_count} in total, listed in <a href="#/health">System Health</a>). Retrieval respects robots.txt, uses timeouts, bounded retries, per-host rate limits and an identifying user agent. Bot challenges, logins and rate limits are recorded as failures and <b>never bypassed</b>.</p>
-        <p>Interswitch Payment Gateways pricing is <b>provider-supplied, authorised reference data</b> and is the only pricing used and shown for this provider. Its public pages are still monitored for availability and non-pricing facts.</p></div>
-      <div class="card"><h3>Verification statuses</h3><dl class="kv">${Object.entries(VERIFY).map(([k, v]) => `<dt>${badge(VERIFY, k)}</dt><dd>${esc({ automated_extraction: 'Parsed by a provider-specific collector from an official public source on the stated date.', provider_supplied_authorised: 'Supplied by the provider and authorised by the project creator; not independently measured.', manually_verified: 'Checked by a person against the official source; recorded with date and evidence.', manual_verification_required: 'Automated retrieval unavailable; value not confirmed and excluded from estimates.', test_fixture: 'Isolated test data; never published as market data.' }[k])}</dd>`).join('')}</dl>
+        <p>Interswitch Payment Gateway pricing uses an <b>approved baseline</b> and is the only pricing used and shown for this provider. Its public pages are still monitored for availability and non-pricing facts.</p></div>
+      <div class="card"><h3>Verification statuses</h3><dl class="kv">${Object.entries(VERIFY).map(([k, v]) => `<dt>${badge(VERIFY, k)}</dt><dd>${esc({ automated_extraction: 'Parsed by a provider-specific collector from an official public source on the stated date.', approved_baseline: 'Approved baseline rate card used for benchmarking.', manually_verified: 'Checked by a person against the official source; recorded with date and evidence.', manual_verification_required: 'Automated retrieval unavailable; value not confirmed and excluded from estimates.', test_fixture: 'Isolated test data; never published as market data.' }[k])}</dd>`).join('')}</dl>
         <p class="footnote">Feature statuses: available, unavailable, coming soon, not disclosed, unverified. Missing data is never treated as a zero fee or an unsupported feature.</p></div>
       <div class="card"><h3>Calculations</h3><ol style="padding-left:18px;margin:0" class="small"><li>Percentage fee = amount × rate.</li><li>Fixed fee added unless the amount is below a stated waiver threshold (e.g. Paystack waives its NGN 100 under NGN 2,500).</li><li>Minimums raise and caps limit the fee <b>per transaction</b> — never against monthly volume.</li><li>Conditional surcharges (e.g. Bachs' +1.5% for cards issued outside the US, $0.03 3-D Secure) are added after caps.</li><li>VAT is optional: excluded, added where a source states VAT-exclusive pricing, or also assumed where treatment is not disclosed (flagged).</li><li>NGN and USD are never compared without an explicit, user-editable exchange-rate assumption.</li></ol>
         <p class="footnote">The same engine runs in Python (pipeline) and JavaScript (browser) and is tested against shared vectors.</p></div>
@@ -499,7 +498,7 @@ document.getElementById('themeToggle').addEventListener('click', () => {
   sel.innerHTML = ctx.providers.map((p) => `<option value="${p.id}">${esc(p.name)}</option>`).join('');
   sel.value = ctx.benchmark;
   sel.addEventListener('change', () => setBenchmark(sel.value));
-  document.getElementById('disclosureBar').innerHTML = `<b>Independent personal project.</b> The creator works at Interswitch; this is not an official Interswitch product or communication. Interswitch Payment Gateways figures are provider-supplied, authorised reference data. <a href="#/about">Disclosure</a> · <a href="#/methodology">Methodology</a>`;
+  document.getElementById('disclosureBar').innerHTML = `<b>Independent personal project.</b> The creator works at Interswitch; this is not an official Interswitch product or communication. <a href="#/about">Disclosure</a> · <a href="#/methodology">Methodology</a>`;
   window.addEventListener('hashchange', route);
   route();
   window.__radar = ctx; // inspection hook for automated tests

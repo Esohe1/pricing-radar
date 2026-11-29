@@ -4,7 +4,7 @@
 
 An automated competitive intelligence and commercial benchmarking platform for Nigerian payment gateways. Published by **Ese HQ — Marketing, Engineered.**
 
-> **Independent publication disclosure.** Pricing Radar is an independent personal research and engineering project. The creator works at Interswitch. This is not an official Interswitch product or communication, and the analysis represents the creator's independent personal work. *Interswitch Payment Gateways* figures are provider-supplied, authorised reference data; all other figures come from providers' official public sources and carry their verification status.
+> **Independent publication disclosure.** Pricing Radar is an independent personal research and engineering project. The creator works at Interswitch. This is not an official Interswitch product or communication, and the analysis represents the creator's independent personal work. Figures for other providers come from their official public sources and carry their verification status.
 
 Deployment needs no local coding. See **[LAUNCH.md](LAUNCH.md)**.
 
@@ -14,7 +14,7 @@ Deployment needs no local coding. See **[LAUNCH.md](LAUNCH.md)**.
 
 | Layer | What happens |
 |---|---|
-| **Collection** | Provider-specific Python collectors read 19 official sources (pricing pages, support articles, documentation, product pages, blogs, status pages) for Interswitch Payment Gateways, Paystack, Flutterwave, Monnify, SeerBit and Bachs. They respect robots.txt and use timeouts, bounded retries and per-host rate limits. Bot challenges are logged and never bypassed. |
+| **Collection** | Provider-specific Python collectors read 19 official sources (pricing pages, support articles, documentation, product pages, blogs, status pages) for Interswitch Payment Gateway, Paystack, Flutterwave, Monnify, SeerBit and Bachs. They respect robots.txt and use timeouts, bounded retries and per-host rate limits. Bot challenges are logged and never bypassed. |
 | **Normalisation** | Every fact becomes an *observation* that records its source URL, a short evidence quote, a timestamp, source type and verification status. Collection fees, payout fees, balance availability and bank settlement are kept separate, and so are Nigerian rates and other countries' rates. |
 | **History and change detection** | JSON files in `data/` hold the latest observations, history, baselines, events, discrepancies, failures and a source registry. Values are compared like for like. A first observation sets a baseline; it is never logged as a change. Wording changes, missing fields and failed requests never count as price changes. |
 | **Intelligence** | A rules-based engine (no LLM) produces insights that keep three things apart: **verified facts**, **mathematical estimates** and **strategic hypotheses**. |
@@ -44,7 +44,7 @@ GitHub Actions runs the pipeline daily at **07:15 UTC (08:15 WAT)** and the week
 
 ```
 config/            providers.json (source registry) · severity.json (thresholds) · site.json (creator, disclosure)
-data/baselines/    approved provider-supplied baselines (hand-maintained)
+data/baselines/    approved baselines (hand-maintained)
 data/manual/       manual verification records (hand-maintained)
 data/state/        latest · history · events · discrepancies · failures · runs · alert ledger · source registry
 data/reports/      daily/*.md|json · weekly/*.md|json
@@ -79,7 +79,7 @@ All providers go through the same fee engine, the same comparison rules and the 
 
 ## Data integrity rules
 
-- **Interswitch Payment Gateways** uses the approved baseline in `data/baselines/approved_baselines.json`; it is the only pricing used and shown for this provider and is never replaced by scanned values. Its public pages are still read for monitoring health and non-pricing facts (`compare_public_to_baseline: false` in `config/providers.json`).
+- **Interswitch Payment Gateway** uses the approved baseline in `data/baselines/approved_baselines.json`; it is the only pricing used and shown for this provider and is never replaced by scanned values. Its public pages are still read for monitoring health and non-pricing facts (`compare_public_to_baseline: false` in `config/providers.json`).
 - **Bachs** publishes conflicting information on its pricing page and in its fee documentation. Both are kept, and the more specific documentation is preferred (`preferred_source`). The conflict is flagged.
 - **Monnify** is read from its official pricing table: 1.5% capped at NGN 2,000 for bank transfer, direct debit, local cards and USSD; 4% for international cards (no cap stated); 4% cash collection; payouts NGN 10 / 20 / 40; VAT exclusive; same-day settlement. The table also shows "/ ₦500 FLAT" beside bank transfer and direct debit. Monnify doesn't publish which merchants or transactions that option applies to, so it is recorded and displayed but **not** used in cost estimates.
 - Paystack's headline pricing page blocks automated clients. The block is recorded, never bypassed. Paystack is priced from its official support article; its payout fees and settlement timeline stay *unverified* until someone verifies them manually.
