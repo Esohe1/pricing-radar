@@ -36,7 +36,7 @@ export function ago(iso) {
 
 export const VERIFY = {
   automated_extraction: ['Automated extraction', 'b-ok'],
-  provider_supplied_authorised: ['Provider-supplied · authorised', 'b-base'],
+  approved_baseline: ['Approved baseline', 'b-base'],
   manually_verified: ['Manually verified', 'b-ok'],
   manual_verification_required: ['Manual verification required', 'b-warn'],
   test_fixture: ['TEST fixture', 'b-test'],

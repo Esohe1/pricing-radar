@@ -2,7 +2,7 @@
 approved baselines and the latest successful public observations.
 
 Identical rules apply to every provider:
-  * Interswitch Payment Gateways uses its approved provider-supplied baseline (configured
+  * Interswitch Payment Gateway uses its approved baseline (configured
     via ``pricing_basis: approved_baseline``); every other provider uses public observations.
   * Only Nigeria (country NG) collection rules are used for the Nigerian simulator.
   * When several official sources describe the same rule, the provider's configured
@@ -16,9 +16,9 @@ from typing import Dict, List, Optional
 from .detect import NETWORK_COVERS
 
 SIM_METHODS = ("local_card", "bank_transfer", "ussd", "virtual_account", "intl_card")
-SOURCE_RANK = {"provider_supplied": 0, "official_documentation": 2, "official_support": 2, "official_pricing_page": 3,
+SOURCE_RANK = {"approved_baseline": 0, "official_documentation": 2, "official_support": 2, "official_pricing_page": 3,
                "official_product_page": 4, "official_blog": 5, "manual": 6}
-PRICEABLE = ("automated_extraction", "provider_supplied_authorised", "manually_verified")
+PRICEABLE = ("automated_extraction", "approved_baseline", "manually_verified")
 
 
 def _targets(o: dict) -> List[tuple]:

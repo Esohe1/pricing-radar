@@ -15,7 +15,7 @@ Build commercial growth infrastructure: a system that continuously answers "what
    - A first observation is a baseline, not a change.
    - Reworded pages never trigger alerts.
    - Blocked sources stay blocked; bot protection is not bypassed.
-   - Provider-supplied data is stored apart from public observations, and differences become reviewable discrepancies.
+   - The benchmark's approved baseline is stored apart from public observations and is never overwritten by them.
 3. **Apply the same rules to everyone.** Any provider can be the benchmark; the same thresholds and fee engine apply to all.
 4. **Make it decision-ready.** A cost simulator models real merchant scenarios. Intelligence keeps facts, estimates and hypotheses separate. Alerts reach the inbox through GitHub's own notifications.
 5. **Run on zero infrastructure cost.** GitHub Actions, JSON in git and GitHub Pages.

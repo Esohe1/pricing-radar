@@ -45,10 +45,10 @@
   "snapshot": [
     {
       "provider_id": "interswitch",
-      "name": "Interswitch Payment Gateways",
+      "name": "Interswitch Payment Gateway",
       "status": "approved_baseline",
       "rule": "1.5%, capped at NGN 2,000",
-      "verification_status": "provider_supplied_authorised",
+      "verification_status": "approved_baseline",
       "fees": {
         "5000": 75.0,
         "50000": 750.0,
@@ -174,12 +174,12 @@
     }
   ],
   "coverage": {
-    "Interswitch Payment Gateways": "approved_baseline",
+    "Interswitch Payment Gateway": "approved_baseline",
     "Paystack": "public_observation",
     "Flutterwave": "public_observation",
     "Monnify": "unverified",
     "SeerBit": "public_observation",
     "Bachs": "public_observation"
   },
-  "disclosure": "Pricing Radar is an independent personal research and engineering project. The creator works at Interswitch. This site is not an official Interswitch product or communication, and the analysis represents the creator's independent personal work. Interswitch Payment Gateways figures are provider-supplied reference data authorised by the creator for this project; all other figures are taken from providers' official public sources and labelled with their verification status."
+  "disclosure": "Pricing Radar is an independent personal research and engineering project. The creator works at Interswitch. This site is not an official Interswitch product or communication, and the analysis represents the creator's independent personal work. Figures for other providers are taken from their official public sources and labelled with their verification status."
 }

@@ -11,9 +11,9 @@
   "providers": [
     {
       "id": "interswitch",
-      "name": "Interswitch Payment Gateways",
+      "name": "Interswitch Payment Gateway",
       "short_name": "Interswitch",
-      "product": "Interswitch Payment Gateways",
+      "product": "Interswitch Payment Gateway",
       "country": "NG",
       "home_currency": "NGN",
       "website": "https://interswitchgroup.com/ipg",

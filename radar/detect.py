@@ -209,7 +209,7 @@ def baseline_discrepancies(baselines: List[dict], public: List[dict]) -> List[di
                 "description": f"Approved baseline: {b['value'].get('text')}. {n}: {stated}.",
                 "sources": [
                     {"source_id": b["source_id"], "url": b["source_url"], "value": b["value"].get("text"),
-                     "evidence": "Provider-supplied, authorised reference data", "verification_status": b["verification_status"]},
+                     "evidence": "Approved baseline", "verification_status": b["verification_status"]},
                 ] + [{"source_id": p["source_id"], "url": p["source_url"], "value": p["value"].get("text"), "evidence": p["evidence"],
                       "verification_status": p["verification_status"]} for p in ps],
                 "preferred_source": b["source_id"],

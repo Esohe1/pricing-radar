@@ -16,7 +16,7 @@ FEATURE_STATUSES = ("available", "unavailable", "coming_soon", "not_disclosed", 
 
 VERIFICATION_STATUSES = (
     "automated_extraction",          # parsed by a collector from an official public source
-    "provider_supplied_authorised",  # approved baseline supplied by the provider/creator
+    "approved_baseline",  # approved baseline rate card
     "manually_verified",             # a person checked an official source and recorded it
     "manual_verification_required",  # automated extraction unavailable; value not confirmed
     "test_fixture",                  # isolated test data, never published as market data
@@ -24,7 +24,7 @@ VERIFICATION_STATUSES = (
 
 SOURCE_TYPES = (
     "official_pricing_page", "official_documentation", "official_blog", "official_support",
-    "official_product_page", "status_page", "provider_supplied", "manual",
+    "official_product_page", "status_page", "approved_baseline", "manual",
 )
 
 CATEGORIES = (

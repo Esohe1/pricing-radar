@@ -5,7 +5,7 @@ Only official provider sources are monitored. Retrieval honours robots.txt, iden
 
 ## Verification statuses
 - **Automated extraction**: parsed from an official public source on the stated date.
-- **Provider-supplied, authorised**: the Interswitch Payment Gateways baseline, authorised for this project by its creator. It was not independently measured.
+- **Approved baseline**: the Interswitch Payment Gateway rate card used as the benchmark. It is the only pricing shown for that provider.
 - **Manually verified**: a person checked the official page and recorded the evidence.
 - **Manual verification required**: automated access isn't available, so the value is unconfirmed and left out of estimates.
 

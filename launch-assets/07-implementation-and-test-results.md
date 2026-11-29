@@ -5,7 +5,7 @@ Recorded in the build session on 28 November 2026. Nothing below is projected or
 ## Live data retrieval (first live scan, 28 Nov 2026, mode `live`)
 | Provider | Sources retrieved | Notes |
 |---|---|---|
-| Interswitch Payment Gateways | 5/5 | Product page, two official blog posts, docs portal, docs index |
+| Interswitch Payment Gateway | 5/5 | Product page, two official blog posts, docs portal, docs index |
 | Paystack | 2/3 | Support pricing article and status page retrieved. **paystack.com/pricing returned a Cloudflare bot challenge (HTTP 403), which was not bypassed.** |
 | Flutterwave | 3/3 | Nigeria pricing page, developer docs, status page |
 | Monnify | 0/2 | **Pricing and developer pages returned bot challenges (HTTP 403), which were not bypassed.** A manual verification queue was created. |

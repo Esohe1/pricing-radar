@@ -114,7 +114,7 @@ def test_discrepancies_baseline_and_cross_source(data_dir, fixtures_dir, compare
     sched = json.loads((data_dir / "derived" / "schedules.json").read_text())["interswitch"]
     intl = {tuple(r["networks"]): r["percent"] for r in sched["rules"] if r["method"] == "intl_card"}
     assert intl[("visa",)] == 3.8 and intl[("mastercard",)] == 3.8 and intl[("amex",)] == 3.5
-    assert all(r["verification_status"] == "provider_supplied_authorised" for r in sched["rules"])
+    assert all(r["verification_status"] == "approved_baseline" for r in sched["rules"])
     # re-running does not duplicate discrepancies
     run(data_dir, fixtures_dir, T[1])
     assert len(State(data_dir).discrepancies) == len(d)

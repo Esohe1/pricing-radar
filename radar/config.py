@@ -46,7 +46,7 @@ def baseline_observations(data_dir=None) -> List[dict]:
                 metric=it["metric"], value=it["value"], evidence=it["value"].get("text", ""),
                 country=it.get("country", "NG"), currency=it.get("currency", "NGN"), method=it.get("method", "all"),
                 card_region=it.get("card_region", "na"), network=it.get("network", "any"),
-                verification="provider_supplied_authorised", observed_at=b["authorised_on"], label=it.get("label"),
+                verification="approved_baseline", observed_at=b["approved_on"], label=it.get("label"),
                 notes=b["label"] + ". " + b["statement"])
             out.append(o)
     return out

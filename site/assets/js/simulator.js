@@ -195,7 +195,7 @@ function drawResults(out, ctx) {
     const diff = bench ? r.rep.monthly - bench.rep.monthly : null;
     return `<tr class="${r.provider_id === benchmark ? 'is-bench' : ''}">
       <td class="num">${i + 1}${conditional ? '<sup>*</sup>' : ''}</td>
-      <td><b>${esc(r.name)}</b>${r.provider_id === benchmark ? ' <span class="badge b-ok">Benchmark</span>' : ''}<span class="cell-sub">${esc(r.rule.text || '')}</span>${r.rule.notes && r.rule.verification_status !== 'provider_supplied_authorised' ? `<span class="cell-sub">${esc(r.rule.notes)}</span>` : ''}</td>
+      <td><b>${esc(r.name)}</b>${r.provider_id === benchmark ? ' <span class="badge b-ok">Benchmark</span>' : ''}<span class="cell-sub">${esc(r.rule.text || '')}</span>${r.rule.notes && r.rule.verification_status !== 'approved_baseline' ? `<span class="cell-sub">${esc(r.rule.notes)}</span>` : ''}</td>
       <td class="num">${money(r.rep.feePerTxn, ccy, 2)}</td>
       <td class="num">${pct(r.effective, 3)}</td>
       <td class="num">${money(r.rep.monthly, ccy)}</td>
@@ -249,7 +249,7 @@ function drawResults(out, ctx) {
     <div class="card"><h3>Impact of caps and fixed fees</h3><p class="footnote">Caps are evaluated per transaction. Savings compare against the same rule without its cap.</p>
       <div class="table-wrap"><table><thead><tr><th>Provider</th><th class="num">Cap</th><th class="num">Cap binds from</th><th class="num">Txns capped / mo</th><th class="num">Cap saving / mo</th><th class="num">Fixed fee</th><th class="num">Fixed fees / mo</th></tr></thead><tbody>${impactRows}</tbody></table></div></div>
   </div>
-  <p class="footnote">Pricing data as observed ${fmtDate(ctx.meta.generated_at, true)}. Interswitch Payment Gateways uses provider-supplied, authorised reference data; others use official public sources. Estimates are illustrative and exclude chargebacks, refunds, FX spreads and payout fees unless stated.</p>`;
+  <p class="footnote">Pricing data as observed ${fmtDate(ctx.meta.generated_at, true)}. Interswitch Payment Gateway uses its approved baseline; others use official public sources. Estimates are illustrative and exclude chargebacks, refunds, FX spreads and payout fees unless stated.</p>`;
 
   attachHover(out, { xFormat: (v) => money(v, sim.txnCcy), yFormat: (v) => money(v, sim.txnCcy, 2) });
   out.querySelector('#dlCsv')?.addEventListener('click', () => download(`pricing-radar-scenario-${new Date().toISOString().slice(0, 10)}.csv`, toCSV(csvRows(inc, exc, sim, bench)), 'text/csv'));
@@ -279,6 +279,6 @@ function report(inc, exc, sim, bench, be, ctx) {
   if (be.length) { L.push('', '## Break-even points vs benchmark'); be.forEach((b) => L.push(`- ${b.name}: ${b.pts.length ? b.pts.map((p) => `${money(p.amount, sim.txnCcy)} (${p.direction.replace('A ', '')})`).join(', ') : 'no crossover in range'}`)); }
   L.push('', '## Sources');
   inc.forEach((r) => L.push(`- ${r.name}: ${r.rule.source_url} — ${r.rule.verification_status.replace(/_/g, ' ')}${r.rule.evidence ? ` — “${r.rule.evidence}”` : ''}`));
-  L.push('', '_Illustrative estimate. Interswitch Payment Gateways figures are provider-supplied, authorised reference data. Pricing Radar is an independent personal project; the creator works at Interswitch._');
+  L.push('', '_Illustrative estimate. Interswitch Payment Gateway figures are its approved baseline. Pricing Radar is an independent personal project; the creator works at Interswitch._');
   return L.join('\n') + '\n';
 }
