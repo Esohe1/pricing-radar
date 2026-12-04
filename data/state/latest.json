@@ -25,11 +25,11 @@
     "evidence": ". Multiple Possibilities Track your money to the last kobo, split payments as you desire and enjoy valuable payment insights. Round Th",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:hosted_fields|all|na|any|isw-ipg": {
     "id": "obs_afd559e98836",
@@ -57,11 +57,11 @@
     "evidence": "g on your settlement and tracking process. Activate feature Hosted Fields Customise the look and feel of your payment gateway without",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:refund_api|all|na|any|isw-ipg": {
     "id": "obs_8186d2e0e109",
@@ -89,11 +89,11 @@
     "evidence": "g directly with Interswitch's payment API. Activate feature Refund API Refund your customers without stress or muddling up your re",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:two_factor_auth|all|na|any|isw-ipg": {
     "id": "obs_49b377a40d45",
@@ -121,11 +121,11 @@
     "evidence": "nt Gateway makes it easy for you. Transaction Security With double factor authentication and best in class transaction security technology, you don'",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:verve|all|na|any|isw-ipg": {
     "id": "obs_ae25bccd5a3c",
@@ -153,11 +153,11 @@
     "evidence": "ts from every card type. Receive local Naira payments using verve, Mastercard and Visa. Activate feature USSD Payments Give y",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:visa|all|na|any|isw-ipg": {
     "id": "obs_551f7537e25a",
@@ -185,11 +185,11 @@
     "evidence": "e. Receive local Naira payments using verve, Mastercard and Visa. Activate feature USSD Payments Give your customers the opt",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:mastercard|all|na|any|isw-ipg": {
     "id": "obs_a603e8543bc7",
@@ -217,11 +217,11 @@
     "evidence": "every card type. Receive local Naira payments using verve, Mastercard and Visa. Activate feature USSD Payments Give your customer",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:bank_transfer|all|na|any|isw-ipg": {
     "id": "obs_857a4897bcda",
@@ -249,11 +249,11 @@
     "evidence": "USSD code they are already familiar with. Activate feature Pay With Transfer If your customers prefer to transfer, offer them that optio",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:ussd|all|na|any|isw-ipg": {
     "id": "obs_c4b33b02afca",
@@ -281,11 +281,11 @@
     "evidence": "Collect payment via any channel your customer prefers, from USSD to local and international cards, transfer, QR and more. Mu",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:qr|all|na|any|isw-ipg": {
     "id": "obs_29850a489f32",
@@ -313,11 +313,11 @@
     "evidence": "fers, from USSD to local and international cards, transfer, QR and more. Multiple Possibilities Track your money to the la",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|NGN|collection_fee|local_fee|all_local|domestic|any|isw-blog-zero-setup": {
     "id": "obs_348c3858330e",
@@ -355,11 +355,11 @@
     "evidence": "when you get paid: Transaction type Fee Local transactions 1.5% , capped at ₦2,000 International transactions 5% (Masterca",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|visa_mastercard|isw-blog-zero-setup": {
     "id": "obs_64fc8e7f863a",
@@ -397,11 +397,11 @@
     "evidence": "al transactions 1.5% , capped at ₦2,000 International transactions 5% (Mastercard and Visa), AMEX 4.5% Built for reliability, engineered for t",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|amex|isw-blog-zero-setup": {
     "id": "obs_1ca84cb082c5",
@@ -439,11 +439,11 @@
     "evidence": "al transactions 1.5% , capped at ₦2,000 International transactions 5% (Mastercard and Visa), AMEX 4.5% Built for reliability, engineered for t",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|setup_fee|all|na|any|isw-blog-zero-setup": {
     "id": "obs_4065f987544c",
@@ -471,11 +471,11 @@
     "evidence": "econciliation headaches. Pricing that respects your margins No setup fees. No integration fees. No onboarding charges. You only pay w",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|integration_fee|all|na|any|isw-blog-zero-setup": {
     "id": "obs_67e4d8c5f4a3",
@@ -503,11 +503,11 @@
     "evidence": "eadaches. Pricing that respects your margins No setup fees. No integration fees. No onboarding charges. You only pay when you get paid: Tra",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|platform_fee|onboarding_fee|all|na|any|isw-blog-zero-setup": {
     "id": "obs_a0051c0d20a7",
@@ -535,11 +535,11 @@
     "evidence": "t respects your margins No setup fees. No integration fees. No onboarding charges. You only pay when you get paid: Transaction type Fee Local",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|NGN|settlement|bank_settlement|local|na|any|isw-blog-zero-setup": {
     "id": "obs_b8326dc2c884",
@@ -569,11 +569,11 @@
     "evidence": "e You get more completed payments and fewer abandoned carts T+1 settlement Your funds hit your account the next business day, wherever",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:payment_links|all|na|any|isw-blog-zero-setup": {
     "id": "obs_e45a565b5053",
@@ -601,11 +601,11 @@
     "evidence": "aid without a website. No online store yet? Generate secure payment links and shareable checkout pages, and start collecting payments",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:recurring_billing|all|na|any|isw-blog-zero-setup": {
     "id": "obs_4574d059d860",
@@ -633,11 +633,11 @@
     "evidence": "bscriptions, memberships, or instalment plans with built-in recurring billing . You set it up once and let collections run themselves. Go",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:usd_settlement|all|na|any|isw-blog-zero-setup": {
     "id": "obs_c794d6ac1cb3",
@@ -665,11 +665,11 @@
     "evidence": "Accept international payments with multi-currency support. USD payments are settled in dollars , so cross-border revenue keeps its value. See everything i",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:multi_currency|all|na|any|isw-blog-zero-setup": {
     "id": "obs_d74e5ddb19bb",
@@ -697,11 +697,11 @@
     "evidence": "Go global from day one. Accept international payments with multi-currency support. USD payments are settled in dollars , so cross-border reve",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:developer_apis|all|na|any|isw-blog-zero-setup": {
     "id": "obs_821cb04e82fd",
@@ -729,11 +729,11 @@
     "evidence": "free: No onboarding or hidden charges Integrate your way : Developer-friendly APIs for web and mobile, ready-made plugins for major e-commerce",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:verve|all|na|any|isw-blog-zero-setup": {
     "id": "obs_6b93b846946a",
@@ -761,11 +761,11 @@
     "evidence": "can do with IPG? Accept every major payment method. Cards (Verve, Visa, Mastercard, AMEX), bank transfers, USSD, QR codes, Q",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:visa|all|na|any|isw-blog-zero-setup": {
     "id": "obs_e6d33b1963b3",
@@ -793,11 +793,11 @@
     "evidence": "with IPG? Accept every major payment method. Cards (Verve, Visa, Mastercard, AMEX), bank transfers, USSD, QR codes, Quickte",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:mastercard|all|na|any|isw-blog-zero-setup": {
     "id": "obs_97445a2a3a7c",
@@ -825,11 +825,11 @@
     "evidence": "IPG? Accept every major payment method. Cards (Verve, Visa, Mastercard, AMEX), bank transfers, USSD, QR codes, Quickteller, Google",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:amex|all|na|any|isw-blog-zero-setup": {
     "id": "obs_e309efd4d9f9",
@@ -857,11 +857,11 @@
     "evidence": "every major payment method. Cards (Verve, Visa, Mastercard, AMEX), bank transfers, USSD, QR codes, Quickteller, Google Pay,",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:bank_transfer|all|na|any|isw-blog-zero-setup": {
     "id": "obs_1be41be17073",
@@ -889,11 +889,11 @@
     "evidence": "ajor payment method. Cards (Verve, Visa, Mastercard, AMEX), bank transfers, USSD, QR codes, Quickteller, Google Pay, OPay, PalmPay and",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:ussd|all|na|any|isw-blog-zero-setup": {
     "id": "obs_064b65e6c47e",
@@ -921,11 +921,11 @@
     "evidence": "hod. Cards (Verve, Visa, Mastercard, AMEX), bank transfers, USSD, QR codes, Quickteller, Google Pay, OPay, PalmPay and Pocke",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:qr|all|na|any|isw-blog-zero-setup": {
     "id": "obs_155588f8870d",
@@ -953,11 +953,11 @@
     "evidence": "ards (Verve, Visa, Mastercard, AMEX), bank transfers, USSD, QR codes, Quickteller, Google Pay, OPay, PalmPay and Pocket, a",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:quickteller|all|na|any|isw-blog-zero-setup": {
     "id": "obs_2c2c0ddfd20c",
@@ -985,11 +985,11 @@
     "evidence": "e, Visa, Mastercard, AMEX), bank transfers, USSD, QR codes, Quickteller, Google Pay, OPay, PalmPay and Pocket, all through a single",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:google_pay|all|na|any|isw-blog-zero-setup": {
     "id": "obs_d0e2afaaebe0",
@@ -1017,11 +1017,11 @@
     "evidence": "ercard, AMEX), bank transfers, USSD, QR codes, Quickteller, Google Pay, OPay, PalmPay and Pocket, all through a single integration",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:opay|all|na|any|isw-blog-zero-setup": {
     "id": "obs_337ae127fee7",
@@ -1049,11 +1049,11 @@
     "evidence": "), bank transfers, USSD, QR codes, Quickteller, Google Pay, OPay, PalmPay and Pocket, all through a single integration. Your",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:palmpay|all|na|any|isw-blog-zero-setup": {
     "id": "obs_a5ef9168354c",
@@ -1081,11 +1081,11 @@
     "evidence": "k transfers, USSD, QR codes, Quickteller, Google Pay, OPay, PalmPay and Pocket, all through a single integration. Your customer",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|payment_method|method:pocket|all|na|any|isw-blog-zero-setup": {
     "id": "obs_bd71f7a8844a",
@@ -1113,11 +1113,11 @@
     "evidence": "USSD, QR codes, Quickteller, Google Pay, OPay, PalmPay and Pocket, all through a single integration. Your customers pay their",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|claim|claim:reliability|all|na|any|isw-blog-zero-setup": {
     "id": "obs_09df911a7d36",
@@ -1145,11 +1145,11 @@
     "evidence": "99.8% transaction success rate",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "Provider-published claim. Not independently measured by Pricing Radar.",
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|claim|claim:security|all|na|any|isw-blog-zero-setup": {
     "id": "obs_838c87d65aae",
@@ -1177,11 +1177,11 @@
     "evidence": "PCI DSS compliant with real-time fraud monitoring protecting every transaction Proven at national scale IPG's infrastructure processes billions of transactions annually with minimal downtime, even at peak demand",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "Provider-published claim. Not independently measured by Pricing Radar.",
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|NGN|collection_fee|local_fee|local_card|domestic|any|isw-blog-redefining": {
     "id": "obs_ed85caabb9cc",
@@ -1219,11 +1219,11 @@
     "evidence": "mmercially, the pricing is transparent: 1.5% for local cards (capped at ₦2,000) , 3.8% for international cards , and 4.",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|cards_generic|isw-blog-redefining": {
     "id": "obs_b382f4ede614",
@@ -1261,11 +1261,11 @@
     "evidence": "5% for local cards (capped at ₦2,000) , 3.8% for international cards , and 4.5% for AMEX (VAT exclusive). Se",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|collection_fee|international_fee|card|international|amex|isw-blog-redefining": {
     "id": "obs_8b6929799d1f",
@@ -1303,11 +1303,11 @@
     "evidence": "0) , 3.8% for international cards , and 4.5% for AMEX (VAT exclusive). Settlement is T+1 , me",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|NGN|tax|vat|all|na|any|isw-blog-redefining": {
     "id": "obs_a9563a51fbb4",
@@ -1337,11 +1337,11 @@
     "evidence": "₦2,000) , 3.8% for international cards , and 4.5% for AMEX (VAT exclusive). Settlement is T+1 , meaning merchants get funds in their a",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|NGN|settlement|bank_settlement|local|na|any|isw-blog-redefining": {
     "id": "obs_a6ef2bd3d670",
@@ -1371,11 +1371,11 @@
     "evidence": "or international cards , and 4.5% for AMEX (VAT exclusive). Settlement is T+1 , meaning merchants get funds in their accounts the next bu",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:usd_settlement|all|na|any|isw-blog-redefining": {
     "id": "obs_c58c2c377c28",
@@ -1403,11 +1403,11 @@
     "evidence": "o offers multi-currency acceptance and, for eligible flows, USD settlement , opening African businesses to global customers without in",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:tokenization|all|na|any|isw-blog-redefining": {
     "id": "obs_994d451ceb59",
@@ -1435,11 +1435,11 @@
     "evidence": "plexity. Security is enterprise-grade. PCI DSS compliance , tokenization, and adaptive authentication help keep transactions safe, w",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:sdks_plugins|all|na|any|isw-blog-redefining": {
     "id": "obs_016ba1e1252d",
@@ -1467,11 +1467,11 @@
     "evidence": "e from the ground up. The platform is free to set up , with SDKs and plugins for popular frameworks and a developer documentation suite",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:developer_docs|all|na|any|isw-docs": {
     "id": "obs_52c41db19595",
@@ -1499,11 +1499,11 @@
     "evidence": "Introduction Interswitch Developer Documentation For AI agents: the docs index is at https://docs.interswitchgroup.com/llms.txt. Append .md to any documentation",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_payments|all|na|any|isw-docs-llms": {
     "id": "obs_e6b2313164af",
@@ -1531,11 +1531,11 @@
     "evidence": "(https://docs.interswitchgroup.com/docs/web-checkout.md) - [Split Payments](https://docs.interswitchgroup.com/docs/split-payments.md)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:payment_links|all|na|any|isw-docs-llms": {
     "id": "obs_4074182189cb",
@@ -1563,11 +1563,11 @@
     "evidence": "s://docs.interswitchgroup.com/docs/non-card-payments.md) - [Payment Links](https://docs.interswitchgroup.com/docs/payment-links.md) -",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:recurring_billing|all|na|any|isw-docs-llms": {
     "id": "obs_f44b40a67362",
@@ -1595,11 +1595,11 @@
     "evidence": "ocs.interswitchgroup.com/docs/payment-response-codes.md) - [Recurring Payments](https://docs.interswitchgroup.com/docs/recurring-payments.",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:split_settlement_reports|all|na|any|isw-docs-llms": {
     "id": "obs_099af73d13a4",
@@ -1627,11 +1627,11 @@
     "evidence": "cs.interswitchgroup.com/docs/settlement-report-guide.md) - [Split Settlement Report Guide](https://docs.interswitchgroup.com/docs/split-settlem",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "interswitch|Interswitch Payment Gateway|NG|any|feature|feature:invoicing|all|na|any|isw-docs-llms": {
     "id": "obs_72989183c90e",
@@ -1659,11 +1659,11 @@
     "evidence": "/docs.interswitchgroup.com/reference/create-bill.md) - [Get Invoice Details](https://docs.interswitchgroup.com/reference/get-in",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|NG|NGN|collection_fee|local_fee|all_local|domestic|any|psk-support-pricing": {
     "id": "obs_11a054ee4b7c",
@@ -1701,11 +1701,11 @@
     "evidence": "1.5% + NGN 100 (all local channels, including Direct Debit) local transaction fees are capped at NGN 2,000, NGN 100 fee is waived for transactions under NGN 2,500",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|NG|NGN|collection_fee|international_fee|card|international|visa_mastercard_verve|psk-support-pricing": {
     "id": "obs_ff6e55191f93",
@@ -1743,11 +1743,11 @@
     "evidence": "International transactions: 3.9% + NGN 100 (via Mastercard, Visa, Verve cards)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|NG|NGN|collection_fee|international_fee|card|international|amex|psk-support-pricing": {
     "id": "obs_d5f9abdb7a84",
@@ -1785,11 +1785,11 @@
     "evidence": "International transactions: 4.5% (via American Express cards)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|NG|USD|collection_fee|usd_card_fee|card|international|visa_mastercard_verve|psk-support-pricing": {
     "id": "obs_fe231620f892",
@@ -1827,11 +1827,11 @@
     "evidence": "USD transactions: 3.9% (via Mastercard, Visa, Verve cards)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|NG|USD|collection_fee|usd_card_fee|card|international|amex|psk-support-pricing": {
     "id": "obs_fd8695ac5f1c",
@@ -1869,11 +1869,11 @@
     "evidence": "USD transactions: 4.5% (via American Express cards)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|NG|NGN|collection_fee|virtual_account_fee|virtual_account|na|any|psk-support-pricing": {
     "id": "obs_14fa40c0c72b",
@@ -1911,11 +1911,11 @@
     "evidence": "Dedicated Virtual Accounts: 1% per transaction (capped at NGN 300)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|NG|any|payment_method|method:direct_debit|all|na|any|psk-support-pricing": {
     "id": "obs_45864bb04a6f",
@@ -1943,11 +1943,11 @@
     "evidence": "1.5% + NGN 100 (all local channels, including Direct Debit) All local transaction fees are capped at NGN 2,000, while",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|NG|any|feature|feature:pass_fees_to_customer|all|na|any|psk-support-pricing": {
     "id": "obs_403e1feed7c3",
@@ -1975,11 +1975,11 @@
     "evidence": "to include the fees Pass fees automatically without mark-up As a Nigerian business, you can now pass the fees to your customers by yourself from your Paystack dashboard. Turning this feat",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|CI|XOF|collection_fee|local_fee_headline|headline|domestic|any|psk-support-pricing": {
     "id": "obs_2f59485a8fd5",
@@ -2017,11 +2017,11 @@
     "evidence": "Côte d’Ivoire (XOF) 3.2% VAT excl (cards)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|EG|EGP|collection_fee|local_fee_headline|headline|domestic|any|psk-support-pricing": {
     "id": "obs_67a69932a4c7",
@@ -2059,11 +2059,11 @@
     "evidence": "Egypt (EGP) 2.7% + EGP 2.5 (via Visa and Mastercard)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|GH|GHS|collection_fee|local_fee_headline|headline|domestic|any|psk-support-pricing": {
     "id": "obs_033c692990ec",
@@ -2101,11 +2101,11 @@
     "evidence": "Ghana (GHS) 1.95% (cards, mobile money, bank transfer)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|KE|KES|collection_fee|local_fee_headline|headline|domestic|any|psk-support-pricing": {
     "id": "obs_a1de3d5c2618",
@@ -2143,11 +2143,11 @@
     "evidence": "Kenya (KES) 2.9% (cards)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|ZA|ZAR|collection_fee|local_fee_headline|headline|domestic|any|psk-support-pricing": {
     "id": "obs_fd68d192a2db",
@@ -2185,11 +2185,11 @@
     "evidence": "South Africa (ZAR) 2.9% + R1.00 (VAT exclusive)",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "paystack|Paystack Payments|NG|any|feature|feature:public_status_page|all|na|any|psk-status": {
     "id": "obs_7008d29e4070",
@@ -2217,11 +2217,11 @@
     "evidence": "Public status page reachable: https://status.paystack.com/",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|NGN|collection_fee|local_fee|all_local|domestic|any|flw-pricing": {
     "id": "obs_93519e43112b",
@@ -2259,11 +2259,11 @@
     "evidence": "a Uganda Zambia Collections for Nigeria LOCAL TRANSACTIONS — All Payment Methods 2% per transaction 1.4% transaction fee + 0.6% platform fee INTERNATIONAL TRANSACTIONS 4.8% per tra",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "No fee cap is stated on the source page. Treated as not disclosed, not as uncapped.",
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|NGN|collection_fee|international_fee|card|international|cards_generic|flw-pricing": {
     "id": "obs_39800ef419ca",
@@ -2301,11 +2301,11 @@
     "evidence": "ACTIONS — All Payment Methods 2% per transaction 1.4% transaction fee + 0.6% platform fee INTERNATIONAL TRANSACTIONS 4.8% per transaction Accept payments from anywhere in the world International cards are charge",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|NGN|payout_fee|transfer_fee|bank_transfer_out|na|any|flw-pricing": {
     "id": "obs_5501b90a800a",
@@ -2353,11 +2353,11 @@
     "evidence": "s are charged and settled in your local currency by default Transfers for Nigeria Transfer to Bank accounts and Mobile Money at NGN 5,000 and below NGN 10 per transfer Transfer to Bank accounts and Mobile Money from NGN 5,001 to NGN 50,000 NGN 25 per transfer Transfer to Bank accounts and Mobile Money above NGN 50,0...",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|NGN|tax|vat|all|na|any|flw-pricing": {
     "id": "obs_60b3e444d342",
@@ -2387,11 +2387,11 @@
     "evidence": "GN 50 per transfer Transaction fees are subject to a 7.5% Value Added Tax (VAT). Learn more about country-specifi",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|NGN|settlement|bank_settlement|local|na|any|flw-pricing": {
     "id": "obs_1fae760b309e",
@@ -2421,11 +2421,11 @@
     "evidence": "uently asked questions When do I receive my money? You will receive your money the next day for local payments. International payment varies depending on your region. Are",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|settlement|international_settlement_currency|card|na|any|flw-pricing": {
     "id": "obs_954bb647c076",
@@ -2455,11 +2455,11 @@
     "evidence": "per transaction Accept payments from anywhere in the world International cards are charged and settled in your local currency by default Transfers for Nigeria Transfer to Bank accounts and Mobile",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|feature|feature:payment_links|all|na|any|flw-pricing": {
     "id": "obs_2df426251d6d",
@@ -2487,11 +2487,11 @@
     "evidence": "pify, WordPress, WooCommerce, Joomla and PrestaShop stores. Payment Links Accept payments without writing code. POS systems Point of",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|feature|feature:invoicing|all|na|any|flw-pricing": {
     "id": "obs_5306e04b6073",
@@ -2519,11 +2519,11 @@
     "evidence": "lobally. Swap Swap your Naira for Dollars, Euros and Pounds Invoices Create and issue professional invoices for global payments.",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|feature|feature:multi_currency|all|na|any|flw-pricing": {
     "id": "obs_0b1b24e216e0",
@@ -2551,11 +2551,11 @@
     "evidence": "T). Learn more about country-specific VAT. Our global reach 30+ Currencies We accept payments in more than thirty currencies. 20M+ API",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|feature|feature:payouts|all|na|any|flw-pricing": {
     "id": "obs_9d56df5ce094",
@@ -2583,11 +2583,11 @@
     "evidence": "ine payments from around the world in different currencies. Payout & Transfers Experience effortless cross-border payouts and transfers in",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|payment_method|method:cards|all|na|any|flw-pricing": {
     "id": "obs_91b5337eeb6c",
@@ -2615,11 +2615,11 @@
     "evidence": "age number of payments processed daily. 15+ payment options Debit & Credit cards Bank Account Mobile money POS M-Pesa VISA QR Bank Transfer",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|payment_method|method:bank_account|all|na|any|flw-pricing": {
     "id": "obs_a53cba9ffc0c",
@@ -2647,11 +2647,11 @@
     "evidence": "local currency by default Transfers for Nigeria Transfer to Bank accounts and Mobile Money at NGN 5,000 and below NGN 10 per transfe",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|payment_method|method:mobile_money|all|na|any|flw-pricing": {
     "id": "obs_3bd581600c66",
@@ -2679,11 +2679,11 @@
     "evidence": "default Transfers for Nigeria Transfer to Bank accounts and Mobile Money at NGN 5,000 and below NGN 10 per transfer Transfer to Bank",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|payment_method|method:pos|all|na|any|flw-pricing": {
     "id": "obs_74d8a2b44e4e",
@@ -2711,11 +2711,11 @@
     "evidence": "rldwide. Swap Swap your Naira for Dollars, Euros and Pounds POS systems Point of Sale devices with multiple payment methods",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|payment_method|method:visa_qr|all|na|any|flw-pricing": {
     "id": "obs_58315ff01938",
@@ -2743,11 +2743,11 @@
     "evidence": "s Debit & Credit cards Bank Account Mobile money POS M-Pesa VISA QR Bank Transfer USSD Frequently asked questions When do I rec",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|payment_method|method:bank_transfer|all|na|any|flw-pricing": {
     "id": "obs_7f053937444c",
@@ -2775,11 +2775,11 @@
     "evidence": "& Credit cards Bank Account Mobile money POS M-Pesa VISA QR Bank Transfer USSD Frequently asked questions When do I receive my money?",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|payment_method|method:ussd|all|na|any|flw-pricing": {
     "id": "obs_520bfcace456",
@@ -2807,11 +2807,11 @@
     "evidence": "Bank Account Mobile money POS M-Pesa VISA QR Bank Transfer USSD Frequently asked questions When do I receive my money? You",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|feature|feature:recurring_billing|all|na|any|flw-dev-docs": {
     "id": "obs_c5c79565c9e9",
@@ -2839,11 +2839,11 @@
     "evidence": "Cases API Reference Coverage Changelog Products Collections Subscriptions Payouts Operations Verification SDK & Plugins Directory 202",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|feature|feature:developer_docs|all|na|any|flw-dev-docs": {
     "id": "obs_8ee29541c651",
@@ -2871,11 +2871,11 @@
     "evidence": "Definitions Core Concepts Authentication Encryption Testing Webhooks Transaction Verification Rate Limits Checksum Handling Erro",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|feature|feature:card_tokenization|all|na|any|flw-dev-docs": {
     "id": "obs_a6917f4277ba",
@@ -2903,11 +2903,11 @@
     "evidence": "payments and payment mandates. Available via Payment Plans Card Tokenization Card on File Direct Debit (E-mandate) Learn more Payment Op",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|feature|feature:bulk_transfers|all|na|any|flw-dev-docs": {
     "id": "obs_6e06556bb200",
@@ -2935,11 +2935,11 @@
     "evidence": "h multiple channels. Available via Stablecoins Cash Pick Up Bulk Transfers Transfer Rates Learn more Transfers Move funds between bank",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "flutterwave|Flutterwave Collections|NG|any|feature|feature:public_status_page|all|na|any|flw-status": {
     "id": "obs_4949503ff368",
@@ -2967,11 +2967,11 @@
     "evidence": "Public status page reachable: https://status.flutterwave.com/",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|NGN|collection_fee|local_fee|local_card|domestic|any|sbt-pricing": {
     "id": "obs_bab5b84392b3",
@@ -3009,11 +3009,11 @@
     "evidence": "Local Payment Methods 1.5% Features: Accept payments via Local Cards, Bank Transfer, USSD, Bank Account, QR Fees for local cards are capped at NGN 2000 - which means you won't pay more than t",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|NGN|collection_fee|local_fee|bank_transfer|domestic|any|sbt-pricing": {
     "id": "obs_0c8cdd53c00f",
@@ -3051,11 +3051,11 @@
     "evidence": "Local Payment Methods 1.5% Features: Accept payments via Local Cards, Bank Transfer, USSD, Bank Account, QR Fees for local cards are capped at NGN 2000 - which means you won't pay more than t",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "Source states the NGN cap for local cards only; cap for this method not disclosed.",
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|NGN|collection_fee|local_fee|ussd|domestic|any|sbt-pricing": {
     "id": "obs_cca8eebc0f0f",
@@ -3093,11 +3093,11 @@
     "evidence": "Local Payment Methods 1.5% Features: Accept payments via Local Cards, Bank Transfer, USSD, Bank Account, QR Fees for local cards are capped at NGN 2000 - which means you won't pay more than t",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "Source states the NGN cap for local cards only; cap for this method not disclosed.",
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|payment_method|method:local_card|all|na|any|sbt-pricing": {
     "id": "obs_b33e98681626",
@@ -3125,11 +3125,11 @@
     "evidence": "Accept payments via Local Cards, Bank Transfer, USSD, Bank Account, QR",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|payment_method|method:bank_transfer|all|na|any|sbt-pricing": {
     "id": "obs_e3d9aebe9f2d",
@@ -3157,11 +3157,11 @@
     "evidence": "Accept payments via Local Cards, Bank Transfer, USSD, Bank Account, QR",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|payment_method|method:ussd|all|na|any|sbt-pricing": {
     "id": "obs_b4f8d3fa6674",
@@ -3189,11 +3189,11 @@
     "evidence": "Accept payments via Local Cards, Bank Transfer, USSD, Bank Account, QR",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|payment_method|method:bank_account|all|na|any|sbt-pricing": {
     "id": "obs_aba6e74263d5",
@@ -3221,11 +3221,11 @@
     "evidence": "Accept payments via Local Cards, Bank Transfer, USSD, Bank Account, QR",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|payment_method|method:qr|all|na|any|sbt-pricing": {
     "id": "obs_19f2a00dbdf4",
@@ -3253,11 +3253,11 @@
     "evidence": "Accept payments via Local Cards, Bank Transfer, USSD, Bank Account, QR",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|collection_fee|international_fee|card|international|cards_generic|sbt-pricing": {
     "id": "obs_c8fe409bc703",
@@ -3295,11 +3295,11 @@
     "evidence": "u won't pay more than that. Get started International Cards 4.8% Features: International transactions are settled in your local currency or USD Get started Enterprise Customizable Fea",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|feature|feature:usd_settlement|all|na|any|sbt-pricing": {
     "id": "obs_1b266cd0ca87",
@@ -3327,11 +3327,11 @@
     "evidence": "u won't pay more than that. Get started International Cards 4.8% Features: International transactions are settled in your local currency or USD Get started Enterprise Customizable Fea",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|feature|feature:negotiated_enterprise_pricing|all|na|any|sbt-pricing": {
     "id": "obs_498a77ce143e",
@@ -3359,11 +3359,11 @@
     "evidence": "tions are settled in your local currency or USD Get started Enterprise Customizable Features: Flexible pricing based off transaction volumes Ta",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|feature|feature:recurring_billing|all|na|any|sbt-pricing": {
     "id": "obs_c774977d7189",
@@ -3391,11 +3391,11 @@
     "evidence": "s made easy for you Checkout Pre-built payment page for you Recurring Payments Automate repeat paymets Payment Link No-code payments Onlin",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|feature|feature:payment_links|all|na|any|sbt-pricing": {
     "id": "obs_c22670ae824f",
@@ -3423,11 +3423,11 @@
     "evidence": "ent page for you Recurring Payments Automate repeat paymets Payment Link No-code payments Online Payments Accept payments on your pl",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|feature|feature:virtual_accounts|all|na|any|sbt-pricing": {
     "id": "obs_d7c8b67baf7e",
@@ -3455,11 +3455,11 @@
     "evidence": "your platform In-Person Payments Accept payments with a POS Virtual Accounts Receive payments with bank transfer Alpha Payment infrastru",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|feature|feature:pos|all|na|any|sbt-pricing": {
     "id": "obs_4508089a7edf",
@@ -3487,11 +3487,11 @@
     "evidence": "e payments Online Payments Accept payments on your platform In-Person Payments Accept payments with a POS Virtual Accounts Receive payment",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|feature|feature:developer_docs|all|na|any|sbt-pricing": {
     "id": "obs_d6cd6a4b8cbb",
@@ -3519,11 +3519,11 @@
     "evidence": "us SeerBit Contact Us Careers PressKit Resources Developers Documentation Start building your payment integration Plugins Accept paym",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|claim|claim:security|all|na|any|sbt-pricing": {
     "id": "obs_f58a6042052d",
@@ -3551,11 +3551,11 @@
     "evidence": "an innovative online payment gateway and the security of a PCI-DSS certified payment processor. Subscribe Thank you! Your submission has",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "Provider-published claim; not independently verified.",
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "seerbit|SeerBit Payments|NG|any|feature|feature:developer_docs|all|na|any|sbt-docs": {
     "id": "obs_c405a263aff1",
@@ -3583,11 +3583,11 @@
     "evidence": "Public developer documentation reachable: https://doc.seerbit.com/",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|NGN|collection_fee|local_fee|bank_transfer|domestic|any|bch-docs-fees": {
     "id": "obs_fb53b1207911",
@@ -3625,11 +3625,11 @@
     "evidence": "mer uses. NGN payments Method Fee Notes Checkout bank transfer 1.5% capped at NGN 2,000 Bank transfers started from a checkout",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|NGN|collection_fee|virtual_account_fee|virtual_account|na|any|bch-docs-fees": {
     "id": "obs_9ab16abc4b57",
@@ -3667,11 +3667,11 @@
     "evidence": "Bank transfers started from a checkout Virtual account deposit 1% capped at NGN 300 Deposits into a fixed NGN virtual accou",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|NGN|collection_fee|local_fee|local_card|domestic|any|bch-docs-fees": {
     "id": "obs_d3dc36aa9cec",
@@ -3709,11 +3709,11 @@
     "evidence": "posits into a fixed NGN virtual account Local Cards 2% Nigerian-issued Visa and Mastercard Global payments Met",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "No cap stated for local cards in the fee documentation.",
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|USD|collection_fee|global_card_fee|card|us_issued|visa_mastercard|bch-docs-fees": {
     "id": "obs_073358eed429",
@@ -3751,11 +3751,11 @@
     "evidence": "ercard Global payments Method Fee Notes Cards 5% + $0.40 Visa, Mastercard, and major digital wallets issued in the US International Cards +1.5% on top of the",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|USD|collection_surcharge|non_us_card_surcharge|card|non_us_issued|visa_mastercard|bch-docs-fees": {
     "id": "obs_d7d0fd5070ab",
@@ -3793,11 +3793,11 @@
     "evidence": "major digital wallets issued in the US International Cards +1.5% on top of the base rate Charged when the card was issued outside the US 3D Secure $0.03 per payment Charged whe",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|USD|collection_surcharge|three_ds_fee|card|any|visa_mastercard|bch-docs-fees": {
     "id": "obs_4ac1fa680ce4",
@@ -3835,11 +3835,11 @@
     "evidence": "when the card was issued outside the US 3D Secure $0.03 per payment Charged when a card payment uses 3D Sec",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|GH|GHS|collection_fee|mobile_money_fee|mobile_money|na|any|bch-docs-fees": {
     "id": "obs_675c66bb4dac",
@@ -3877,11 +3877,11 @@
     "evidence": "esa, MTN MoMo, Airtel Money, and others 3.5% Ghana (GHS) and Kenya (KES) MTN MoMo, Airtel Money, and others 4.5%",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|KE|KES|collection_fee|mobile_money_fee|mobile_money|na|any|bch-docs-fees": {
     "id": "obs_cf3b926684e6",
@@ -3919,11 +3919,11 @@
     "evidence": "esa, MTN MoMo, Airtel Money, and others 3.5% Ghana (GHS) and Kenya (KES) MTN MoMo, Airtel Money, and others 4.5%",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|RW|RWF|collection_fee|mobile_money_fee|mobile_money|na|any|bch-docs-fees": {
     "id": "obs_d129323fc521",
@@ -3961,11 +3961,11 @@
     "evidence": "KES) MTN MoMo, Airtel Money, and others 4.5% Rwanda (RWF) Mobile money is supported across major",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|GLOBAL|USDT|collection_fee|crypto_fee|stablecoin|na|any|bch-docs-fees": {
     "id": "obs_e9d0075ce5c8",
@@ -4003,11 +4003,11 @@
     "evidence": "hidden charges. Crypto Method Fee Notes USDT / USDC 1.5% Supported EVM-compatible networks Crypto payments set",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|NGN|payout_fee|withdrawal_fee|bank_transfer_out|na|any|bch-docs-fees": {
     "id": "obs_bbc6332ff024",
@@ -4045,11 +4045,11 @@
     "evidence": "ow. See Payout currencies and methods . Bank transfer Withdraw from Fee NGN NGN 50 flat USD 1%, minimum $1.00, capped at $15.00 USDT 1%, minimum 1 USDT Any other curre",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|USD|payout_fee|withdrawal_fee|bank_transfer_out|na|any|bch-docs-fees": {
     "id": "obs_588ed8e53542",
@@ -4087,11 +4087,11 @@
     "evidence": "ow. See Payout currencies and methods . Bank transfer Withdraw from Fee NGN NGN 50 flat USD 1%, minimum $1.00, capped at $15.00 USDT 1%, minimum 1 USDT Any other curre",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|USD|other_fee|dispute_fee|card|na|any|bch-docs-fees": {
     "id": "obs_367fbd1aaebb",
@@ -4129,11 +4129,11 @@
     "evidence": "arly dispute warning $29.00 per payment Dispute / Chargeback $15.00 per dispute Bachs does not charge a fee to issue a",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|USD|other_fee|early_dispute_warning_fee|card|na|any|bch-docs-fees": {
     "id": "obs_93509e33dd49",
@@ -4171,11 +4171,11 @@
     "evidence": "disputes Event Fee Refund No Bachs fee Early dispute warning $29.00 per payment Dispute / Chargeback $15.00 per dispute",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|other_fee|refund_fee|all|na|any|bch-docs-fees": {
     "id": "obs_3caab9c58823",
@@ -4203,11 +4203,11 @@
     "evidence": "on demand at the current rate. Refunds & disputes Event Fee Refund No Bachs fee Early dispute warning $29.00 per payment Dispute / Chargeba",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|platform_fee|setup_fee|all|na|any|bch-docs-fees": {
     "id": "obs_1be2ace1c0ba",
@@ -4235,11 +4235,11 @@
     "evidence": "ge Copy page Bachs charges only for what you use. There are no setup fees, no monthly costs, and no hidden charges. Every fee is shown upfront in your",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|platform_fee|monthly_fee|all|na|any|bch-docs-fees": {
     "id": "obs_c327f7901842",
@@ -4267,11 +4267,11 @@
     "evidence": "ge Copy page Bachs charges only for what you use. There are no setup fees, no monthly costs, and no hidden charges. Every fee is shown upfront in your",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|NGN|settlement|balance_availability|NGN|na|any|bch-docs-fees": {
     "id": "obs_174611805e15",
@@ -4301,11 +4301,11 @@
     "evidence": "out the moment a payment succeeds. It first settles, which takes from no time for NGN to two days for USD, depending on the currency you collected in. Understand you",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "Availability in the Bachs balance, not settlement into a bank account; bank payout requires a withdrawal.",
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|NGN|collection_fee|local_fee|bank_transfer|domestic|any|bch-pricing": {
     "id": "obs_af688f2d0341",
@@ -4343,11 +4343,11 @@
     "evidence": "or absorb them. Your call. NGN (Local) Bank transfer Direct bank transfers to Nigerian accounts. 1.5% capped at ₦2,000 Virtual accounts Dedicated NGN account",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|NGN|collection_fee|virtual_account_fee|virtual_account|na|any|bch-pricing": {
     "id": "obs_1777b619ee70",
@@ -4385,11 +4385,11 @@
     "evidence": "1.5% capped at ₦2,000 Virtual accounts Dedicated NGN account numbers your customers deposit into. 1% capped at ₦300 Local cards Nigerian card payments. 2%",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|NGN|collection_fee|local_fee|local_card|domestic|any|bch-pricing": {
     "id": "obs_b4ffb870b724",
@@ -4427,11 +4427,11 @@
     "evidence": "stomers deposit into. 1% capped at ₦300 Local cards Nigerian card payments. 2% Global International cards Visa, Master",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|USD|collection_fee|global_card_fee|card|international|visa_mastercard|bch-pricing": {
     "id": "obs_3c5c20c96dce",
@@ -4469,11 +4469,11 @@
     "evidence": "payments. 2% Global International cards Visa, Mastercard, and major digital wallets for global customers. No need for ACH withdrawal — withdraw as USDT directly or convert to NGN immediately. 5% + 40¢ + 3¢ when your buye",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|USD|collection_surcharge|three_ds_fee|card|any|visa_mastercard|bch-pricing": {
     "id": "obs_d9e19147bf15",
@@ -4511,11 +4511,11 @@
     "evidence": "or convert to NGN immediately. 5% + 40¢ + 3¢ when your buyer approves the payment with their bank (3D Secure) Mobile Money Mobile money Reach custome",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|GH|GHS|collection_fee|mobile_money_fee|mobile_money|na|any|bch-pricing": {
     "id": "obs_3c0565f99d18",
@@ -4553,11 +4553,11 @@
     "evidence": "across Africa's biggest mobile wallets. Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2% Other African markets XAF, XOF, UGX, ZM",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|KE|KES|collection_fee|mobile_money_fee|mobile_money|na|any|bch-pricing": {
     "id": "obs_d1e01e801bc5",
@@ -4595,11 +4595,11 @@
     "evidence": "across Africa's biggest mobile wallets. Ghana & Kenya M-Pesa, MTN MoMo, Airtel Money and other GHS / KES wallets. 2% Other African markets XAF, XOF, UGX, ZM",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|NGN|settlement|headline_settlement_claim|NGN|na|any|bch-pricing": {
     "id": "obs_752b6d9ce785",
@@ -4629,11 +4629,11 @@
     "evidence": "rs. Get started One integration, every market and currency. Instant NGN settlement — nights, weekends and holidays included. Settle to NGN or",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|feature|feature:pass_fees_to_customer|all|na|any|bch-pricing": {
     "id": "obs_54508ff2cd4e",
@@ -4661,11 +4661,11 @@
     "evidence": "NGN or USD — your choice. No ACH fees or settlement delays. Pass fees to your customers, or absorb them. Your call. NGN (Local) Bank transfer Direct bank transfers",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|NGN|settlement|balance_availability|NGN|na|any|bch-balances": {
     "id": "obs_defc939c75d4",
@@ -4695,11 +4695,11 @@
     "evidence": "| Collected in | Available | | - | - | | NGN | Immediately | | USD, including card payments and cryp",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "Funds become withdrawable in the Bachs balance; moving them to a bank account is a separate payout.",
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|USD|settlement|balance_availability|USD|na|any|bch-balances": {
     "id": "obs_0bbe53a88144",
@@ -4729,11 +4729,11 @@
     "evidence": "lable | | - | - | | NGN | Immediately | | USD, including card payments and crypto | 2 days after the payment | | GHS, KES, ZAR, UGX, TZS, ZMW, XAF, XO",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|settlement|weekend_card_rule|card|na|any|bch-balances": {
     "id": "obs_e4cb3d1b340e",
@@ -4763,11 +4763,11 @@
     "evidence": "[!NOTE] > > A card payment that would become available on a Saturday or Sunday moves to the following Monday, because banks do not settle at weekends. Other payment met",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|feature|feature:recurring_billing|all|na|any|bch-llms": {
     "id": "obs_65546ed407fd",
@@ -4795,11 +4795,11 @@
     "evidence": "trust and improve payment acceptance. ### Subscriptions - [How subscriptions work](https://docs.bachs.io/guides/subscriptions/overview): Recu",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|feature|feature:free_trials|all|na|any|bch-llms": {
     "id": "obs_cdedd03556b1",
@@ -4827,11 +4827,11 @@
     "evidence": "y through hosted or overlay checkout, run subscriptions and free trials, and settle in your currency. REST API with a full sandbox",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|feature|feature:invoicing|all|na|any|bch-llms": {
     "id": "obs_a0fbe56b00ce",
@@ -4859,11 +4859,11 @@
     "evidence": "d page where your customers manage their own subscriptions, invoices, cards, and contact details, without you building any of it",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|feature|feature:marketplace_sub_accounts|all|na|any|bch-llms": {
     "id": "obs_78a539c7740f",
@@ -4891,11 +4891,11 @@
     "evidence": "lease the download only when Bachs confirms the payment. - [Build a marketplace](https://docs.bachs.io/build/use-cases/marketplace): Run a",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|feature|feature:automatic_payouts|all|na|any|bch-llms": {
     "id": "obs_3b8f216c1e30",
@@ -4923,11 +4923,11 @@
     "evidence": "k a payout from the dashboard or through the API. - [Set up automatic payouts](https://docs.bachs.io/guides/payouts/payout-schedules): Pa",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "bachs|Bachs Payments|NG|any|feature|feature:developer_docs|all|na|any|bch-llms": {
     "id": "obs_494a102363e4",
@@ -4955,11 +4955,11 @@
     "evidence": "e trials, and settle in your currency. REST API with a full sandbox. ## Conventions - Money is always a decimal string at the c",
     "observed_at": "2026-11-28T10:53:35Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T10:53:35Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 9
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 10
   },
   "monnify|Monnify Payments|NG|NGN|collection_fee|local_fee|local_card|domestic|any|mnf-pricing": {
     "id": "obs_4a88e8457697",
@@ -4997,11 +4997,11 @@
     "evidence": "Debit 1.5% capped at ₦2,000 / ₦500 FLAT Local Cards, USSD 1.5% capped at ₦2,000 International Cards 4% Cash Collection",
     "observed_at": "2026-11-28T12:13:03Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T12:13:03Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 8
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 9
   },
   "monnify|Monnify Payments|NG|NGN|collection_fee|local_fee|bank_transfer|domestic|any|mnf-pricing": {
     "id": "obs_79497d981280",
@@ -5039,11 +5039,11 @@
     "evidence": ". Estimate your cost Payment Collection Bank Transfer, Direct Debit 1.5% capped at ₦2,000 / ₦500 FLAT Local Cards, USSD 1.5% capped at ₦2,000",
     "observed_at": "2026-11-28T12:13:03Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T12:13:03Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 8
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 9
   },
   "monnify|Monnify Payments|NG|any|feature|feature:developer_docs|all|na|any|mnf-developers": {
     "id": "obs_f164675f4e47",
@@ -5071,11 +5071,11 @@
     "evidence": "PIs Overview Verifying your Customers Integration Guide for Monnify BVN Verification Integration Tools Sample codes MCP Server",
     "observed_at": "2026-11-28T12:13:03Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-28T12:13:03Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 8
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 9
   },
   "monnify|Monnify Payments|NG|NGN|collection_fee|flat_fee_option|bank_transfer|domestic|any|mnf-pricing": {
     "id": "obs_cb0db84d7ae3",
@@ -5113,11 +5113,11 @@
     "evidence": ". Estimate your cost Payment Collection Bank Transfer, Direct Debit 1.5% capped at ₦2,000 / ₦500 FLAT Local Cards, USSD 1.5% capped at ₦2,000",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "Listed beside the 1.5% capped rate. Eligibility conditions are not published; confirm with Monnify. Not used in cost estimates.",
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|NGN|collection_fee|local_fee|ussd|domestic|any|mnf-pricing": {
     "id": "obs_28712dedde1e",
@@ -5155,11 +5155,11 @@
     "evidence": "Debit 1.5% capped at ₦2,000 / ₦500 FLAT Local Cards, USSD 1.5% capped at ₦2,000 International Cards 4% Cash Collection",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|any|collection_fee|international_fee|card|international|cards_generic|mnf-pricing": {
     "id": "obs_9cdd64ac1c98",
@@ -5197,11 +5197,11 @@
     "evidence": "Local Cards, USSD 1.5% capped at ₦2,000 International Cards 4% Cash Collection 4% Payouts Amount < ₦10",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": "Applies to internationally issued cards. No cap or fixed fee stated; rates are VAT exclusive.",
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|NGN|collection_fee|local_fee|cash_deposit|domestic|any|mnf-pricing": {
     "id": "obs_e50cd9697e34",
@@ -5239,11 +5239,11 @@
     "evidence": "capped at ₦2,000 International Cards 4% Cash Collection 4% Payouts Amount < ₦10,000 ₦10 Amount ≥ ₦",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|NGN|payout_fee|transfer_fee|bank_transfer_out|na|any|mnf-pricing": {
     "id": "obs_ec38d6db0a0b",
@@ -5291,11 +5291,11 @@
     "evidence": "capped at ₦2,000 International Cards 4% Cash Collection 4% Payouts Amount < ₦10,000 ₦10 Amount ≥ ₦10,000 ₦20 Amount ≥ ₦50,000 ₦40 * All rates are VAT exclusive Calculate Your Costs Calculate your fee Instantly see h",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|NGN|tax|vat|all|na|any|mnf-pricing": {
     "id": "obs_63d73987486c",
@@ -5325,11 +5325,11 @@
     "evidence": "* All rates are VAT exclusive",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|NGN|settlement|bank_settlement|local|na|any|mnf-pricing": {
     "id": "obs_34b58f6cc363",
@@ -5359,11 +5359,11 @@
     "evidence": "d How often will I get settled? For all local transactions, Monnify settles same day by 10PM, including weekends and public holidays. Additionally, merc",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|any|payment_method|method:local_card|all|na|any|mnf-pricing": {
     "id": "obs_290b2e567a5e",
@@ -5391,11 +5391,11 @@
     "evidence": "nk Transfer, Direct Debit 1.5% capped at ₦2,000 / ₦500 FLAT Local Cards, USSD 1.5% capped at ₦2,000 International Cards 4% Cash Col",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|any|payment_method|method:bank_transfer|all|na|any|mnf-pricing": {
     "id": "obs_67802ded45b0",
@@ -5423,11 +5423,11 @@
     "evidence": "monthly charges. Pay only for successful transactions. Our bank transfer fee of 1.5% capped at ₦2,000 is among the lowest in the Nig",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|any|payment_method|method:ussd|all|na|any|mnf-pricing": {
     "id": "obs_164401a936a9",
@@ -5455,11 +5455,11 @@
     "evidence": "Direct Debit 1.5% capped at ₦2,000 / ₦500 FLAT Local Cards, USSD 1.5% capped at ₦2,000 International Cards 4% Cash Collectio",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|any|payment_method|method:direct_debit|all|na|any|mnf-pricing": {
     "id": "obs_86352b73d1bb",
@@ -5487,11 +5487,11 @@
     "evidence": "arket. Estimate your cost Payment Collection Bank Transfer, Direct Debit 1.5% capped at ₦2,000 / ₦500 FLAT Local Cards, USSD 1.5% ca",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   },
   "monnify|Monnify Payments|NG|any|payment_method|method:cash|all|na|any|mnf-pricing": {
     "id": "obs_38c5c8e704a0",
@@ -5519,10 +5519,10 @@
     "evidence": "al Cards, USSD 1.5% capped at ₦2,000 International Cards 4% Cash Collection 4% Payouts Amount < ₦10,000 ₦10 Amount ≥ ₦10,000 ₦20 Amount",
     "observed_at": "2026-11-29T21:34:09Z",
     "verification_status": "automated_extraction",
-    "scan_id": "scan_20261203T090117_dcb2",
+    "scan_id": "scan_20261204T155707_e488",
     "notes": null,
     "first_observed_at": "2026-11-29T21:34:09Z",
-    "last_confirmed_at": "2026-12-03T09:01:17Z",
-    "confirmations": 5
+    "last_confirmed_at": "2026-12-04T15:57:07Z",
+    "confirmations": 6
   }
 }
