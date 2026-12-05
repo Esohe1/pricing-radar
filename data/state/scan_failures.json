@@ -130,5 +130,27 @@
     "status_code": 403,
     "message": "Source is protected by a bot challenge; not bypassed.",
     "attempted_at": "2026-12-04T15:57:07Z"
+  },
+  {
+    "id": "fail_7f9aaad07baf",
+    "scan_id": "scan_20261205T162219_75b0",
+    "provider_id": "paystack",
+    "source_id": "psk-pricing",
+    "url": "https://paystack.com/pricing",
+    "kind": "blocked_by_bot_protection",
+    "status_code": 403,
+    "message": "Source is protected by a bot challenge; not bypassed.",
+    "attempted_at": "2026-12-05T16:22:19Z"
+  },
+  {
+    "id": "fail_5bb482c3cece",
+    "scan_id": "scan_20261205T162219_75b0",
+    "provider_id": "seerbit",
+    "source_id": "sbt-pricing",
+    "url": "https://www.seerbit.com/pricing",
+    "kind": "network",
+    "status_code": null,
+    "message": "HTTPSConnectionPool(host='www.seerbit.com', port=443): Max retries exceeded with url: /pricing (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))",
+    "attempted_at": "2026-12-05T16:22:19Z"
   }
 ]
