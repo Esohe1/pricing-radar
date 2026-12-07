@@ -174,5 +174,16 @@
     "status_code": null,
     "message": "HTTPSConnectionPool(host='www.seerbit.com', port=443): Max retries exceeded with url: /pricing (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))",
     "attempted_at": "2026-12-06T16:22:28Z"
+  },
+  {
+    "id": "fail_2221967abe60",
+    "scan_id": "scan_20261207T204528_bb64",
+    "provider_id": "paystack",
+    "source_id": "psk-pricing",
+    "url": "https://paystack.com/pricing",
+    "kind": "blocked_by_bot_protection",
+    "status_code": 403,
+    "message": "Source is protected by a bot challenge; not bypassed.",
+    "attempted_at": "2026-12-07T20:45:28Z"
   }
 ]
