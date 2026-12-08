@@ -1,0 +1,139 @@
+{
+  "id": "2026-12-08",
+  "type": "daily",
+  "generated_at": "2026-12-08T19:31:14Z",
+  "run": {
+    "scan_id": "scan_20261208T193045_4e39",
+    "mode": "live",
+    "started_at": "2026-12-08T19:30:45Z",
+    "status": "partial",
+    "attempted_sources": 19,
+    "successful_sources": 18,
+    "failed_sources": 1,
+    "observations": 155,
+    "baselines_established": 0,
+    "unchanged": 155,
+    "changed": 0,
+    "extraction_gaps": 0,
+    "new_events": 0,
+    "finished_at": "2026-12-08T19:31:14Z"
+  },
+  "run_error": false,
+  "changes": [],
+  "new_discrepancies": [],
+  "active_discrepancies": 3,
+  "failures": [
+    {
+      "provider": "Paystack",
+      "source_id": "psk-pricing",
+      "kind": "blocked_by_bot_protection",
+      "url": "https://paystack.com/pricing"
+    }
+  ],
+  "snapshot": [
+    {
+      "provider_id": "interswitch",
+      "name": "Interswitch Payment Gateway",
+      "status": "approved_baseline",
+      "rule": "1.5%, capped at NGN 2,000",
+      "verification_status": "approved_baseline",
+      "fees": {
+        "5000": 75.0,
+        "50000": 750.0,
+        "500000": 2000.0
+      }
+    },
+    {
+      "provider_id": "paystack",
+      "name": "Paystack",
+      "status": "public_observation",
+      "rule": "1.5% + NGN 100 (fixed fee waived under NGN 2,500), capped at NGN 2,000",
+      "verification_status": "automated_extraction",
+      "fees": {
+        "5000": 175.0,
+        "50000": 850.0,
+        "500000": 2000.0
+      }
+    },
+    {
+      "provider_id": "flutterwave",
+      "name": "Flutterwave",
+      "status": "public_observation",
+      "rule": "2%, cap not disclosed",
+      "verification_status": "automated_extraction",
+      "fees": {
+        "5000": 100.0,
+        "50000": 1000.0,
+        "500000": 10000.0
+      }
+    },
+    {
+      "provider_id": "monnify",
+      "name": "Monnify",
+      "status": "public_observation",
+      "rule": "1.5%, capped at NGN 2,000",
+      "verification_status": "automated_extraction",
+      "fees": {
+        "5000": 75.0,
+        "50000": 750.0,
+        "500000": 2000.0
+      }
+    },
+    {
+      "provider_id": "seerbit",
+      "name": "SeerBit",
+      "status": "public_observation",
+      "rule": "1.5%, capped at NGN 2,000",
+      "verification_status": "automated_extraction",
+      "fees": {
+        "5000": 75.0,
+        "50000": 750.0,
+        "500000": 2000.0
+      }
+    },
+    {
+      "provider_id": "bachs",
+      "name": "Bachs",
+      "status": "public_observation",
+      "rule": "2%, cap not disclosed",
+      "verification_status": "automated_extraction",
+      "fees": {
+        "5000": 100.0,
+        "50000": 1000.0,
+        "500000": 10000.0
+      }
+    }
+  ],
+  "top_insights": [
+    {
+      "id": "ins_local_card_structure",
+      "title": "Local card pricing: same headline rate, different shapes",
+      "what": "Most monitored gateways publish a 1.5%–2.0% local rate, but fixed fees, waivers and caps make the effective cost diverge sharply by ticket size."
+    },
+    {
+      "id": "ins_cap_thresholds",
+      "title": "Where fee caps start to matter",
+      "what": "Caps are applied per transaction. Above the threshold, every additional naira of ticket value is processed at no extra fee."
+    },
+    {
+      "id": "ins_fixed_fee_paystack",
+      "title": "Paystack: the fixed fee dominates small tickets",
+      "what": "Paystack adds NGN 100 per local transaction, waived below NGN 2,500."
+    },
+    {
+      "id": "ins_international_spread",
+      "title": "International card pricing spans a wide range",
+      "what": "Published international card rates range from mid-3% to above 6% once issuer-region surcharges are included."
+    },
+    {
+      "id": "ins_settlement_definitions",
+      "title": "“Instant settlement” and “T+1” are not the same measurement",
+      "what": "Some providers describe availability inside a provider balance; others describe settlement into the merchant's bank account."
+    },
+    {
+      "id": "ins_vat_transparency",
+      "title": "VAT treatment is disclosed unevenly",
+      "what": "Where a source does not state VAT treatment, Pricing Radar shows conditional estimates instead of definitive rankings."
+    }
+  ]
+}
