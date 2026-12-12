@@ -1,11 +1,11 @@
 {
   "id": "2026-12-12",
   "type": "daily",
-  "generated_at": "2026-12-12T00:30:20Z",
+  "generated_at": "2026-12-12T23:06:23Z",
   "run": {
-    "scan_id": "scan_20261212T002950_f96d",
+    "scan_id": "scan_20261212T230553_8b96",
     "mode": "live",
-    "started_at": "2026-12-12T00:29:50Z",
+    "started_at": "2026-12-12T23:05:53Z",
     "status": "partial",
     "attempted_sources": 19,
     "successful_sources": 18,
@@ -16,7 +16,7 @@
     "changed": 0,
     "extraction_gaps": 0,
     "new_events": 0,
-    "finished_at": "2026-12-12T00:30:20Z"
+    "finished_at": "2026-12-12T23:06:23Z"
   },
   "run_error": false,
   "changes": [],
