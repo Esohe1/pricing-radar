@@ -68,5 +68,10 @@
     "issue": 17,
     "recorded_at": "2026-12-07T20:57:13Z",
     "title": "[Pricing Radar] Weekly market intelligence brief — 2026-W50"
+  },
+  "sysfail_6a0ffa88df2a": {
+    "issue": 18,
+    "recorded_at": "2026-12-13T22:50:54Z",
+    "title": "[Pricing Radar] Monitoring failure — scan_20261213T225023_bdf7"
   }
 }

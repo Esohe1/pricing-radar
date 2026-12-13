@@ -304,5 +304,22 @@
     "extraction_gaps": 0,
     "new_events": 0,
     "finished_at": "2026-12-12T23:06:23Z"
+  },
+  {
+    "scan_id": "scan_20261213T225023_bdf7",
+    "mode": "live",
+    "started_at": "2026-12-13T22:50:23Z",
+    "status": "partial",
+    "attempted_sources": 19,
+    "successful_sources": 17,
+    "failed_sources": 2,
+    "observations": 137,
+    "error": null,
+    "baselines_established": 0,
+    "unchanged": 137,
+    "changed": 0,
+    "extraction_gaps": 0,
+    "new_events": 0,
+    "finished_at": "2026-12-13T22:50:53Z"
   }
 ]
