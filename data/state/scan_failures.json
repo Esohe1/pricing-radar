@@ -262,5 +262,27 @@
     "status_code": 200,
     "message": "NGN checkout bank transfer fee not found",
     "attempted_at": "2026-12-13T22:50:23Z"
+  },
+  {
+    "id": "fail_faf769fd9b73",
+    "scan_id": "scan_20261215T033651_3458",
+    "provider_id": "paystack",
+    "source_id": "psk-pricing",
+    "url": "https://paystack.com/pricing",
+    "kind": "blocked_by_bot_protection",
+    "status_code": 403,
+    "message": "Source is protected by a bot challenge; not bypassed.",
+    "attempted_at": "2026-12-15T03:36:51Z"
+  },
+  {
+    "id": "fail_fb7e8cb919a0",
+    "scan_id": "scan_20261215T033651_3458",
+    "provider_id": "bachs",
+    "source_id": "bch-docs-fees",
+    "url": "https://docs.bachs.io/for-you/fees",
+    "kind": "extraction_failed",
+    "status_code": 200,
+    "message": "NGN checkout bank transfer fee not found",
+    "attempted_at": "2026-12-15T03:36:51Z"
   }
 ]
