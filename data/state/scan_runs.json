@@ -372,5 +372,22 @@
     "extraction_gaps": 0,
     "new_events": 0,
     "finished_at": "2026-12-16T17:58:05Z"
+  },
+  {
+    "scan_id": "scan_20261217T142103_0183",
+    "mode": "live",
+    "started_at": "2026-12-17T14:21:03Z",
+    "status": "partial",
+    "attempted_sources": 19,
+    "successful_sources": 16,
+    "failed_sources": 3,
+    "observations": 128,
+    "error": null,
+    "baselines_established": 0,
+    "unchanged": 128,
+    "changed": 0,
+    "extraction_gaps": 0,
+    "new_events": 0,
+    "finished_at": "2026-12-17T14:21:32Z"
   }
 ]
