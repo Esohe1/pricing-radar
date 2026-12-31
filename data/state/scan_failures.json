@@ -812,5 +812,38 @@
     "status_code": 200,
     "message": "Headline NGN bank transfer fee not found",
     "attempted_at": "2026-12-30T15:07:33Z"
+  },
+  {
+    "id": "fail_b8815053b3ec",
+    "scan_id": "scan_20261231T151630_d6f3",
+    "provider_id": "paystack",
+    "source_id": "psk-pricing",
+    "url": "https://paystack.com/pricing",
+    "kind": "blocked_by_bot_protection",
+    "status_code": 403,
+    "message": "Source is protected by a bot challenge; not bypassed.",
+    "attempted_at": "2026-12-31T15:16:30Z"
+  },
+  {
+    "id": "fail_daf9f1ba8606",
+    "scan_id": "scan_20261231T151630_d6f3",
+    "provider_id": "bachs",
+    "source_id": "bch-docs-fees",
+    "url": "https://docs.bachs.io/for-you/fees",
+    "kind": "extraction_failed",
+    "status_code": 200,
+    "message": "NGN checkout bank transfer fee not found",
+    "attempted_at": "2026-12-31T15:16:30Z"
+  },
+  {
+    "id": "fail_cdaff086858f",
+    "scan_id": "scan_20261231T151630_d6f3",
+    "provider_id": "bachs",
+    "source_id": "bch-pricing",
+    "url": "https://bachs.io/pricing",
+    "kind": "extraction_failed",
+    "status_code": 200,
+    "message": "Headline NGN bank transfer fee not found",
+    "attempted_at": "2026-12-31T15:16:30Z"
   }
 ]
